@@ -1,0 +1,2474 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-a-635-2026-f1",
+  "slug": "mat-a-635-2026-f1",
+  "title": "Matemática A · Prova 635 · 1.ª Fase 2026",
+  "subtitle": "Exame Final Nacional do Ensino Secundário",
+  "subject": {
+    "name": "Matemática A",
+    "code": "635",
+    "shortName": "Matemática A",
+    "slug": "matematica-a"
+  },
+  "year": 2026,
+  "phase": "first",
+  "phaseLabel": "1.ª Fase",
+  "version": "1.ª versão",
+  "durationMinutes": 150,
+  "toleranceMinutes": 30,
+  "totalPoints": 200,
+  "summary": "Prova completa de Matemática A (635), 1.ª fase de 2026, com 12 itens obrigatórios e escolha dos 3 melhores entre 6 itens opcionais.",
+  "topics": [
+    "combinatoria",
+    "funcoes",
+    "estatistica",
+    "geometria",
+    "sucessoes",
+    "trigonometria",
+    "complexos"
+  ],
+  "documents": [
+    {
+      "id": "mat-a-635-2026-f1-exam",
+      "role": "exam",
+      "title": "Exame Final Nacional de Matemática A, Prova 635, 1.ª Fase, 2026 · Enunciado",
+      "url": "https://iave.pt/wp-content/uploads/2026/06/EX-MatA635-F1-2026_net.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2026/Matem%C3%A1tica%20A%20-%20635/1-f/EX-MatA635-F1-2026_net.pdf",
+      "fetchedAt": "2026-12-19T17:22:26.853Z",
+      "sha256": "42c34b13a9cc0eb5cc61e71e834158f5be4fc2252f693d266929cda1f36c4a21",
+      "pageCount": 16,
+      "version": "VD"
+    },
+    {
+      "id": "mat-a-635-2026-f1-criteria",
+      "role": "criteria",
+      "title": "Critérios de Classificação Definitivos · Matemática A 635, 1.ª Fase, 2026",
+      "url": "https://iave.pt/wp-content/uploads/2026/06/EX-MatA635-F1-2026-CC-VD_net.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2026/Matem%C3%A1tica%20A%20-%20635/1-f/EX-MatA635-F1-2026-CC-VD_net.pdf",
+      "fetchedAt": "2026-12-19T17:22:27.103Z",
+      "sha256": "6987add556a2c7fcc3b6ca97eeea2134902f69db75cdfabd36ff1816c079139e",
+      "pageCount": 16,
+      "version": "VD"
+    }
+  ],
+  "scoring": {
+    "sections": [
+      {
+        "id": "obrigatorios",
+        "label": "Itens obrigatórios",
+        "description": "As respostas a estes 12 itens contribuem obrigatoriamente para a classificação final.",
+        "slots": [
+          {
+            "id": "s-1",
+            "label": "1.",
+            "questionIds": [
+              "q1"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-2-1",
+            "label": "2.1.",
+            "questionIds": [
+              "q2-1"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-3",
+            "label": "3.",
+            "questionIds": [
+              "q3"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-4-1",
+            "label": "4.1.",
+            "questionIds": [
+              "q4-1"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-4-2",
+            "label": "4.2.",
+            "questionIds": [
+              "q4-2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-5",
+            "label": "5.",
+            "questionIds": [
+              "q5-ae2018",
+              "q5-ae2023"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-6",
+            "label": "6.",
+            "questionIds": [
+              "q6"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-9",
+            "label": "9.",
+            "questionIds": [
+              "q9-ae2018",
+              "q9-ae2023"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-10",
+            "label": "10.",
+            "questionIds": [
+              "q10"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-12",
+            "label": "12.",
+            "questionIds": [
+              "q12"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-14",
+            "label": "14.",
+            "questionIds": [
+              "q14"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-15",
+            "label": "15.",
+            "questionIds": [
+              "q15"
+            ],
+            "points": 14
+          }
+        ],
+        "subtotal": 158
+      },
+      {
+        "id": "opcionais",
+        "label": "Itens opcionais",
+        "description": "Dos restantes 6 itens, apenas contribuem para a classificação final os 3 com melhor pontuação.",
+        "pick": 3,
+        "slots": [
+          {
+            "id": "s-2-2",
+            "label": "2.2.",
+            "questionIds": [
+              "q2-2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-2-3",
+            "label": "2.3.",
+            "questionIds": [
+              "q2-3"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-7",
+            "label": "7.",
+            "questionIds": [
+              "q7"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-8",
+            "label": "8.",
+            "questionIds": [
+              "q8"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-11",
+            "label": "11.",
+            "questionIds": [
+              "q11"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-13",
+            "label": "13.",
+            "questionIds": [
+              "q13-ae2018",
+              "q13-ae2023"
+            ],
+            "points": 14
+          }
+        ],
+        "subtotal": 42
+      }
+    ],
+    "totalPoints": 200
+  },
+  "groups": [
+    {
+      "id": "g-1",
+      "context": [],
+      "questionIds": [
+        "q1"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-2",
+      "label": "Item 2",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ a função, de domínio $\\mathbb{R}$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "f(x)=\\begin{cases} 4-e^{3-x}(x+1)-\\dfrac{1}{2}x^2 & \\text{se } x\\le 3 \\\\[4pt] \\dfrac{e^{x-3}-1}{x^2-9} & \\text{se } x>3 \\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 2.1., 2.2. e 2.3. sem recorrer à calculadora, exceto em eventuais cálculos numéricos."
+        }
+      ],
+      "questionIds": [
+        "q2-1",
+        "q2-2",
+        "q2-3"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-3",
+      "label": "Item 3",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Existem vários indicadores utilizados na monitorização de um peso saudável. Dois desses indicadores são o Índice de Massa Corporal (IMC), expresso em quilogramas por metro quadrado, e a Taxa Metabólica Basal (TMB), expressa em quilocalorias por dia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na Tabela 1, apresentam-se os valores do IMC e da TMB de sete mulheres."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Mulheres",
+            "IMC ($x$)",
+            "TMB ($y$)"
+          ],
+          "rows": [
+            [
+              "A",
+              "24,6",
+              "1282"
+            ],
+            [
+              "B",
+              "23,4",
+              "1291"
+            ],
+            [
+              "C",
+              "23,9",
+              "1385"
+            ],
+            [
+              "D",
+              "27,5",
+              "1513"
+            ],
+            [
+              "E",
+              "23,6",
+              "1379"
+            ],
+            [
+              "F",
+              "22,7",
+              "1202"
+            ],
+            [
+              "G",
+              "31,2",
+              "1567"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Na Figura 1, estão representados, para as variáveis idade, em anos, e TMB, em quilocalorias por dia, das sete mulheres: o diagrama de dispersão; a reta de regressão e a respetiva equação reduzida; o quadrado do coeficiente de correlação linear, $r^2$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2026-f1-figura-1.webp",
+          "alt": "Diagrama de dispersão da idade versus TMB com a reta de regressão y = -9,02x + 1777,62 e r² = 0,887.",
+          "caption": "Figura 1",
+          "sourcePage": 4
+        }
+      ],
+      "questionIds": [
+        "q3"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-4",
+      "label": "Item 4",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 2, está representado, em referencial o.n. $Oxyz$, o paralelepípedo retângulo $[ABCDEFGH]$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2026-f1-figura-2.webp",
+          "alt": "Paralelepípedo retângulo ABCDEFGH em referencial Oxyz, com A no eixo Ox, B no eixo Oy e o ponto C acima de B.",
+          "caption": "Figura 2",
+          "sourcePage": 5
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "o ponto $A$ pertence ao eixo $Ox$, e o ponto $B$ pertence ao eixo $Oy$;",
+            "o ponto $C$ tem coordenadas $(0,6,4)$, e o ponto $G$ tem coordenadas $(6,9,0)$;",
+            "a reta $DH$ é definida pela equação $(x,y,z)=(2,-3,4)+k(1,3,0)$, $k\\in\\mathbb{R}$."
+          ]
+        }
+      ],
+      "questionIds": [
+        "q4-1",
+        "q4-2"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-5",
+      "label": "Item 5",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Os dois itens que se apresentam a seguir são itens em alternativa. O item 5.(AE2018) integra-se nas Aprendizagens Essenciais homologadas em 2018. O item 5.(AE2023) integra-se nas Aprendizagens Essenciais homologadas em 2023. Responda apenas a um dos itens."
+        }
+      ],
+      "questionIds": [
+        "q5-ae2018",
+        "q5-ae2023"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-6",
+      "context": [],
+      "questionIds": [
+        "q6"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-7",
+      "context": [],
+      "questionIds": [
+        "q7"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-8",
+      "context": [],
+      "questionIds": [
+        "q8"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-9",
+      "label": "Item 9",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Os dois itens que se apresentam a seguir são itens em alternativa. O item 9.(AE2018) integra-se nas Aprendizagens Essenciais homologadas em 2018. O item 9.(AE2023) integra-se nas Aprendizagens Essenciais homologadas em 2023. Responda apenas a um dos itens."
+        }
+      ],
+      "questionIds": [
+        "q9-ae2018",
+        "q9-ae2023"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "id": "g-10",
+      "label": "Item 10",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Considere, em $\\mathbb{C}$, conjunto dos números complexos, o número $z=e^{i\\theta}$, com $\\theta\\in\\left]0,\\dfrac{\\pi}{6}\\right[$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na Figura 5, estão representados, no primeiro quadrante do plano complexo, o ponto $P$, afixo de $z$, e outros quatro pontos, $A$, $B$, $C$ e $D$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2026-f1-figura-5.webp",
+          "alt": "Pontos A, B, C, D e P no primeiro quadrante do plano complexo, com P entre a origem e o ponto B.",
+          "caption": "Figura 5",
+          "sourcePage": 9
+        }
+      ],
+      "questionIds": [
+        "q10"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "g-11",
+      "context": [],
+      "questionIds": [
+        "q11"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "g-12",
+      "context": [],
+      "questionIds": [
+        "q12"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "id": "g-13",
+      "label": "Item 13",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Os dois itens que se apresentam a seguir são itens em alternativa. O item 13.(AE2018) integra-se nas Aprendizagens Essenciais homologadas em 2018. O item 13.(AE2023) integra-se nas Aprendizagens Essenciais homologadas em 2023. Responda apenas a um dos itens."
+        }
+      ],
+      "questionIds": [
+        "q13-ae2018",
+        "q13-ae2023"
+      ],
+      "sourcePages": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "g-14",
+      "context": [],
+      "questionIds": [
+        "q14"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "id": "g-15",
+      "context": [],
+      "questionIds": [
+        "q15"
+      ],
+      "sourcePages": [
+        12
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "number": "1.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "O João comprou oito livros distintos para ler durante as férias, sendo quatro desses livros policiais."
+        },
+        {
+          "type": "paragraph",
+          "text": "O João pretende ler os oito livros, um após o outro."
+        },
+        {
+          "type": "paragraph",
+          "text": "De quantas maneiras o pode fazer, lendo os quatro policiais seguidos?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$5\\times4!$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$4!\\times4!$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$2\\times4!\\times4!$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$5\\times4!\\times4!$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      },
+      "quick": {
+        "estimatedSeconds": 25,
+        "explanation": "Os quatro livros policiais formam um bloco único, que pode ocupar 5 posições entre os outros quatro livros. Os policiais podem ser ordenados de 4! maneiras e os restantes livros de 4! maneiras. Logo, há 5 × 4! × 4! maneiras (opção D)."
+      }
+    },
+    {
+      "id": "q2-1",
+      "number": "2.1.",
+      "parentNumber": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Averigue se a função $f$ é contínua em $x=3$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para $x\\le 3$, $f(3)=4-e^{0}\\times4-\\dfrac{9}{2}=-\\dfrac{9}{2}$ e $\\displaystyle\\lim_{x\\to3^-}f(x)=-\\dfrac{9}{2}$."
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to3^+}f(x)=\\lim_{x\\to3^+}\\frac{e^{x-3}-1}{x^2-9}=\\lim_{x\\to3^+}\\frac{e^{x-3}-1}{(x-3)(x+3)}=\\frac{1}{6}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $\\displaystyle\\lim_{x\\to3^+}f(x)=\\dfrac{1}{6}\\ne -\\dfrac{9}{2}=\\lim_{x\\to3^-}f(x)$, a função $f$ não é contínua em $x=3$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Calcular o limite à esquerda ou f(3)",
+          "points": 4,
+          "detail": "Reconhecer a condição de continuidade; determinar e escrever lim(x→3⁻) f(x) = −9/2 ou f(3) = −9/2 (critérios oficiais: 2 + 2 + 1 + 1 pontos, agrupados).",
+          "sourcePage": 4
+        },
+        {
+          "id": "r2",
+          "label": "Calcular o limite à direita",
+          "points": 8,
+          "detail": "Reconhecer a indeterminação, fatorizar x² − 9, usar lim(x→3⁺) (e^(x−3) − 1)/(x − 3) = 1 e concluir lim(x→3⁺) f(x) = 1/6.",
+          "sourcePage": 4
+        },
+        {
+          "id": "r3",
+          "label": "Concluir que f não é contínua em x = 3",
+          "points": 2,
+          "detail": "Comparar os limites laterais e concluir que são diferentes.",
+          "sourcePage": 4
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      }
+    },
+    {
+      "id": "q2-2",
+      "number": "2.2.",
+      "parentNumber": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude, no intervalo $]-\\infty,3[$, a função $f$ quanto à monotonia e quanto à existência de extremos relativos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta, apresente o(s) intervalo(s) de monotonia e o(s) valor(es) de $x$ em que a função $f$ tem extremo(s) relativo(s), caso este(s) exista(m)."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Em $]-\\infty,3[$, $f(x)=4-e^{3-x}(x+1)-\\dfrac{1}{2}x^2$, pelo que"
+        },
+        {
+          "type": "math",
+          "tex": "f'(x)=e^{3-x}x-x=x\\left(e^{3-x}-1\\right)"
+        },
+        {
+          "type": "paragraph",
+          "text": "O único zero de $f'$ em $]-\\infty,3[$ é $x=0$. Para $x<0$, $f'(x)<0$; para $0<x<3$, $f'(x)>0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $f$ é decrescente em $]-\\infty,0]$ e crescente em $[0,3[$. A função tem um mínimo relativo em $x=0$, com $f(0)=4-e^3$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar f′(x)",
+          "points": 3,
+          "detail": "Nota oficial: se for evidente a intenção de derivar, a pontuação mínima desta etapa é 1 ponto.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Escrever f′(x) = 0",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Determinar o zero de f′ (0)",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar o quadro de sinal de f′ e de monotonia de f",
+          "points": 4,
+          "detail": "Ou equivalente.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Apresentar os intervalos de monotonia de f",
+          "points": 2,
+          "detail": "Nota oficial: ]−∞, 0[ e ]0, 3[ são aceites em vez de ]−∞, 0] e [0, 3[.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r6",
+          "label": "Apresentar o valor de x para o qual f tem extremo relativo (0)",
+          "points": 1,
+          "sourcePage": 5
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q2-3",
+      "number": "2.3.",
+      "parentNumber": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Mostre que existe, pelo menos, um ponto do gráfico da função $f$, de abcissa pertencente ao intervalo $]-1,0[$, cuja ordenada é simétrica da abcissa."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Pretende-se mostrar que existe $x\\in]-1,0[$ tal que $f(x)=-x$. Considere-se $h(x)=f(x)+x$, que é contínua em $[-1,0]$."
+        },
+        {
+          "type": "math",
+          "tex": "h(-1)=f(-1)-1=\\frac{5}{2}>0,\\qquad h(0)=f(0)+0=4-e^3<0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $h$ é contínua em $[-1,0]$ e $h(0)<0<h(-1)$, pelo teorema de Bolzano-Cauchy existe $c\\in]-1,0[$ tal que $h(c)=0$, isto é, $f(c)=-c$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Equacionar o problema: f(x) = −x (ou equivalente)",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Considerar h(x) = f(x) + x",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Referir que h é contínua em [−1, 0]",
+          "points": 2,
+          "detail": "Nota oficial: referir continuidade em ]−∞, 3] é aceite; referir apenas continuidade em ]−1, 0[ não pontua.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Determinar h(−1) = 5/2",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Determinar h(0) = 4 − e³",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r6",
+          "label": "Referir h(0) < 0 < h(−1)",
+          "points": 2,
+          "detail": "Ou equivalente.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r7",
+          "label": "Aplicar o teorema de Bolzano-Cauchy e concluir",
+          "points": 2,
+          "detail": "Nota oficial: 0 pontos na etapa da continuidade implica 0 pontos nesta etapa.",
+          "sourcePage": 5
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q3",
+      "number": "3.",
+      "kind": "multi-selection",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Complete o texto seguinte, selecionando a opção correta para cada espaço, de acordo com os dados apresentados."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assinale, na folha de respostas, para cada letra, o número da opção selecionada."
+        },
+        {
+          "type": "paragraph",
+          "text": "A média dos valores da TMB das sete mulheres, arredondada às unidades, é (a) quilocalorias por dia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Relativamente à distribuição dos valores do IMC apresentados na Tabela 1, existem exatamente (b) mulheres com IMC pertencente ao intervalo $]Q_1,Q_3[$, em que $Q_1$ e $Q_3$ são, respetivamente, o primeiro quartil e o terceiro quartil dessa distribuição."
+        },
+        {
+          "type": "paragraph",
+          "text": "O coeficiente de correlação linear entre as variáveis apresentadas na Tabela 1 é (c) ao coeficiente de correlação linear entre as variáveis apresentadas na Figura 1."
+        },
+        {
+          "type": "paragraph",
+          "text": "Relativamente às variáveis apresentadas no diagrama de dispersão, e admitindo a validade do modelo de regressão linear aí apresentado, uma mulher com 43 anos terá uma TMB aproximadamente igual a (d) quilocalorias por dia (valor arredondado às unidades)."
+        }
+      ],
+      "selectionParts": [
+        {
+          "id": "a",
+          "label": "(a)",
+          "correctOptionId": "2",
+          "options": [
+            {
+              "id": "1",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "1351"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "1374"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "1379"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "label": "(b)",
+          "correctOptionId": "1",
+          "options": [
+            {
+              "id": "1",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "3"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "4"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "label": "(c)",
+          "correctOptionId": "3",
+          "options": [
+            {
+              "id": "1",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "inferior"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "igual"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "superior"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "label": "(d)",
+          "correctOptionId": "3",
+          "options": [
+            {
+              "id": "1",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "1350"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "1379"
+                }
+              ]
+            },
+            {
+              "id": "3",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "1390"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scoreLevels": [
+        {
+          "correct": 4,
+          "points": 12
+        },
+        {
+          "correct": 3,
+          "points": 8
+        },
+        {
+          "correct": 2,
+          "points": 4
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Respostas oficiais: (a) → (2); (b) → (1); (c) → (3); (d) → (3)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Classificação oficial: 4 opções corretas — 12 pontos; 3 opções corretas — 8 pontos; 2 opções corretas — 4 pontos; menos de 2 opções corretas — 0 pontos."
+        }
+      ],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "estatistica"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 6
+      }
+    },
+    {
+      "id": "q4-1",
+      "number": "4.1.",
+      "parentNumber": "4.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual das equações seguintes define o plano perpendicular à reta $DH$ e que passa no ponto $G$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$3x-y-9=0$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$x+3y-33=0$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$6x-2y+27=0$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$2x+6y+15=0$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6
+      },
+      "quick": {
+        "estimatedSeconds": 30,
+        "explanation": "A reta DH tem vetor diretor (1, 3, 0). Um plano perpendicular a DH tem vetor normal (1, 3, 0), logo a sua equação é da forma x + 3y + d = 0. Como passa em G(6, 9, 0): 6 + 27 + d = 0, donde d = −33. A equação é x + 3y − 33 = 0 (opção B)."
+      }
+    },
+    {
+      "id": "q4-2",
+      "number": "4.2.",
+      "parentNumber": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Resolva este item sem recorrer à calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine uma equação da superfície esférica de centro no ponto $A$ e que passa no ponto $F$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "A reta $DH$ interseta o plano $xOz$ no ponto $D$: de $y=-3+3k=0$ obtém-se $k=1$, logo $D=(3,0,4)$. Como $A$ pertence ao eixo $Ox$ e o paralelepípedo é retângulo, $A=(3,0,0)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tem-se $\\overrightarrow{CG}=(6,3,-4)$. Como $F=D+\\overrightarrow{CG}$, vem $F=(9,3,0)$. O raio é $AF=\\sqrt{(9-3)^2+3^2+0^2}=\\sqrt{45}$."
+        },
+        {
+          "type": "math",
+          "tex": "(x-3)^2+y^2+z^2=45"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar as coordenadas do ponto A",
+          "points": 5,
+          "detail": "Obter D = (3, 0, 4) e A = (3, 0, 0).",
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Calcular o raio da superfície esférica",
+          "points": 6,
+          "detail": "Obter F = (9, 3, 0) e raio √45 (ou usar GB, com B = (0, 6, 0)).",
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Apresentar a equação pedida",
+          "points": 3,
+          "detail": "(x − 3)² + y² + z² = 45, ou equivalente.",
+          "sourcePage": 7
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6
+      }
+    },
+    {
+      "id": "q5-ae2018",
+      "number": "5.(AE2018)",
+      "parentNumber": "5.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual das expressões seguintes é termo geral de uma sucessão monótona decrescente?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$n^2-4n$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$2n+3$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\left(\\dfrac{3}{2}\\right)^n$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\left(\\dfrac{2}{3}\\right)^n$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 7
+      },
+      "quick": {
+        "estimatedSeconds": 20,
+        "explanation": "Uma progressão geométrica de razão 2/3, com primeiro termo positivo, é decrescente porque cada termo se obtém multiplicando o anterior por um número entre 0 e 1. As restantes expressões não são sucessões estritamente decrescentes. Opção D."
+      }
+    },
+    {
+      "id": "q5-ae2023",
+      "number": "5.(AE2023)",
+      "parentNumber": "5.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual das expressões seguintes é termo geral de uma progressão geométrica cuja soma de todos os termos tem um valor finito?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$n^2-4n$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$2n+3$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\left(\\dfrac{3}{2}\\right)^n$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\left(\\dfrac{2}{3}\\right)^n$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 7
+      },
+      "quick": {
+        "estimatedSeconds": 20,
+        "explanation": "A sucessão de termo geral (2/3)^n é uma progressão geométrica de razão 2/3. Como |2/3| < 1, a soma de todos os seus termos é finita. Opção D."
+      }
+    },
+    {
+      "id": "q6",
+      "number": "6.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "A Margarida tem cinco pares de sapatos. Cada par de sapatos tem uma cor diferente: azul, branco, cinzento, vermelho e preto."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para guardar os sapatos, a Margarida dispõe de uma sapateira com dez compartimentos iguais, identificados com as letras de A a J, como se ilustra na Figura 3."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2026-f1-figura-3.webp",
+          "alt": "Sapateira com dez compartimentos dispostos em cinco linhas e duas colunas: A e B, C e D, E e F, G e H, I e J.",
+          "caption": "Figura 3",
+          "sourcePage": 6
+        },
+        {
+          "type": "paragraph",
+          "text": "Admita que a Margarida vai guardar, aleatoriamente, os cinco pares de sapatos na sapateira, um par de sapatos da mesma cor por compartimento."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine a probabilidade de o par de sapatos brancos e o par de sapatos pretos ficarem em compartimentos adjacentes*."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado na forma de fração irredutível."
+        },
+        {
+          "type": "quote",
+          "text": "* Dois compartimentos dizem-se adjacentes quando partilham uma divisória física (ou quando têm um lado comum). Por exemplo, o compartimento C é adjacente aos compartimentos A, D e E."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O número de casos possíveis é ${}^{10}A_5$ (escolher e ordenar 5 compartimentos distintos para os 5 pares)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sapateira há 5 pares de compartimentos adjacentes na mesma linha e $2\\times4=8$ na mesma coluna, num total de 13 pares adjacentes. Para cada par, os sapatos brancos e pretos podem ocupar os dois compartimentos em 2 ordens; os restantes três pares podem ocupar os oito compartimentos restantes de ${}^{8}A_3$ maneiras. Logo, os casos favoráveis são $2\\times13\\times{}^{8}A_3$."
+        },
+        {
+          "type": "math",
+          "tex": "P=\\frac{2\\times13\\times{}^{8}A_3}{{}^{10}A_5}=\\frac{13}{45}"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Apresentar o número de casos possíveis",
+          "points": 4,
+          "detail": "¹⁰A₅, ou equivalente.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Contar os casos adjacentes na mesma linha",
+          "points": 3,
+          "detail": "5 × 2! × ⁸A₃, ou equivalente.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Contar os casos adjacentes na mesma coluna",
+          "points": 3,
+          "detail": "2 × 4 × 2! × ⁸A₃, ou equivalente.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Obter o número total de casos favoráveis",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Obter o valor pedido",
+          "points": 2,
+          "detail": "13/45.",
+          "sourcePage": 7
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 7
+      }
+    },
+    {
+      "id": "q7",
+      "number": "7.",
+      "kind": "short-answer",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "O concessionário da praia da Ilha do Pessegueiro, num determinado dia de verão, registou o número de pessoas que utilizaram guarda-sol e o número de pessoas que utilizaram para-vento, tendo concluído que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$75\\%$ utilizaram o guarda-sol;",
+            "$22\\%$ não utilizaram o guarda-sol nem o para-vento;",
+            "uma em cada cinco das pessoas que utilizaram o guarda-sol também utilizou o para-vento."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Selecionou-se, ao acaso, uma pessoa que, nesse dia, esteve na praia da Ilha do Pessegueiro e não utilizou o para-vento."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine a probabilidade de essa pessoa ter utilizado o guarda-sol."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado na forma de percentagem, arredondado às unidades."
+        }
+      ],
+      "correctAnswer": {
+        "value": "73%",
+        "accepted": [
+          "73",
+          "73%",
+          "73 %",
+          "73 por cento",
+          "73,0%"
+        ]
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Sejam $S$ e $V$ os acontecimentos «utilizou guarda-sol» e «utilizou para-vento». Tem-se $P(S)=0{,}75$, $P(\\overline{S}\\cap\\overline{V})=0{,}22$ e $P(V\\mid S)=\\dfrac{1}{5}$."
+        },
+        {
+          "type": "math",
+          "tex": "P(S\\cap\\overline{V})=P(S)\\left(1-P(V\\mid S)\\right)=0{,}75\\times0{,}8=0{,}6"
+        },
+        {
+          "type": "math",
+          "tex": "P(\\overline{V})=P(\\overline{S}\\cap\\overline{V})+P(S\\cap\\overline{V})=0{,}22+0{,}6=0{,}82"
+        },
+        {
+          "type": "math",
+          "tex": "P(S\\mid\\overline{V})=\\frac{P(S\\cap\\overline{V})}{P(\\overline{V})}=\\frac{0{,}6}{0{,}82}\\approx0{,}7317\\approx73\\%"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer P(S) = 0,75",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Reconhecer P(S̄ ∩ V̄) = 0,22",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Reconhecer P(V | S) = 1/5",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Obter P(S ∩ V̄) = 0,15",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Identificar o pedido com P(S | V̄)",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Reconhecer P(S | V̄) = P(S ∩ V̄) / P(V̄)",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r7",
+          "label": "Reconhecer P(S̄ ∩ V̄) = P(V̄) − P(S ∩ V̄)",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r8",
+          "label": "Obter P(S ∩ V̄) = 0,6",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r9",
+          "label": "Reconhecer P(V̄) = P(S̄ ∩ V̄) + P(S ∩ V̄)",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r10",
+          "label": "Obter P(V̄) = 0,82",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r11",
+          "label": "Obter o valor pedido (73%)",
+          "points": 1,
+          "sourcePage": 9
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 9
+      },
+      "quick": {
+        "estimatedSeconds": 70,
+        "explanation": "Dos que usam guarda-sol, 4/5 não usam para-vento: 0,75 × 0,8 = 0,60 do total. Como 0,22 não usam nenhum, a probabilidade de não usar para-vento é 0,60 + 0,22 = 0,82. Entre essas pessoas, a fração que usa guarda-sol é 0,60/0,82 ≈ 0,7317, ou seja, 73% (valor arredondado às unidades)."
+      }
+    },
+    {
+      "id": "q8",
+      "number": "8.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 4, estão representados, em referencial o.n. $Oxy$, a circunferência de centro na origem, $O$, e raio $1$, a reta $r$, de equação $y=1$, o triângulo $[BCD]$ e o ponto $A$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2026-f1-figura-4.webp",
+          "alt": "Circunferência de raio 1 centrada na origem, reta horizontal y = 1, triângulo BCD sombreado e ângulo alfa entre OB e o semieixo positivo Ox.",
+          "caption": "Figura 4",
+          "sourcePage": 7
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$A$ é o ponto da circunferência que pertence ao semieixo positivo $Ox$;",
+            "$C$ é o ponto da circunferência que pertence ao semieixo positivo $Oy$;",
+            "$B$ é o ponto da reta $r$ tal que a amplitude do ângulo $AOB$ é $\\alpha$, com $\\alpha\\in\\left]0,\\dfrac{\\pi}{2}\\right[$;",
+            "$D$ é o ponto da circunferência tal que o segmento de reta $[BD]$ contém um diâmetro da circunferência."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mostre que a área do triângulo $[BCD]$ é dada pela expressão"
+        },
+        {
+          "type": "math",
+          "tex": "\\frac{\\cos\\alpha(1+\\operatorname{sen}\\alpha)}{2\\operatorname{sen}\\alpha}"
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "A reta $OB$ faz um ângulo $\\alpha$ com o semieixo positivo $Ox$, pelo que a semirreta $OB$ tem a direção de $(\\cos\\alpha,\\operatorname{sen}\\alpha)$. Como $B$ pertence à reta $r$, de equação $y=1$, tem-se $B=\\left(\\dfrac{\\cos\\alpha}{\\operatorname{sen}\\alpha},1\\right)$ e $C=(0,1)$. Logo, $BC=\\dfrac{\\cos\\alpha}{\\operatorname{sen}\\alpha}=\\operatorname{cotg}\\alpha$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O segmento $[BD]$ contém um diâmetro da circunferência e $D$ pertence à circunferência. Como $O$ é o centro e $B$ está na semirreta de direção $(\\cos\\alpha,\\operatorname{sen}\\alpha)$, o ponto $D$, na semirreta oposta, é $D=(-\\cos\\alpha,-\\operatorname{sen}\\alpha)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A altura do triângulo $[BCD]$ relativa ao lado $[BC]$ é a distância de $D$ à reta $y=1$, isto é, $1+\\operatorname{sen}\\alpha$. Portanto,"
+        },
+        {
+          "type": "math",
+          "tex": "A_{[BCD]}=\\frac{1}{2}\\times BC\\times(1+\\operatorname{sen}\\alpha)=\\frac{1}{2}\\times\\frac{\\cos\\alpha}{\\operatorname{sen}\\alpha}\\times(1+\\operatorname{sen}\\alpha)=\\frac{\\cos\\alpha(1+\\operatorname{sen}\\alpha)}{2\\operatorname{sen}\\alpha}"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar BC em função de α",
+          "points": 4,
+          "detail": "Obter BC = 1/tg α = cos α / sen α.",
+          "sourcePage": 10
+        },
+        {
+          "id": "r2",
+          "label": "Reconhecer as coordenadas de D",
+          "points": 2,
+          "detail": "D = (−cos α, −sen α).",
+          "sourcePage": 10
+        },
+        {
+          "id": "r3",
+          "label": "Determinar a área do triângulo [BCD] em função de α",
+          "points": 6,
+          "detail": "Reconhecer que a altura relativa a [BC] é 1 + sen α (3 pontos) e escrever a expressão da área (3 pontos).",
+          "sourcePage": 10
+        },
+        {
+          "id": "r4",
+          "label": "Concluir o pretendido",
+          "points": 2,
+          "sourcePage": 10
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "trigonometria",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 10
+      }
+    },
+    {
+      "id": "q9-ae2018",
+      "number": "9.(AE2018)",
+      "parentNumber": "9.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Mostre que, para qualquer $x\\in\\mathbb{R}$, a igualdade seguinte é verdadeira."
+        },
+        {
+          "type": "math",
+          "tex": "1-\\left(\\operatorname{sen}\\left(\\frac{\\pi}{2}+x\\right)-\\operatorname{sen}x\\right)^2=\\operatorname{sen}(2x)"
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $\\operatorname{sen}\\left(\\dfrac{\\pi}{2}+x\\right)=\\cos x$. Logo, o primeiro membro é"
+        },
+        {
+          "type": "math",
+          "tex": "1-(\\cos x-\\operatorname{sen}x)^2=1-(\\cos^2x-2\\operatorname{sen}x\\cos x+\\operatorname{sen}^2x)"
+        },
+        {
+          "type": "math",
+          "tex": "=1-(1-2\\operatorname{sen}x\\cos x)=2\\operatorname{sen}x\\cos x=\\operatorname{sen}(2x)"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer que sen(π/2 + x) = cos x",
+          "points": 3,
+          "sourcePage": 11
+        },
+        {
+          "id": "r2",
+          "label": "Desenvolver (cos x − sen x)²",
+          "points": 3,
+          "detail": "Obter cos²x − 2 sen x cos x + sen²x.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r3",
+          "label": "Reconhecer que sen²x + cos²x = 1",
+          "points": 3,
+          "sourcePage": 11
+        },
+        {
+          "id": "r4",
+          "label": "Obter 1 − (cos x − sen x)² = 2 sen x cos x",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r5",
+          "label": "Concluir o pretendido",
+          "points": 3,
+          "sourcePage": 11
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 11
+      }
+    },
+    {
+      "id": "q9-ae2023",
+      "number": "9.(AE2023)",
+      "parentNumber": "9.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere a função $f$, de domínio $]0,+\\infty[$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "f(x)=x^4\\ln x-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "A função $f$ é contínua e tem exatamente um zero no intervalo $]1,2[$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, utilizando o método da bissecção, uma aproximação desse zero, com um erro inferior a $0{,}1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se, nos cálculos intermédios, proceder a arredondamentos, conserve, pelo menos, três casas decimais."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $f(1)=-1<0$ e $f(2)=16\\ln2-1>0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $f(1{,}5)=1{,}5^4\\ln1{,}5-1>0$, o zero está em $]1;1{,}5[$. Como $f(1{,}25)=1{,}25^4\\ln1{,}25-1<0$, está em $]1{,}25;1{,}5[$. Como $f(1{,}375)>0$, está em $]1{,}25;1{,}375[$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A amplitude deste intervalo é $0{,}125<0{,}2$, pelo que o seu ponto médio, $1{,}3125$, é uma aproximação do zero com erro inferior a $0{,}1$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever f(1) < 0 < f(2)",
+          "points": 3,
+          "detail": "Ou equivalente.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r2",
+          "label": "Escrever f(1,25) < 0 < f(1,5)",
+          "points": 3,
+          "detail": "Ou equivalente.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r3",
+          "label": "Escrever f(1,25) < 0 < f(1,375)",
+          "points": 3,
+          "detail": "Ou equivalente.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r4",
+          "label": "Reconhecer que a amplitude de ]1,25; 1,375[ é menor do que 0,2",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r5",
+          "label": "Apresentar o valor pedido (1,3125)",
+          "points": 3,
+          "detail": "Nota oficial: um valor em ]1,3125; 1,375] é aceite desde que justificado.",
+          "sourcePage": 11
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 11
+      }
+    },
+    {
+      "id": "q10",
+      "number": "10.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual desses quatro pontos pode ser o afixo do número complexo $z^2$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Ponto $A$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Ponto $B$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Ponto $C$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Ponto $D$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 11
+      },
+      "quick": {
+        "estimatedSeconds": 30,
+        "explanation": "Se z tem módulo 1 e argumento θ, então z² = e^(i2θ) tem também módulo 1 e argumento 2θ. Como 0 < θ < π/6, tem-se 0 < 2θ < π/3: o afixo de z² está no primeiro quadrante, na circunferência de raio 1, acima e à esquerda de z. Dos pontos representados, apenas C cumpre essas condições. Opção C."
+      }
+    },
+    {
+      "id": "q11",
+      "number": "11.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Resolva este item sem recorrer à calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere, em $\\mathbb{C}$, conjunto dos números complexos, o número"
+        },
+        {
+          "type": "math",
+          "tex": "w=\\frac{-\\sqrt{3}+i^{37}}{2e^{i\\left(-\\frac{5\\pi}{6}\\right)}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine as soluções da equação $z^2=w$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente as soluções na forma $a+bi$, com $a,b\\in\\mathbb{R}$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Como $i^{37}=i$, vem $-\\sqrt{3}+i=2e^{i5\\pi/6}$. Assim,"
+        },
+        {
+          "type": "math",
+          "tex": "w=\\frac{2e^{i5\\pi/6}}{2e^{-i5\\pi/6}}=e^{i5\\pi/3}"
+        },
+        {
+          "type": "paragraph",
+          "text": "As soluções de $z^2=w$ são $z=e^{i\\left(\\frac{5\\pi}{6}+k\\pi\\right)}$, $k\\in\\{0,1\\}$:"
+        },
+        {
+          "type": "math",
+          "tex": "z_1=e^{i5\\pi/6}=-\\frac{\\sqrt{3}}{2}+\\frac{1}{2}i,\\qquad z_2=e^{i11\\pi/6}=\\frac{\\sqrt{3}}{2}-\\frac{1}{2}i"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Obter w na forma trigonométrica",
+          "points": 7,
+          "detail": "Substituir i³⁷ por i, escrever −√3 + i = 2e^(i5π/6) e obter w = e^(i5π/3).",
+          "sourcePage": 12
+        },
+        {
+          "id": "r2",
+          "label": "Reconhecer a expressão das soluções da equação",
+          "points": 3,
+          "detail": "e^(i(5π/6 + kπ)), k ∈ {0, 1}.",
+          "sourcePage": 12
+        },
+        {
+          "id": "r3",
+          "label": "Obter e^(i5π/6) e e^(i11π/6) como soluções",
+          "points": 2,
+          "sourcePage": 12
+        },
+        {
+          "id": "r4",
+          "label": "Obter as soluções na forma pedida",
+          "points": 2,
+          "detail": "−√3/2 + (1/2)i e √3/2 − (1/2)i.",
+          "sourcePage": 12
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 12
+      }
+    },
+    {
+      "id": "q12",
+      "number": "12.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "A Inês pretende subscrever uma conta-poupança, com a duração de 25 anos, nas condições seguintes:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "no início de cada ano, a Inês compromete-se a depositar na conta a quantia fixa de 500 euros;",
+            "durante os 25 anos, a Inês não pode fazer levantamentos nem depósitos adicionais;",
+            "no fim de cada ano, ao capital existente na conta, é adicionado o valor do juro, calculado à taxa de juro anual de $j\\%$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O capital, $C$, em euros, existente na conta da Inês, no final dos 25 anos, é dado, em função da taxa de juro anual, $j$, em percentagem, por"
+        },
+        {
+          "type": "math",
+          "tex": "C(j)=500\\left(1+\\frac{100}{j}\\right)\\left(\\left(1+\\frac{j}{100}\\right)^{25}-1\\right),\\quad \\text{com } j>0"
+        },
+        {
+          "type": "paragraph",
+          "text": "A Inês pretende obter, no final dos 25 anos, um acréscimo de $20\\%$ relativamente ao total das quantias depositadas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, recorrendo à calculadora, a taxa de juro anual, em percentagem, que a Inês deverá negociar com o banco, de modo a concretizar o seu objetivo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado arredondado às milésimas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Não justifique a validade do resultado obtido na calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "apresente uma equação que lhe permita resolver o problema;",
+            "represente, em referencial cartesiano, o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora e assinale o(s) ponto(s) relevante(s), que lhe permitem resolver a equação."
+          ]
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O capital investido é $25\\times500=12\\,500$ euros. Com um acréscimo de $20\\%$, o capital pretendido é $1{,}2\\times12\\,500=15\\,000$ euros."
+        },
+        {
+          "type": "paragraph",
+          "text": "A taxa procurada é a solução positiva de $C(j)=15\\,000$. Representando na calculadora os gráficos de $y=C(x)$ e $y=15\\,000$ num referencial adequado, o ponto de interseção relevante tem abcissa aproximadamente $1{,}375$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A taxa de juro anual deverá ser, aproximadamente, $1{,}375\\%$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer que o capital investido é 12 500 euros",
+          "points": 1,
+          "sourcePage": 13
+        },
+        {
+          "id": "r2",
+          "label": "Reconhecer que o capital acumulado pretendido é 15 000 euros",
+          "points": 2,
+          "sourcePage": 13
+        },
+        {
+          "id": "r3",
+          "label": "Apresentar a equação C(j) = 15 000 (ou equivalente)",
+          "points": 3,
+          "detail": "Nota oficial: sem qualquer equação, esta etapa vale 0 pontos.",
+          "sourcePage": 13
+        },
+        {
+          "id": "r4",
+          "label": "Representar o(s) gráfico(s) visualizado(s) na calculadora",
+          "points": 5,
+          "detail": "Desvalorização oficial de 1 ponto se não houver referencial e de 1 ponto se o domínio não for respeitado.",
+          "sourcePage": 13
+        },
+        {
+          "id": "r5",
+          "label": "Assinalar o ponto relevante",
+          "points": 1,
+          "sourcePage": 13
+        },
+        {
+          "id": "r6",
+          "label": "Apresentar o valor pedido (1,375)",
+          "points": 2,
+          "sourcePage": 13
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "sucessoes",
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 13
+      }
+    },
+    {
+      "id": "q13-ae2018",
+      "number": "13.(AE2018)",
+      "parentNumber": "13.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Resolva este item sem recorrer à calculadora, exceto em eventuais cálculos numéricos."
+        },
+        {
+          "type": "paragraph",
+          "text": "A soma dos quatro últimos elementos de uma certa linha do Triângulo de Pascal é $288\\,101$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine o segundo elemento dessa linha, sabendo também que o quarto elemento da linha seguinte é $287\\,980$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Sejam $a,b,c,d$ os quatro últimos elementos da linha, por ordem decrescente. Tem-se $d=1$ e $a+b+c+d=288\\,101$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O quarto elemento da linha seguinte é $a+b$, pelo que $a+b=287\\,980$. O elemento $c$ é igual ao segundo elemento da linha. Assim, $c=288\\,101-287\\,980-1=120$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer que d = 1",
+          "points": 1,
+          "sourcePage": 13
+        },
+        {
+          "id": "r2",
+          "label": "Reconhecer que c é igual ao segundo elemento da linha",
+          "points": 4,
+          "sourcePage": 13
+        },
+        {
+          "id": "r3",
+          "label": "Reconhecer que o quarto elemento da linha seguinte é a + b",
+          "points": 6,
+          "sourcePage": 13
+        },
+        {
+          "id": "r4",
+          "label": "Escrever c = 288 101 − 287 980 − 1 (ou equivalente)",
+          "points": 2,
+          "sourcePage": 13
+        },
+        {
+          "id": "r5",
+          "label": "Obter o valor pedido (120)",
+          "points": 1,
+          "sourcePage": 13
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 13
+      }
+    },
+    {
+      "id": "q13-ae2023",
+      "number": "13.(AE2023)",
+      "parentNumber": "13.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Uma agência de viagens pretende organizar um passeio que inclui a visita a uma praia portuguesa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para escolher a praia a visitar, a agência realizou uma votação junto de 250 dos seus clientes, de modo a saber qual destas quatro praias preferiam: praia do Almograve (A); praia do Barril (B); praia do Cabedelo (C); praia da Duquesa (D)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao votar, cada cliente preencheu um boletim, no qual ordenou as quatro praias, A, B, C e D, de acordo com as suas preferências. Cada boletim preenchido com uma certa ordenação corresponde a 1 voto."
+        },
+        {
+          "type": "paragraph",
+          "text": "A Tabela 2 apresenta as preferências de 200 desses 250 clientes."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Preferências",
+            "82",
+            "24",
+            "51",
+            "43"
+          ],
+          "rows": [
+            [
+              "1.ª",
+              "B",
+              "C",
+              "A",
+              "D"
+            ],
+            [
+              "2.ª",
+              "A",
+              "A",
+              "D",
+              "A"
+            ],
+            [
+              "3.ª",
+              "C",
+              "D",
+              "B",
+              "C"
+            ],
+            [
+              "4.ª",
+              "D",
+              "B",
+              "C",
+              "B"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Os 50 clientes restantes votaram todos numa mesma ordenação das quatro praias, colocando a praia B numa posição superior à da praia A."
+        },
+        {
+          "type": "paragraph",
+          "text": "Concluída a votação, aplicou-se o método a seguir descrito."
+        },
+        {
+          "type": "list",
+          "items": [
+            "São atribuídos pontos a cada uma das praias, em função do seu lugar na ordem de preferência. Cada praia recebe: quatro pontos por cada voto na 1.ª preferência; três pontos por cada voto na 2.ª preferência; dois pontos por cada voto na 3.ª preferência; um ponto por cada voto na 4.ª preferência.",
+            "Contabiliza-se a pontuação total de cada uma das praias, e a mais pontuada é considerada a praia preferida pelos clientes da agência de viagens.",
+            "Em caso de empate, a tabela de preferências é reestruturada, contemplando-se, em cada coluna, apenas as praias empatadas, que ocuparão a 1.ª e a 2.ª preferências, mantendo-se a mesma ordem. A praia preferida pelos clientes da agência de viagens é a que obtiver maior número de votos na primeira preferência."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mostre que a praia B não poderá ser a escolhida."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta, apresente:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "a pontuação de cada praia, resultante da aplicação do método acima descrito aos votos registados na Tabela 2;",
+            "uma justificação para que a praia B não possa ser a escolhida, mesmo incluindo as votações possíveis dos 50 clientes."
+          ]
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Aplicando o método aos 200 votos da Tabela 2, obtêm-se: praia A — 651 pontos; praia B — 497 pontos; praia C — 397 pontos; praia D — 455 pontos. A diferença entre A e B é $651-497=154$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Em cada um dos 50 votos restantes, a pontuação de B pode exceder a de A no máximo em 3 pontos (B em 1.º e A em 4.º). Assim, a diferença máxima que B pode recuperar é $50\\times3=150<154$. Logo, a praia B não poderá ser a escolhida."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Apresentar a pontuação total de cada praia",
+          "points": 8,
+          "detail": "2 pontos por cada praia: A — 651; B — 497; C — 397; D — 455.",
+          "sourcePage": 13
+        },
+        {
+          "id": "r2",
+          "label": "Reconhecer que a diferença entre as pontuações de A e B é 154",
+          "points": 2,
+          "sourcePage": 13
+        },
+        {
+          "id": "r3",
+          "label": "Reconhecer que a diferença máxima recuperável por B é 150",
+          "points": 3,
+          "sourcePage": 13
+        },
+        {
+          "id": "r4",
+          "label": "Concluir o pretendido",
+          "points": 1,
+          "sourcePage": 13
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 11,
+        "criteriaPage": 13
+      }
+    },
+    {
+      "id": "q14",
+      "number": "14.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ uma função polinomial de grau cinco, e seja $f'$ a primeira derivada da função $f$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na Figura 6, está representada, em referencial o.n. $Oxy$, parte do gráfico da função $f'$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2026-f1-figura-6.webp",
+          "alt": "Gráfico de f′ com zeros em −1, 0 e 3; f′ é negativo entre −1 e 0 e positivo nos restantes intervalos mostrados.",
+          "caption": "Figura 6",
+          "sourcePage": 12
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$-1$, $0$ e $3$ são os zeros da função $f'$;",
+            "$f'(x)<0\\iff -1<x<0$;",
+            "a função $f'$ é monótona no intervalo $[3,+\\infty[$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere as proposições seguintes."
+        },
+        {
+          "type": "list",
+          "items": [
+            "I. A função $f$ admite três extremos.",
+            "II. O gráfico da função $f$ tem concavidade voltada para baixo no intervalo $]3,+\\infty[$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Justifique que as proposições I e II são falsas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta, apresente, para cada uma das proposições, uma razão que justifique a sua falsidade."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "I. Como $f'$ tem apenas três zeros, $-1$, $0$ e $3$, e $f'(3)$ não corresponde a uma mudança de sinal (a função $f'$ é não negativa em $[0,+\\infty[$), a função $f$ tem, no máximo, dois extremos relativos: um máximo em $x=-1$ e um mínimo em $x=0$. Logo, a proposição é falsa."
+        },
+        {
+          "type": "paragraph",
+          "text": "II. Como $f'$ é crescente em $[3,+\\infty[$, a sua derivada $f''$ é não negativa nesse intervalo, pelo que o gráfico de $f$ tem concavidade voltada para cima em $]3,+\\infty[$. Logo, a proposição é falsa."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r-content",
+          "label": "Conteúdos: justificação da falsidade das duas proposições",
+          "points": 12,
+          "detail": "Parâmetro A dos critérios oficiais.",
+          "sourcePage": 14,
+          "levels": [
+            {
+              "id": "0",
+              "label": "Nível 0",
+              "points": 0,
+              "detail": "Não apresenta justificações válidas."
+            },
+            {
+              "id": "1",
+              "label": "Nível 1",
+              "points": 3,
+              "detail": "Apresenta, de forma incompleta, apenas uma das justificações solicitadas."
+            },
+            {
+              "id": "2",
+              "label": "Nível 2",
+              "points": 6,
+              "detail": "Apresenta, de forma completa, apenas uma das justificações solicitadas; OU apresenta, de forma incompleta, as duas justificações solicitadas."
+            },
+            {
+              "id": "3",
+              "label": "Nível 3",
+              "points": 9,
+              "detail": "Apresenta, de forma completa, uma das justificações solicitadas e, de forma incompleta, a outra justificação."
+            },
+            {
+              "id": "4",
+              "label": "Nível 4",
+              "points": 12,
+              "detail": "Apresenta, de forma completa, as duas justificações solicitadas."
+            }
+          ]
+        },
+        {
+          "id": "r-language",
+          "label": "Linguagem científica: vocabulário específico da Matemática",
+          "points": 2,
+          "detail": "Parâmetro B dos critérios oficiais.",
+          "sourcePage": 14,
+          "levels": [
+            {
+              "id": "0",
+              "label": "Nível 0",
+              "points": 0,
+              "detail": "Não utiliza adequadamente o vocabulário específico da Matemática."
+            },
+            {
+              "id": "1",
+              "label": "Nível 1",
+              "points": 1,
+              "detail": "Utiliza, embora com uma ou mais falhas, o vocabulário específico da Matemática."
+            },
+            {
+              "id": "2",
+              "label": "Nível 2",
+              "points": 2,
+              "detail": "Utiliza adequadamente o vocabulário específico da Matemática."
+            }
+          ]
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 14
+      }
+    },
+    {
+      "id": "q15",
+      "number": "15.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere, em referencial o.n. $Oxy$, a parábola que representa graficamente a função $f$, de domínio $\\mathbb{R}$, definida por $f(x)=x^2-1$, e a reta $s$, de equação $y=a$, com $a>-1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, em função de $a$, o raio da circunferência que contém o vértice da parábola e os pontos de interseção da parábola com a reta $s$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Os pontos de interseção verificam $x^2-1=a$, donde $x=\\pm\\sqrt{1+a}$ e $y=a$. O vértice da parábola é $(0,-1)$. Por simetria, o centro da circunferência tem abcissa $0$; seja $(0,c)$ o seu centro e $r$ o seu raio."
+        },
+        {
+          "type": "math",
+          "tex": "(c+1)^2=r^2\\quad\\text{e}\\quad (1+a)+(a-c)^2=r^2"
+        },
+        {
+          "type": "math",
+          "tex": "(c+1)^2=a+1+(a-c)^2\\iff c=\\frac{a}{2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $r=|c+1|=\\dfrac{a}{2}+1=1+\\dfrac{a}{2}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Resolver a equação f(x) = a",
+          "points": 2,
+          "sourcePage": 15
+        },
+        {
+          "id": "r2",
+          "label": "Obter as coordenadas de um dos pontos de interseção",
+          "points": 1,
+          "detail": "(−√(1+a), a) ou (√(1+a), a).",
+          "sourcePage": 15
+        },
+        {
+          "id": "r3",
+          "label": "Reconhecer que o vértice da parábola tem coordenadas (0, −1)",
+          "points": 1,
+          "sourcePage": 15
+        },
+        {
+          "id": "r4",
+          "label": "Reconhecer que a abcissa do centro é 0",
+          "points": 1,
+          "sourcePage": 15
+        },
+        {
+          "id": "r5",
+          "label": "Escrever uma equação da circunferência",
+          "points": 2,
+          "detail": "x² + (y − c)² = r².",
+          "sourcePage": 15
+        },
+        {
+          "id": "r6",
+          "label": "Relacionar as distâncias ao centro com o raio",
+          "points": 3,
+          "detail": "Escrever (c + 1)² = r² e (1 + a) + (a − c)² = r², ou equivalente.",
+          "sourcePage": 15
+        },
+        {
+          "id": "r7",
+          "label": "Obter c = a/2 em função de a",
+          "points": 2,
+          "sourcePage": 15
+        },
+        {
+          "id": "r8",
+          "label": "Obter o raio pedido (1 + a/2)",
+          "points": 2,
+          "sourcePage": 15
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "geometria",
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 15
+      }
+    }
+  ],
+  "content": {
+    "status": "validated",
+    "revision": 1,
+    "updatedAt": "2026-12-19"
+  }
+}

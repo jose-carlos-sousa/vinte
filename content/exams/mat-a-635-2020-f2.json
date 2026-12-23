@@ -1,0 +1,1894 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-a-635-2020-f2",
+  "slug": "mat-a-635-2020-f2",
+  "title": "Matemática A · Prova 635 · 2.ª Fase 2020",
+  "subtitle": "Exame Final Nacional do Ensino Secundário",
+  "subject": {
+    "name": "Matemática A",
+    "code": "635",
+    "shortName": "Matemática A",
+    "slug": "matematica-a"
+  },
+  "year": 2020,
+  "phase": "second",
+  "phaseLabel": "2.ª Fase",
+  "version": "1",
+  "durationMinutes": 150,
+  "toleranceMinutes": 30,
+  "totalPoints": 200,
+  "summary": "Prova completa de Matemática A (635), 2.ª fase de 2020, com 4 itens obrigatórios e escolha dos 8 melhores entre os restantes 14 itens.",
+  "topics": [
+    "combinatoria",
+    "funcoes",
+    "geometria",
+    "sucessoes",
+    "complexos",
+    "trigonometria"
+  ],
+  "documents": [
+    {
+      "id": "mat-a-635-2020-f2-exam",
+      "role": "exam",
+      "title": "Exame Final Nacional de Matemática A, Prova 635, 2.ª Fase, 2020 · Enunciado",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2020/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2020_net.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2020/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2020_net.pdf",
+      "fetchedAt": "2026-12-21T15:02:06.973Z",
+      "sha256": "69b389b154497fef17ff25bc06085373be018d4d3d78be13da08ca20350c7c56",
+      "pageCount": 8,
+      "version": "VD"
+    },
+    {
+      "id": "mat-a-635-2020-f2-criteria",
+      "role": "criteria",
+      "title": "Critérios de Classificação Definitivos · Matemática A 635, 2.ª Fase, 2020",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2020/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2020-CC-VD_net.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2020/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2020-CC-VD_net.pdf",
+      "fetchedAt": "2026-12-21T15:02:07.156Z",
+      "sha256": "e5ab885085be80ebcbe52c538ec6511420dc32b6febfaacffed4637e1e12992e",
+      "pageCount": 9,
+      "version": "VD"
+    }
+  ],
+  "scoring": {
+    "sections": [
+      {
+        "id": "obrigatorios",
+        "label": "Itens obrigatórios",
+        "description": "As respostas a estes 4 itens contribuem obrigatoriamente para a classificação final.",
+        "slots": [
+          {
+            "id": "s-1-1",
+            "label": "1.1.",
+            "questionIds": [
+              "q1-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-1-2",
+            "label": "1.2.",
+            "questionIds": [
+              "q1-2"
+            ],
+            "points": 20
+          },
+          {
+            "id": "s-9-1",
+            "label": "9.1.",
+            "questionIds": [
+              "q9-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-9-2",
+            "label": "9.2.",
+            "questionIds": [
+              "q9-2"
+            ],
+            "points": 20
+          }
+        ],
+        "subtotal": 72
+      },
+      {
+        "id": "opcionais",
+        "label": "Itens opcionais",
+        "description": "Dos restantes 14 itens, apenas contribuem para a classificação final os 8 itens cujas respostas obtenham melhor pontuação.",
+        "pick": 8,
+        "slots": [
+          {
+            "id": "s-2",
+            "label": "2.",
+            "questionIds": [
+              "q2"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-3",
+            "label": "3.",
+            "questionIds": [
+              "q3"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-4",
+            "label": "4.",
+            "questionIds": [
+              "q4"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-5",
+            "label": "5.",
+            "questionIds": [
+              "q5"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-6",
+            "label": "6.",
+            "questionIds": [
+              "q6"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-7",
+            "label": "7.",
+            "questionIds": [
+              "q7"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-8-1",
+            "label": "8.1.",
+            "questionIds": [
+              "q8-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-8-2",
+            "label": "8.2.",
+            "questionIds": [
+              "q8-2"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-10-1",
+            "label": "10.1.",
+            "questionIds": [
+              "q10-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-10-2",
+            "label": "10.2.",
+            "questionIds": [
+              "q10-2"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-11-1",
+            "label": "11.1.",
+            "questionIds": [
+              "q11-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-11-2",
+            "label": "11.2.",
+            "questionIds": [
+              "q11-2"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-12-1",
+            "label": "12.1.",
+            "questionIds": [
+              "q12-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-12-2",
+            "label": "12.2.",
+            "questionIds": [
+              "q12-2"
+            ],
+            "points": 16
+          }
+        ],
+        "subtotal": 128
+      }
+    ],
+    "totalPoints": 200
+  },
+  "groups": [
+    {
+      "id": "g-1",
+      "label": "Item 1",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 1, está representado, num referencial o.n. $Oxyz$, o cubo $[ABCDEFGH]$ (o ponto $H$ não está representado na figura)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "o ponto $A$ tem coordenadas $(7,1,4)$;",
+            "o ponto $G$ tem coordenadas $(5,3,6)$;",
+            "a reta $AE$ é definida pela equação vetorial $(x,y,z)=(7,1,4)+k(3,-6,2)$, $k\\in\\mathbb{R}$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 1.1. e 1.2. sem recorrer à calculadora."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2020-f2-figura-1.webp",
+          "alt": "Cubo ABCDEFGH em referencial o.n. Oxyz, com os vértices A, B, C, D, E, F e G assinalados e os eixos coordenados Ox, Oy e Oz.",
+          "caption": "Figura 1",
+          "sourcePage": 3
+        }
+      ],
+      "questionIds": [
+        "q1-1",
+        "q1-2"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-2",
+      "context": [],
+      "questionIds": [
+        "q2"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-3",
+      "context": [],
+      "questionIds": [
+        "q3"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-4",
+      "context": [],
+      "questionIds": [
+        "q4"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-5",
+      "context": [],
+      "questionIds": [
+        "q5"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-6",
+      "context": [],
+      "questionIds": [
+        "q6"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-7",
+      "context": [],
+      "questionIds": [
+        "q7"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-8",
+      "label": "Item 8",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $\\mathbb{C}$ o conjunto dos números complexos."
+        }
+      ],
+      "questionIds": [
+        "q8-1",
+        "q8-2"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-9",
+      "label": "Item 9",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Os satélites artificiais são utilizados para diversos fins e a altitude a que são colocados depende do fim a que se destinam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Admita que a Terra é uma esfera."
+        },
+        {
+          "type": "paragraph",
+          "text": "A Figura 2 apresenta um esquema em que se pode observar a superfície terrestre coberta por um satélite, quando este se encontra numa certa posição."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2020-f2-figura-2.webp",
+          "alt": "Esquema de um satélite a altitude h sobre a Terra, esfera de raio R, com a calote esférica de raio r coberta pelo satélite.",
+          "caption": "Figura 2",
+          "sourcePage": 5
+        },
+        {
+          "type": "paragraph",
+          "text": "Nesta figura,"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$R$ é o raio, em quilómetros, da Terra;",
+            "$h$ é a altitude, em quilómetros, do satélite ($h>0$)",
+            "$r$ é o raio, em quilómetros, da base da calote esférica cuja superfície é coberta pelo satélite ($0<r<R$)",
+            "as grandezas $h$ e $r$ podem relacionar-se por meio da igualdade $r=\\dfrac{R}{h+R}\\sqrt{h^2+2hR}$"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que, para cada posição do satélite, a percentagem da área da superfície terrestre coberta pelo satélite é dada por $50\\left(1-\\sqrt{1-\\left(\\dfrac{r}{R}\\right)^2}\\right)$"
+        }
+      ],
+      "questionIds": [
+        "q9-1",
+        "q9-2"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-10",
+      "label": "Item 10",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Sejam $f$ e $g$ as funções, de domínio $\\mathbb{R}$, definidas, respetivamente, por $f(x)=x^2$ e $g(x)=\\cos x$"
+        }
+      ],
+      "questionIds": [
+        "q10-1",
+        "q10-2"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-11",
+      "label": "Item 11",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $h$ a função, de domínio $]-\\infty,4[$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "h(x)=\\begin{cases} 1+x e^{x-1} & \\text{se } x\\le 1 \\\\[4pt] \\dfrac{\\sqrt{x}-1}{\\operatorname{sen}(x-1)} & \\text{se } 1<x<4 \\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 11.1. e 11.2. sem recorrer à calculadora."
+        }
+      ],
+      "questionIds": [
+        "q11-1",
+        "q11-2"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-12",
+      "label": "Item 12",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ uma função, de domínio $]0,+\\infty[$, cuja derivada, $f'$, de domínio $]0,+\\infty[$, é dada por"
+        },
+        {
+          "type": "math",
+          "tex": "f'(x)=\\dfrac{2+\\ln x}{x}"
+        }
+      ],
+      "questionIds": [
+        "q12-1",
+        "q12-2"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1-1",
+      "number": "1.1.",
+      "parentNumber": "1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine uma equação do plano $EFG$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente essa equação na forma $ax+by+cz+d=0$"
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Um vetor normal ao plano $EFG$ é $(3,-6,2)$. A equação do plano é da forma $3x-6y+2z+d=0$. Como o plano passa por $G(5,3,6)$, tem-se $15-18+12+d=0$, donde $d=-9$."
+        },
+        {
+          "type": "math",
+          "tex": "3x-6y+2z-9=0"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Identificar o vetor de coordenadas $(3,-6,2)$ como um vetor normal ao plano $EFG$",
+          "points": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $3x-6y+2z+d=0$",
+          "points": 5,
+          "sourcePage": 4
+        },
+        {
+          "id": "r3",
+          "label": "Determinar o valor de $d$",
+          "points": 5,
+          "sourcePage": 4
+        },
+        {
+          "id": "r4",
+          "label": "Escrever uma equação do plano pedido",
+          "points": 3,
+          "detail": "$3x-6y+2z-9=0$ ou outra equação equivalente, na forma pedida. O 2.º processo oficial (identificar um vetor $\\vec{u}$ normal ao plano; escrever $\\overrightarrow{GP}\\cdot\\vec{u}=0$; escrever $3(x-5)-6(y-3)+2(z-6)=0$; obter a equação) é igualmente aceite.",
+          "sourcePage": 4
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      }
+    },
+    {
+      "id": "q1-2",
+      "number": "1.2.",
+      "parentNumber": "1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine a equação reduzida da superfície esférica que passa nos oito vértices do cubo."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O centro da superfície esférica é o centro do cubo, ponto médio de $[AG]$: $(6,2,5)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O raio é a distância do centro a um vértice, por exemplo $A(7,1,4)$: $r=\\sqrt{(7-6)^2+(1-2)^2+(4-5)^2}=\\sqrt{3}$."
+        },
+        {
+          "type": "math",
+          "tex": "(x-6)^2+(y-2)^2+(z-5)^2=3"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar as coordenadas do centro da superfície esférica",
+          "points": 7,
+          "sourcePage": 4
+        },
+        {
+          "id": "r2",
+          "label": "Determinar o raio da superfície esférica",
+          "points": 7,
+          "sourcePage": 4
+        },
+        {
+          "id": "r3",
+          "label": "Escrever a equação reduzida da superfície esférica",
+          "points": 6,
+          "detail": "$\\left((x-6)^2+(y-2)^2+(z-5)^2=3\\right)$. O 2.º processo oficial é igualmente aceite.",
+          "sourcePage": 4
+        }
+      ],
+      "points": 20,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      }
+    },
+    {
+      "id": "q2",
+      "number": "2.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere um cubo $[MNPQRSTU]$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Escolhem-se, ao acaso, três vértices distintos desse cubo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é a probabilidade de o plano por eles definido conter uma das faces do cubo?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{7}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{3}{7}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{8}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{3}{8}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "quick": {
+        "estimatedSeconds": 25,
+        "explanation": "Há ${}^{8}C_3=56$ conjuntos de três vértices distintos. Cada uma das 6 faces do cubo tem 4 vértices, pelo que há $6\\times{}^{4}C_3=24$ triplas que definem o plano de uma face. Assim, a probabilidade é $\\dfrac{24}{56}=\\dfrac{3}{7}$. Opção B."
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (B) (critério de classificação definitivo)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      }
+    },
+    {
+      "id": "q3",
+      "number": "3.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $E$ o espaço amostral associado a uma certa experiência aleatória."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sejam $A$ e $B$ dois acontecimentos ($A\\subset E$ e $B\\subset E$)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$P(A)=0{,}3$ ; $P(B)=0{,}4$",
+            "$P(\\overline{A}\\cup\\overline{B})=0{,}9$"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine o valor da probabilidade condicionada $P(A\\mid(A\\cup B))$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado na forma de fração irredutível."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $P(\\overline{A}\\cup\\overline{B})=1-P(A\\cap B)$, pelo que $P(A\\cap B)=1-0{,}9=0{,}1$."
+        },
+        {
+          "type": "math",
+          "tex": "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=0{,}3+0{,}4-0{,}1=0{,}6"
+        },
+        {
+          "type": "math",
+          "tex": "P(A\\mid(A\\cup B))=\\dfrac{P(A\\cap(A\\cup B))}{P(A\\cup B)}=\\dfrac{P(A)}{P(A\\cup B)}=\\dfrac{0{,}3}{0{,}6}=\\dfrac{1}{2}"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $P(A\\mid(A\\cup B))=\\dfrac{P(A\\cap(A\\cup B))}{P(A\\cup B)}$",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Obter $P(A\\cap(A\\cup B))=P(A)$",
+          "points": 4,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Determinar $P(A\\cap B)$",
+          "points": 5,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Obter $P(A\\cup B)$",
+          "points": 4,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Obter o valor pedido $\\left(\\dfrac{1}{2}\\right)$",
+          "points": 1,
+          "sourcePage": 5
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q4",
+      "number": "4.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere todos os números naturais superiores a $9999$ e inferiores a $22\\,000$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Destes números, quantos se podem escrever com os algarismos $0$, $1$, $2$ e $3$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "192"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "236"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "384"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "512"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "quick": {
+        "estimatedSeconds": 30,
+        "explanation": "Se o algarismo dos milhares for $1$, os quatro algarismos restantes têm $4^4=256$ escolhas. Se for $2$, o algarismo das centenas só pode ser $0$ ou $1$ (para o número ser inferior a $22\\,000$), dando $2\\times4^3=128$ números. No total, $256+128=384$. Opção C."
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (C) (critério de classificação definitivo)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q5",
+      "number": "5.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Dados dois números reais positivos, sabe-se que a soma dos seus logaritmos na base $8$ é igual a $\\dfrac{1}{3}$"
+        },
+        {
+          "type": "paragraph",
+          "text": "A que é igual o produto desses dois números?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "3"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "8"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "9"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "quick": {
+        "estimatedSeconds": 20,
+        "explanation": "Sejam $a$ e $b$ os números. Tem-se $\\log_8 a+\\log_8 b=\\log_8(ab)=\\dfrac{1}{3}$, pelo que $ab=8^{1/3}=2$. Opção A."
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (A) (critério de classificação definitivo)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q6",
+      "number": "6.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "De uma progressão aritmética $(u_n)$ sabe-se que o sétimo termo é igual ao dobro do segundo e que a soma dos doze primeiros termos é igual a $57$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se ainda que $500$ é termo da sucessão $(u_n)$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine a ordem deste termo."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "math",
+          "tex": "\\begin{cases} u_7=2u_2 \\\\ S_{12}=57 \\end{cases}"
+        },
+        {
+          "type": "math",
+          "tex": "\\begin{cases} u_1+6r=2(u_1+r) \\\\ \\dfrac{u_1+u_1+11r}{2}\\times 12=57 \\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Da primeira equação obtém-se $u_1=4r$; substituindo na segunda, $12(4r)+66r=114r=57$, donde $r=\\dfrac{1}{2}$ e $u_1=2$."
+        },
+        {
+          "type": "math",
+          "tex": "u_n=2+(n-1)\\dfrac{1}{2}=\\dfrac{1}{2}n+\\dfrac{3}{2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $u_n=500$, vem $\\dfrac{1}{2}n+\\dfrac{3}{2}=500$, donde $n=997$. A ordem pedida é $997$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\begin{cases}u_7=2u_2\\\\S_{12}=57\\end{cases}$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\begin{cases}u_1+6r=2(u_1+r)\\\\\\dfrac{u_1+u_1+11r}{2}\\times12=57\\end{cases}$ (ou um sistema equivalente, nas variáveis $u_1$ e $r$)",
+          "points": 4,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Obter o valor de $r$",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Obter o valor de $u_1$",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $\\dfrac{1}{2}n+\\dfrac{3}{2}=500$ (ou equivalente)",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r6",
+          "label": "Obter a ordem pedida ($997$)",
+          "points": 2,
+          "sourcePage": 5
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q7",
+      "number": "7.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $(v_n)$ a sucessão definida por"
+        },
+        {
+          "type": "math",
+          "tex": "v_n=\\begin{cases} n & \\text{se } n<10 \\\\[4pt] 1+\\dfrac{1}{n} & \\text{se } n\\ge 10 \\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das afirmações seguintes é verdadeira?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "A sucessão $(v_n)$ tem limite nulo."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "A sucessão $(v_n)$ é divergente."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "A sucessão $(v_n)$ é limitada."
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "A sucessão $(v_n)$ é monótona."
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "quick": {
+        "estimatedSeconds": 25,
+        "explanation": "Para $n<10$, $v_n=n$ assume valores de $1$ a $9$; para $n\\ge10$, $v_n=1+\\dfrac{1}{n}$ assume valores entre $1$ e $1{,}1$. Logo $1\\le v_n\\le9$ para todo o $n$, pelo que a sucessão é limitada. Opção C."
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (C) (critério de classificação definitivo)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q8-1",
+      "number": "8.1.",
+      "parentNumber": "8.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Resolva este item sem recorrer à calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja $z_1=\\dfrac{2}{1-i}+\\dfrac{4}{i^5}$ e seja $z_2$ um número complexo tal que $|z_2|=\\sqrt{5}$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que, no plano complexo, o afixo de $z_1\\times z_2$ tem coordenadas positivas e iguais."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine $z_2$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente a resposta na forma $a+bi$, com $a,b\\in\\mathbb{R}$"
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Como $i^5=i$, tem-se $z_1=\\dfrac{2}{1-i}+\\dfrac{4}{i}=1+i-4i=1-3i$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja $z_2=a+bi$. Então $z_1\\times z_2=(1-3i)(a+bi)=(a+3b)+i(b-3a)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "As coordenadas do afixo são positivas e iguais, logo $a+3b=b-3a$, isto é, $b=-2a$."
+        },
+        {
+          "type": "paragraph",
+          "text": "De $|z_2|=\\sqrt{5}$ vem $a^2+b^2=5$, pelo que $a^2+4a^2=5$, ou seja, $a=\\pm1$. Como $a+3b=a-6a=-5a>0$, tem-se $a=-1$ e $b=2$."
+        },
+        {
+          "type": "math",
+          "tex": "z_2=-1+2i"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Identificar $i^5$ com $i$",
+          "points": 1,
+          "detail": "O 2.º processo oficial é igualmente aceite.",
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $z_1=\\dfrac{2i+4(1-i)}{(1-i)i}$ ou $z_1=\\dfrac{2(1+i)}{(1-i)(1+i)}+\\dfrac{4(-i)}{i(-i)}$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Obter $z_1=1-3i$",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r4",
+          "label": "Obter $z_1\\times z_2=a+3b+i(b-3a)$, considerando $z_2=a+bi$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $a+3b=b-3a$",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r6",
+          "label": "Resolver a equação em ordem a $a$ (ou em ordem a $b$)",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r7",
+          "label": "Determinar $|z_2|$, em função de $b$ (ou em função de $a$)",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r8",
+          "label": "Resolver a equação $|z_2|=\\sqrt{5}$",
+          "points": 3,
+          "sourcePage": 6
+        },
+        {
+          "id": "r9",
+          "label": "Concluir que $z_2=-1+2i$",
+          "points": 3,
+          "sourcePage": 6
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 6
+      }
+    },
+    {
+      "id": "q8-2",
+      "number": "8.2.",
+      "parentNumber": "8.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $k$ um número real."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que $k+i$ é uma das raízes quadradas do número complexo $3-4i$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $k$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-1$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-2$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "quick": {
+        "estimatedSeconds": 25,
+        "explanation": "Tem-se $(k+i)^2=3-4i$, isto é, $k^2-1+2ki=3-4i$. Da parte imaginária vem $2k=-4$, donde $k=-2$; a parte real confirma $k^2-1=3$. Opção D."
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (D) (critério de classificação definitivo)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 6
+      }
+    },
+    {
+      "id": "q9-1",
+      "number": "9.1.",
+      "parentNumber": "9.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual é a percentagem da área da superfície terrestre coberta por um satélite se o raio da base da calote esférica for igual a $\\dfrac{3}{5}$ do raio da Terra?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "20%"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "15%"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "10%"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "5%"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "quick": {
+        "estimatedSeconds": 20,
+        "explanation": "Com $\\dfrac{r}{R}=\\dfrac{3}{5}$, a percentagem é $50\\left(1-\\sqrt{1-\\left(\\dfrac{3}{5}\\right)^2}\\right)=50\\left(1-\\dfrac{4}{5}\\right)=10\\%$. Opção C."
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (C) (critério de classificação definitivo)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6
+      }
+    },
+    {
+      "id": "q9-2",
+      "number": "9.2.",
+      "parentNumber": "9.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere que o raio da Terra é $6400\\,\\text{km}$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, recorrendo às capacidades gráficas da calculadora, a percentagem da área da superfície terrestre coberta por um satélite se a altitude deste for igual ao raio da base da respetiva calote esférica."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado arredondado às unidades."
+        },
+        {
+          "type": "paragraph",
+          "text": "Não justifique a validade do resultado obtido na calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "apresente uma equação que lhe permita resolver o problema;",
+            "reproduza, num referencial, o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora que lhe permite(m) resolver a equação e apresente as coordenadas do(s) ponto(s) relevante(s) arredondadas às centésimas;",
+            "apresente o valor pedido arredondado às unidades."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Se, nos cálculos intermédios, proceder a arredondamentos, conserve, no mínimo, duas casas decimais."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Com $R=6400$ km e $h=r$, a igualdade $r=\\dfrac{R}{h+R}\\sqrt{h^2+2hR}$ dá"
+        },
+        {
+          "type": "math",
+          "tex": "r=\\dfrac{6400}{r+6400}\\sqrt{r^2+12800r}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Recorrendo às capacidades gráficas da calculadora para resolver a equação, obtém-se a percentagem pedida, arredondada às unidades: $23\\%$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Apresentar a equação $r=\\dfrac{6400}{r+6400}\\sqrt{r^2+12800r}$",
+          "points": 6,
+          "detail": "Notas oficiais: se a equação apresentada não for equivalente, esta etapa vale 0 pontos; se não for apresentada qualquer equação, vale 0 pontos e as restantes etapas são pontuadas de acordo com o desempenho evidenciado.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Reproduzir o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora que permite(m) resolver a equação",
+          "points": 5,
+          "detail": "Se não for apresentado o referencial, a pontuação é desvalorizada em 1 ponto.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Apresentar as coordenadas do(s) ponto(s) relevante(s)",
+          "points": 4,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar o valor pedido ($23\\%$)",
+          "points": 5,
+          "sourcePage": 7
+        }
+      ],
+      "points": 20,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 7
+      }
+    },
+    {
+      "id": "q10-1",
+      "number": "10.1.",
+      "parentNumber": "10.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual é o declive da reta tangente ao gráfico da função $f\\circ g$ no ponto de abcissa $\\dfrac{\\pi}{4}$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-2$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-1$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "2"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "quick": {
+        "estimatedSeconds": 30,
+        "explanation": "Tem-se $(f\\circ g)(x)=f(g(x))=(\\cos x)^2$. A derivada é $-2\\cos x\\operatorname{sen}x=-\\operatorname{sen}(2x)$. Em $x=\\dfrac{\\pi}{4}$, o declive é $-\\operatorname{sen}\\left(\\dfrac{\\pi}{2}\\right)=-1$. Opção B."
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (B) (critério de classificação definitivo)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 7
+      }
+    },
+    {
+      "id": "q10-2",
+      "number": "10.2.",
+      "parentNumber": "10.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Mostre, recorrendo ao teorema de Bolzano-Cauchy, que a equação $f(x)=g(x)$ tem, pelo menos, uma solução no intervalo $]0,\\dfrac{\\pi}{3}[$"
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "A função $f-g$ é contínua em $\\left[0,\\dfrac{\\pi}{3}\\right]$, pois $f$ e $g$ são contínuas em $\\mathbb{R}$."
+        },
+        {
+          "type": "math",
+          "tex": "(f-g)(0)=0^2-\\cos 0=-1<0"
+        },
+        {
+          "type": "math",
+          "tex": "(f-g)\\left(\\dfrac{\\pi}{3}\\right)=\\left(\\dfrac{\\pi}{3}\\right)^2-\\cos\\left(\\dfrac{\\pi}{3}\\right)=\\dfrac{\\pi^2}{9}-\\dfrac{1}{2}>0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo $(f-g)(0)<0<(f-g)\\left(\\dfrac{\\pi}{3}\\right)$. Pelo teorema de Bolzano-Cauchy, existe pelo menos um $c$ no intervalo tal que $(f-g)(c)=0$, isto é, $f(c)=g(c)$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Referir que a função $f-g$ é contínua em $\\left[0,\\dfrac{\\pi}{3}\\right]$",
+          "points": 3,
+          "detail": "O enunciado apresenta o intervalo $]0,\\pi/3[$; os critérios oficiais referem o intervalo $[0,\\pi/3]$.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Calcular $(f-g)(0)$",
+          "points": 4,
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Calcular $(f-g)\\left(\\dfrac{\\pi}{3}\\right)$",
+          "points": 4,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Referir que $(f-g)(0)<0<(f-g)\\left(\\dfrac{\\pi}{3}\\right)$",
+          "points": 4,
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Concluir o pretendido",
+          "points": 1,
+          "sourcePage": 7
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 7
+      }
+    },
+    {
+      "id": "q11-1",
+      "number": "11.1.",
+      "parentNumber": "11.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Averigue se a função $h$ é contínua em $x=1$"
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $h(1)=1+1\\cdot e^0=2$ e $\\displaystyle\\lim_{x\\to1^-}h(x)=\\lim_{x\\to1^-}\\left(1+x e^{x-1}\\right)=2$."
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to1^+}h(x)=\\lim_{x\\to1^+}\\dfrac{\\sqrt{x}-1}{\\operatorname{sen}(x-1)}=\\lim_{x\\to1^+}\\dfrac{(\\sqrt{x}-1)(\\sqrt{x}+1)}{(\\sqrt{x}+1)\\operatorname{sen}(x-1)}"
+        },
+        {
+          "type": "math",
+          "tex": "=\\lim_{x\\to1^+}\\dfrac{1}{\\sqrt{x}+1}\\times\\lim_{x\\to1^+}\\dfrac{x-1}{\\operatorname{sen}(x-1)}=\\dfrac{1}{2}\\times\\lim_{x\\to1^+}\\dfrac{1}{\\dfrac{\\operatorname{sen}(x-1)}{x-1}}=\\dfrac{1}{2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $\\displaystyle\\lim_{x\\to1^+}h(x)=\\dfrac{1}{2}\\ne2=\\lim_{x\\to1^-}h(x)$, a função $h$ não é contínua em $x=1$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $\\lim_{x\\to1^-}h(x)$ (ou determinar $h(1)$): escrever $\\lim_{x\\to1^-}h(x)=\\lim_{x\\to1^-}(1+x e^{x-1})$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Obter $\\lim_{x\\to1^-}h(x)=2$",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\lim_{x\\to1^+}h(x)=\\lim_{x\\to1^+}\\dfrac{\\sqrt{x}-1}{\\operatorname{sen}(x-1)}$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $\\lim_{x\\to1^+}\\dfrac{\\sqrt{x}-1}{\\operatorname{sen}(x-1)}=\\lim_{x\\to1^+}\\dfrac{(\\sqrt{x}-1)(\\sqrt{x}+1)}{(\\sqrt{x}+1)\\operatorname{sen}(x-1)}$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $\\lim_{x\\to1^+}\\dfrac{(\\sqrt{x}-1)(\\sqrt{x}+1)}{(\\sqrt{x}+1)\\operatorname{sen}(x-1)}=\\lim_{x\\to1^+}\\dfrac{1}{\\sqrt{x}+1}\\times\\lim_{x\\to1^+}\\dfrac{x-1}{\\operatorname{sen}(x-1)}$",
+          "points": 3,
+          "sourcePage": 8
+        },
+        {
+          "id": "r6",
+          "label": "Escrever $\\lim_{x\\to1^+}\\dfrac{1}{\\sqrt{x}+1}\\times\\lim_{x\\to1^+}\\dfrac{x-1}{\\operatorname{sen}(x-1)}=\\dfrac{1}{2}\\times\\lim_{x\\to1^+}\\dfrac{1}{\\dfrac{\\operatorname{sen}(x-1)}{x-1}}$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r7",
+          "label": "Escrever $\\dfrac{1}{2}\\times\\lim_{x\\to1^+}\\dfrac{1}{\\dfrac{\\operatorname{sen}(x-1)}{x-1}}=\\dfrac{1}{2}\\times\\lim_{y\\to0^+}\\dfrac{1}{\\dfrac{\\operatorname{sen}y}{y}}$",
+          "points": 2,
+          "detail": "Com $y=x-1$.",
+          "sourcePage": 8
+        },
+        {
+          "id": "r8",
+          "label": "Obter $\\lim_{x\\to1^+}h(x)=\\dfrac{1}{2}$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r9",
+          "label": "Concluir que a função $h$ não é contínua em $x=1$",
+          "points": 1,
+          "sourcePage": 8
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 7
+      }
+    },
+    {
+      "id": "q11-2",
+      "number": "11.2.",
+      "parentNumber": "11.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Mostre que o gráfico da função $h$ tem uma assíntota horizontal e apresente uma equação dessa assíntota."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Como o domínio é $]-\\infty,4[$, estuda-se o limite quando $x\\to-\\infty$, usando o ramo $h(x)=1+x e^{x-1}$."
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to-\\infty}h(x)=\\lim_{x\\to-\\infty}\\left(1+x e^{x-1}\\right)=1+\\dfrac{1}{e}\\lim_{x\\to-\\infty}\\dfrac{x}{e^{-x}}"
+        },
+        {
+          "type": "math",
+          "tex": "=1-\\dfrac{1}{e}\\lim_{x\\to-\\infty}\\dfrac{-x}{e^{-x}}=1-\\dfrac{1}{e}\\lim_{y\\to+\\infty}\\dfrac{y}{e^y}=1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, a reta de equação $y=1$ é uma assíntota horizontal do gráfico de $h$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\lim_{x\\to-\\infty}h(x)=\\lim_{x\\to-\\infty}(1+x e^{x-1})$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\lim_{x\\to-\\infty}(1+x e^{x-1})=1+\\lim_{x\\to-\\infty}(x e^{x-1})$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Obter $1+\\lim_{x\\to-\\infty}(x e^{x-1})=1+\\dfrac{1}{e}\\lim_{x\\to-\\infty}\\dfrac{x}{e^{-x}}$",
+          "points": 5,
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $1+\\dfrac{1}{e}\\lim_{x\\to-\\infty}\\dfrac{x}{e^{-x}}=1-\\dfrac{1}{e}\\times\\lim_{x\\to-\\infty}\\dfrac{-x}{e^{-x}}$",
+          "points": 4,
+          "sourcePage": 8
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $1-\\dfrac{1}{e}\\times\\lim_{x\\to-\\infty}\\dfrac{-x}{e^{-x}}=1-\\dfrac{1}{e}\\times\\lim_{y\\to+\\infty}\\dfrac{1}{\\dfrac{e^y}{y}}$",
+          "points": 2,
+          "detail": "Com $y=-x$.",
+          "sourcePage": 8
+        },
+        {
+          "id": "r6",
+          "label": "Obter $\\lim_{x\\to-\\infty}h(x)=1$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r7",
+          "label": "Concluir que a equação da assíntota horizontal do gráfico da função $h$ é $y=1$",
+          "points": 1,
+          "sourcePage": 8
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 8
+      }
+    },
+    {
+      "id": "q12-1",
+      "number": "12.1.",
+      "parentNumber": "12.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Resolva este item sem recorrer à calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Estude a função $f$ quanto ao sentido das concavidades do seu gráfico e quanto à existência de pontos de inflexão."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta, apresente:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "o(s) intervalo(s) em que o gráfico de $f$ tem concavidade voltada para baixo;",
+            "o(s) intervalo(s) em que o gráfico de $f$ tem concavidade voltada para cima;",
+            "a(s) abcissa(s) do(s) ponto(s) de inflexão do gráfico de $f$"
+          ]
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "math",
+          "tex": "f''(x)=\\dfrac{\\left(\\dfrac{1}{x}\\right)x-(2+\\ln x)}{x^2}=\\dfrac{-1-\\ln x}{x^2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "O zero de $f''$ é a solução de $-1-\\ln x=0$, isto é, $x=e^{-1}=\\dfrac{1}{e}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para $0<x<\\dfrac{1}{e}$, $f''(x)>0$; para $x>\\dfrac{1}{e}$, $f''(x)<0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, o gráfico de $f$ tem concavidade voltada para cima em $\\left]0,\\dfrac{1}{e}\\right]$ e concavidade voltada para baixo em $\\left[\\dfrac{1}{e},+\\infty\\right[$. A abcissa do ponto de inflexão é $\\dfrac{1}{e}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $f''(x)$",
+          "points": 3,
+          "detail": "Nota oficial: se for evidente a intenção de determinar a segunda derivada da função, a pontuação mínima a atribuir nesta etapa é 1 ponto.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $f''(x)=0$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Obter o zero de $f''$",
+          "points": 4,
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar um quadro de sinal de $f''$ e de sentido da concavidade do gráfico de $f$ (ou equivalente)",
+          "points": 5,
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Referir que o gráfico de $f$ tem concavidade voltada para cima em $\\left]0,\\dfrac{1}{e}\\right]$",
+          "points": 1,
+          "detail": "Nota oficial: referir $\\left]0,\\dfrac{1}{e}\\right[$ em vez de $\\left]0,\\dfrac{1}{e}\\right]$ é considerado cumprido.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Referir que o gráfico de $f$ tem concavidade voltada para baixo em $\\left[\\dfrac{1}{e},+\\infty\\right[$",
+          "points": 1,
+          "detail": "Nota oficial: referir $\\left]\\dfrac{1}{e},+\\infty\\right[$ em vez de $\\left[\\dfrac{1}{e},+\\infty\\right[$ é considerado cumprido.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r7",
+          "label": "Indicar a abcissa do ponto de inflexão do gráfico da função $f$ ($\\dfrac{1}{e}$)",
+          "points": 1,
+          "sourcePage": 9
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 9
+      }
+    },
+    {
+      "id": "q12-2",
+      "number": "12.2.",
+      "parentNumber": "12.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $\\displaystyle\\lim_{x\\to1}\\dfrac{f(x)-f(1)}{1-x^2}$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-2$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-1$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "0"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "2"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "quick": {
+        "estimatedSeconds": 30,
+        "explanation": "Tem-se $f'(1)=\\dfrac{2+\\ln1}{1}=2$. Como $\\dfrac{f(x)-f(1)}{x-1}\\to f'(1)=2$ e $1-x^2=-(x-1)(x+1)$, o limite é $-2\\times\\dfrac{1}{2}=-1$. Opção B."
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (B) (critério de classificação definitivo)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 9
+      }
+    }
+  ],
+  "content": {
+    "status": "validated",
+    "revision": 1,
+    "updatedAt": "2026-12-21"
+  }
+}

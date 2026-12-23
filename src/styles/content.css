@@ -1,0 +1,360 @@
+.rich-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  font-size: 0.98rem;
+  line-height: 1.68;
+}
+
+.rich-p {
+  margin: 0;
+}
+
+.question-statement {
+  color: var(--ink);
+  font-size: 1.04rem;
+  line-height: 1.72;
+}
+
+.question-statement .rich-p + .rich-p {
+  margin-top: 2px;
+}
+
+.context-panel {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface-soft);
+}
+
+.context-panel summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 14px;
+  color: var(--ink-soft);
+  font-size: 0.79rem;
+  font-weight: 800;
+  letter-spacing: 0.025em;
+  line-height: 1.35;
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.context-panel summary::-webkit-details-marker {
+  display: none;
+}
+
+.context-panel summary svg {
+  flex: none;
+  color: var(--muted);
+  transition: transform 0.16s ease;
+}
+
+.context-panel[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.quick-context summary svg {
+  display: none;
+}
+
+.context-content {
+  padding: 4px 14px 15px;
+  border-top: 1px dashed var(--line);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.62;
+}
+
+.quick-context .context-content {
+  padding-top: 13px;
+}
+
+.solution-content {
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.rich-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.rich-list li {
+  padding-left: 0.15rem;
+}
+
+.rich-list li::marker {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.rich-quote {
+  margin: 0;
+  padding: 10px 14px;
+  border-left: 3px solid var(--coral);
+  border-radius: 0 10px 10px 0;
+  background: var(--coral-pale);
+  color: var(--ink-soft);
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-style: italic;
+}
+
+.math-inline {
+  display: inline;
+  white-space: nowrap;
+}
+
+.math-inline .katex {
+  font-size: 1.04em;
+}
+
+.math-block {
+  max-width: 100%;
+  padding: 4px 2px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  font-size: 1em;
+  -webkit-overflow-scrolling: touch;
+}
+
+.math-block .katex-display {
+  margin: 0.45em 0;
+  padding: 2px 0;
+}
+
+.math-block .katex-display > .katex {
+  font-size: 1.05em;
+}
+
+.math-fallback {
+  padding: 2px 5px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface-soft);
+  color: inherit;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+}
+
+pre.math-fallback {
+  overflow-x: auto;
+  padding: 10px 12px;
+}
+
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: var(--surface);
+  -webkit-overflow-scrolling: touch;
+}
+
+.rich-table {
+  width: 100%;
+  min-width: 280px;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.rich-table th,
+.rich-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.rich-table th:last-child,
+.rich-table td:last-child {
+  border-right: 0;
+}
+
+.rich-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.rich-table th {
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.rich-table td {
+  color: var(--ink-soft);
+}
+
+.figure {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 2px 0;
+}
+
+.figure-open {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: #fff;
+  cursor: zoom-in;
+}
+
+.figure-open img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 460px;
+  object-fit: contain;
+  user-select: none;
+}
+
+.figure-zoom-hint {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: rgba(14, 23, 51, 0.82);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 750;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+.figure figcaption {
+  padding: 0 2px;
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.figure-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  background: rgba(9, 15, 36, 0.95);
+  color: #ffffff;
+}
+
+.figure-modal-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.figure-modal-caption {
+  overflow: hidden;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.figure-modal-controls {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+}
+
+.zoom-readout {
+  min-width: 42px;
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+  text-align: center;
+}
+
+.figure-stage {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  background:
+    radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    rgba(255, 255, 255, 0.04);
+  background-size: 20px 20px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.figure-stage:active {
+  cursor: grabbing;
+}
+
+.figure-stage img {
+  display: block;
+  max-width: 92%;
+  max-height: 92%;
+  transform-origin: center center;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+  user-select: none;
+  will-change: transform;
+}
+
+.figure-modal-tip {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.72rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .rich-content {
+    font-size: 0.95rem;
+    line-height: 1.66;
+  }
+
+  .question-statement {
+    font-size: 0.98rem;
+  }
+
+  .figure-modal {
+    padding: 10px;
+  }
+
+  .figure-modal-caption {
+    font-size: 0.74rem;
+  }
+
+  .figure-stage img {
+    max-width: 100%;
+    max-height: 100%;
+  }
+}

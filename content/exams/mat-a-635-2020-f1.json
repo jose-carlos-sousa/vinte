@@ -1,0 +1,2019 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-a-635-2020-f1",
+  "slug": "mat-a-635-2020-f1",
+  "title": "Matemática A · Prova 635 · 1.ª Fase 2020",
+  "subtitle": "Exame Final Nacional do Ensino Secundário",
+  "subject": {
+    "name": "Matemática A",
+    "code": "635",
+    "shortName": "Matemática A",
+    "slug": "matematica-a"
+  },
+  "year": 2020,
+  "phase": "first",
+  "phaseLabel": "1.ª Fase",
+  "version": "1",
+  "durationMinutes": 150,
+  "toleranceMinutes": 30,
+  "totalPoints": 200,
+  "summary": "Prova completa de Matemática A (635), 1.ª fase de 2020, com 4 itens obrigatórios (5.1., 5.2., 7.1. e 7.2.) e escolha dos 8 melhores entre os restantes 14 itens.",
+  "topics": [
+    "combinatoria",
+    "funcoes",
+    "geometria",
+    "sucessoes",
+    "trigonometria",
+    "complexos"
+  ],
+  "documents": [
+    {
+      "id": "mat-a-635-2020-f1-exam",
+      "role": "exam",
+      "title": "Exame Final Nacional de Matemática A, Prova 635, 1.ª Fase, 2020 · Enunciado",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2020/Matem%C3%A1tica%20A%20-%20635/1-f/EX-MatA635-F1-2020_net.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2020/Matem%C3%A1tica%20A%20-%20635/1-f/EX-MatA635-F1-2020_net.pdf",
+      "fetchedAt": "2026-12-21T15:02:06.708Z",
+      "sha256": "622034768249a7c3fde789e52c79db3ce38cc629534ce3c0f7abe6050a32d379",
+      "pageCount": 8,
+      "version": "VD"
+    },
+    {
+      "id": "mat-a-635-2020-f1-criteria",
+      "role": "criteria",
+      "title": "Critérios de Classificação Definitivos · Matemática A 635, 1.ª Fase, 2020",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2020/Matem%C3%A1tica%20A%20-%20635/1-f/EX-MatA635-F1-2020-CC-VD_net.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2020/Matem%C3%A1tica%20A%20-%20635/1-f/EX-MatA635-F1-2020-CC-VD_net.pdf",
+      "fetchedAt": "2026-12-21T15:02:06.844Z",
+      "sha256": "e6c06eafeb853be9ecd1cb8f79044e7b208347df42241fc4e3f684406c38fd1f",
+      "pageCount": 9,
+      "version": "VD"
+    }
+  ],
+  "scoring": {
+    "sections": [
+      {
+        "id": "obrigatorios",
+        "label": "Itens obrigatórios",
+        "description": "As respostas a estes 4 itens contribuem obrigatoriamente para a classificação final.",
+        "slots": [
+          {
+            "id": "s-5-1",
+            "label": "5.1.",
+            "questionIds": [
+              "q5-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-5-2",
+            "label": "5.2.",
+            "questionIds": [
+              "q5-2"
+            ],
+            "points": 20
+          },
+          {
+            "id": "s-7-1",
+            "label": "7.1.",
+            "questionIds": [
+              "q7-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-7-2",
+            "label": "7.2.",
+            "questionIds": [
+              "q7-2"
+            ],
+            "points": 20
+          }
+        ],
+        "subtotal": 72
+      },
+      {
+        "id": "opcionais",
+        "label": "Restantes itens",
+        "description": "Dos restantes 14 itens, apenas contribuem para a classificação final os 8 cujas respostas obtenham melhor pontuação.",
+        "pick": 8,
+        "slots": [
+          {
+            "id": "s-1-1",
+            "label": "1.1.",
+            "questionIds": [
+              "q1-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-1-2",
+            "label": "1.2.",
+            "questionIds": [
+              "q1-2"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-2",
+            "label": "2.",
+            "questionIds": [
+              "q2"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-3-1",
+            "label": "3.1.",
+            "questionIds": [
+              "q3-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-3-2",
+            "label": "3.2.",
+            "questionIds": [
+              "q3-2"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-4-1",
+            "label": "4.1.",
+            "questionIds": [
+              "q4-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-4-2",
+            "label": "4.2.",
+            "questionIds": [
+              "q4-2"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-6",
+            "label": "6.",
+            "questionIds": [
+              "q6"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-8",
+            "label": "8.",
+            "questionIds": [
+              "q8"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-9-1",
+            "label": "9.1.",
+            "questionIds": [
+              "q9-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-9-2",
+            "label": "9.2.",
+            "questionIds": [
+              "q9-2"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-9-3",
+            "label": "9.3.",
+            "questionIds": [
+              "q9-3"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-10-1",
+            "label": "10.1.",
+            "questionIds": [
+              "q10-1"
+            ],
+            "points": 16
+          },
+          {
+            "id": "s-10-2",
+            "label": "10.2.",
+            "questionIds": [
+              "q10-2"
+            ],
+            "points": 16
+          }
+        ],
+        "subtotal": 128
+      }
+    ],
+    "totalPoints": 200
+  },
+  "groups": [
+    {
+      "id": "g-1",
+      "label": "Item 1",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Considere a sucessão $(u_n)$ de termo geral"
+        },
+        {
+          "type": "math",
+          "tex": "u_n=\\dfrac{8n-4}{n+1}"
+        }
+      ],
+      "questionIds": [
+        "q1-1",
+        "q1-2"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-2",
+      "label": "Item 2",
+      "context": [],
+      "questionIds": [
+        "q2"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-3",
+      "label": "Item 3",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Um saco contém bolas azuis e bolas brancas, indistinguíveis ao tato. Cada bola tem uma única cor e só existem bolas azuis e bolas brancas no saco."
+        }
+      ],
+      "questionIds": [
+        "q3-1",
+        "q3-2"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-4",
+      "label": "Item 4",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $\\mathbb{C}$ o conjunto dos números complexos."
+        }
+      ],
+      "questionIds": [
+        "q4-1",
+        "q4-2"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-5",
+      "label": "Item 5",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 1, está representado, num referencial o.n. $Oxyz$, um cilindro reto."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2020-f1-figura-1.webp",
+          "alt": "Cilindro reto em referencial o.n. Oxyz, com o ponto A no eixo Oy e o ponto B no eixo Ox como centros das bases, e o ponto C na circunferência de centro B.",
+          "caption": "Figura 1",
+          "sourcePage": 5
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "o ponto $A$ pertence ao eixo $Oy$ e é o centro de uma das bases do cilindro, e o ponto $B$ pertence ao eixo $Ox$ e é o centro da outra base;",
+            "o ponto $C$ pertence à circunferência de centro $B$ que delimita uma das bases do cilindro;",
+            "o plano $ABC$ é definido pela equação $3x+4y+4z-12=0$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 5.1. e 5.2. sem recorrer à calculadora."
+        }
+      ],
+      "questionIds": [
+        "q5-1",
+        "q5-2"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-6",
+      "label": "Item 6",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 2, estão representados, num referencial o.n. $xOy$, os pontos $S$, $T$ e $U$ e a reta $r$ de equação $y=2x+4$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2020-f1-figura-2.webp",
+          "alt": "Reta r de equação y = 2x + 4 em referencial o.n. xOy, com S na interseção com o eixo Oy, T na interseção com o eixo Ox e U no eixo Ox à esquerda de T; o ângulo STU está assinalado.",
+          "caption": "Figura 2",
+          "sourcePage": 5
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "os pontos $S$ e $T$ são, respetivamente, os pontos de intersecção da reta $r$ com os eixos $Oy$ e $Ox$;",
+            "o ponto $U$ pertence ao eixo $Ox$ e tem abcissa inferior à do ponto $T$."
+          ]
+        }
+      ],
+      "questionIds": [
+        "q6"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-7",
+      "label": "Item 7",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "O mecanismo de manivela-biela é composto por uma manivela de comprimento fixo, que efetua um movimento de rotação (sempre no mesmo sentido), e por uma biela, também de comprimento fixo, que transforma esse movimento de rotação no movimento alternado de translação de um pistão."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na Figura 3, está representado esse mecanismo."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2020-f1-figura-3.webp",
+          "alt": "Esquema de um mecanismo de manivela-biela em duas posições, com a manivela, a biela e o pistão identificados.",
+          "caption": "Figura 3",
+          "sourcePage": 6
+        },
+        {
+          "type": "paragraph",
+          "text": "Na Figura 4, está representado um esquema do mecanismo descrito."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2020-f1-figura-4.webp",
+          "alt": "Esquema do mecanismo com centro O, ponto M, ponto P do pistão, pontos A e B de distância mínima e máxima, manivela [OM] de comprimento 1 e distância d assinalada.",
+          "caption": "Figura 4",
+          "sourcePage": 6
+        },
+        {
+          "type": "paragraph",
+          "text": "Relativamente a esta figura, sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "o ponto $P$ representa o pistão;",
+            "o segmento de reta $[OM]$ representa a manivela, que tem $1$ cm de comprimento;",
+            "o segmento de reta $[MP]$ representa a biela;",
+            "os pontos $A$ e $B$ são os pontos em que a distância do pistão ao centro de rotação da manivela, $O$, é mínima e máxima, respetivamente;",
+            "os pontos $O$, $A$, $P$ e $B$ são colineares."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que o movimento de rotação da manivela se inicia quando o pistão se encontra na posição $B$ e que a manivela descreve voltas completas a uma frequência angular constante."
+        },
+        {
+          "type": "paragraph",
+          "text": "Admita que a função que dá, em centímetros, a distância do pistão ao ponto $O$, em função do tempo, $t$, em segundos, contado a partir do instante em que é iniciado o movimento, é dada por"
+        },
+        {
+          "type": "math",
+          "tex": "d(t)=\\cos t+\\sqrt{9-\\operatorname{sen}^2 t},\\quad t\\ge0"
+        },
+        {
+          "type": "paragraph",
+          "text": "(o argumento das funções seno e cosseno está expresso em radianos)"
+        }
+      ],
+      "questionIds": [
+        "q7-1",
+        "q7-2"
+      ],
+      "sourcePages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "g-8",
+      "label": "Item 8",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 5, estão representados, num referencial o.n. $xOy$, a circunferência trigonométrica, a reta $r$ de equação $x=1$, e um ponto $A$, de ordenada $a$ ($a>1$), pertencente à reta $r$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Está também representada a semirreta $\\dot{O}A$, que intersecta a circunferência trigonométrica no ponto $B$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2020-f1-figura-5.webp",
+          "alt": "Circunferência trigonométrica em referencial xOy, reta vertical r de equação x = 1 e pontos A, de ordenada a, e B na interseção da semirreta OA com a circunferência.",
+          "caption": "Figura 5",
+          "sourcePage": 7
+        }
+      ],
+      "questionIds": [
+        "q8"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-9",
+      "label": "Item 9",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ a função definida em $]-\\infty,2]$ por $f(x)=x+\\ln(e^x+1)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 9.1. e 9.2. sem recorrer à calculadora."
+        }
+      ],
+      "questionIds": [
+        "q9-1",
+        "q9-2",
+        "q9-3"
+      ],
+      "sourcePages": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "g-10",
+      "label": "Item 10",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $g$ a função, de domínio $\\mathbb{R}$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "g(x)=\\begin{cases}1+\\dfrac{\\operatorname{sen}x}{1-e^x} & \\text{se } x<0,\\\\ 0 & \\text{se } x=0,\\\\ x^2\\ln x & \\text{se } x>0.\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 10.1. e 10.2. sem recorrer à calculadora."
+        }
+      ],
+      "questionIds": [
+        "q10-1",
+        "q10-2"
+      ],
+      "sourcePages": [
+        8
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1-1",
+      "number": "1.1.",
+      "parentNumber": "1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude a sucessão $(u_n)$ quanto à monotonia."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critérios oficiais: este item pode ser resolvido por, pelo menos, quatro processos. No 1.º processo, tem-se:"
+        },
+        {
+          "type": "math",
+          "tex": "u_{n+1}=\\dfrac{8(n+1)-4}{(n+1)+1}=\\dfrac{8n+4}{n+2}"
+        },
+        {
+          "type": "math",
+          "tex": "u_{n+1}-u_n=\\dfrac{8n+4}{n+2}-\\dfrac{8n-4}{n+1}=\\dfrac{12}{(n+1)(n+2)}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $\\dfrac{12}{(n+1)(n+2)}>0$ para qualquer $n\\in\\mathbb{N}$, conclui-se que a sucessão $(u_n)$ é crescente."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Obter $u_{n+1}=\\dfrac{8n+4}{n+2}$",
+          "points": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": "r2",
+          "label": "Obter $u_{n+1}-u_n=\\dfrac{12}{(n+1)(n+2)}$",
+          "points": 6,
+          "sourcePage": 4
+        },
+        {
+          "id": "r3",
+          "label": "Referir que $\\dfrac{12}{(n+1)(n+2)}>0$, para qualquer $n\\in\\mathbb{N}$",
+          "points": 5,
+          "sourcePage": 4
+        },
+        {
+          "id": "r4",
+          "label": "Concluir que a sucessão $(u_n)$ é crescente",
+          "points": 2,
+          "detail": "Nota oficial: se for apresentada a derivada da função, de domínio $\\mathbb{N}$, definida por $u(n)=\\dfrac{8n-4}{n+1}$, a classificação a atribuir à resposta é $0$ pontos.",
+          "sourcePage": 4
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      }
+    },
+    {
+      "id": "q1-2",
+      "number": "1.2.",
+      "parentNumber": "1.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ a função, de domínio $]-\\infty,8[$, definida por $f(x)=\\log_2(8-x)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A que é igual $\\displaystyle\\lim_{n\\to+\\infty} f(u_n)$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-\\infty$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$+\\infty$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (A)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "sucessoes",
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 5
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "Como $u_n=8-\\dfrac{12}{n+1}\\to 8^-$, tem-se $8-u_n\\to0^+$ e, portanto, $\\log_2(8-u_n)\\to-\\infty$. Opção A."
+      }
+    },
+    {
+      "id": "q2",
+      "number": "2.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Quatro pessoas vão escolher, cada uma e em segredo, um dos seguintes números: $1$, $2$, $3$, $4$ e $5$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é a probabilidade de exatamente duas delas escolherem o número $5$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0{,}1530$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0{,}1532$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0{,}1534$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0{,}1536$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 5
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "A probabilidade é dada por ${}^{4}C_2\\times\\left(\\dfrac{1}{5}\\right)^2\\times\\left(\\dfrac{4}{5}\\right)^2=\\dfrac{96}{625}=0{,}1536$. Opção D."
+      }
+    },
+    {
+      "id": "q3-1",
+      "number": "3.1.",
+      "parentNumber": "3.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Retiram-se ao acaso, sucessivamente e sem reposição, duas bolas do saco."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sejam $A$ e $B$ os acontecimentos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$A$: «A primeira bola retirada é azul»",
+            "$B$: «A segunda bola retirada é branca»"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que $P(A\\cap B)=\\dfrac{1}{3}P(A)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Justifique que inicialmente existia um número ímpar de bolas azuis no saco."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sugestão: comece por designar por $a$ o número de bolas azuis e por $b$ o número de bolas brancas que existiam inicialmente no saco."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critérios oficiais: este item pode ser resolvido por, pelo menos, dois processos. Designe-se por $a$ o número de bolas azuis e por $b$ o número de bolas brancas que existiam inicialmente no saco."
+        },
+        {
+          "type": "paragraph",
+          "text": "No 1.º processo, tem-se:"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{P(A\\cap B)}{P(A)}=\\dfrac{1}{3}\\iff P(B\\mid A)=\\dfrac{1}{3}"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{b}{a+b-1}=\\dfrac{1}{3}\\iff a=2b+1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $a$ é um número ímpar."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\dfrac{P(A\\cap B)}{P(A)}=\\dfrac{1}{3}$",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $P(B\\mid A)=\\dfrac{1}{3}$",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\dfrac{b}{a+b-1}=\\dfrac{1}{3}$",
+          "points": 6,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Obter $a=2b+1$",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Concluir que $a$ é um número ímpar",
+          "points": 2,
+          "sourcePage": 5
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q3-2",
+      "number": "3.2.",
+      "parentNumber": "3.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere que se alterou a constituição inicial do saco e que, neste, estão agora oito bolas azuis e sete bolas brancas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pretende-se colocar todas estas bolas em dez caixas numeradas de $1$ a $10$, de tal forma que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "cada caixa com número par tenha, pelo menos, uma bola azul;",
+            "cada caixa com número ímpar tenha, pelo menos, uma bola branca;",
+            "cada caixa tenha, no máximo, duas bolas."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nestas condições, de quantas maneiras diferentes podem ficar colocadas as bolas nas dez caixas?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1176$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$2520$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$28\\,016$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$30\\,550$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 5
+      },
+      "quick": {
+        "estimatedSeconds": 55,
+        "explanation": "Cada caixa ímpar recebe obrigatoriamente uma bola branca e cada caixa par uma bola azul; restam $2$ bolas brancas e $3$ azuis, que têm de ocupar caixas distintas. Escolhem-se as $2$ caixas para as bolas brancas e, entre as restantes $8$, as $3$ para as azuis: ${}^{10}C_2\\times{}^{8}C_3=45\\times56=2520$. Opção B."
+      }
+    },
+    {
+      "id": "q4-1",
+      "number": "4.1.",
+      "parentNumber": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Resolva este item sem recorrer à calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere, em $\\mathbb{C}$, a equação $z^2=\\overline{z}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que, no plano complexo, os afixos dos números complexos não nulos que são soluções desta equação são os vértices de um polígono regular."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine o perímetro desse polígono."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critérios oficiais: este item pode ser resolvido por, pelo menos, dois processos. No 1.º processo, seja $z=\\rho e^{i\\theta}$, com $\\rho>0$."
+        },
+        {
+          "type": "math",
+          "tex": "z^2=\\rho^2e^{2i\\theta},\\qquad \\overline{z}=\\rho e^{-i\\theta}"
+        },
+        {
+          "type": "math",
+          "tex": "\\rho^2e^{2i\\theta}=\\rho e^{-i\\theta}\\iff \\rho^2=\\rho\\land 2\\theta=-\\theta+2k\\pi,\\ k\\in\\mathbb{Z}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $\\rho>0$, obtém-se $\\rho=1$. Da equação $3\\theta=2k\\pi$ resultam as soluções não nulas $z_1=1$, $z_2=e^{2\\pi i/3}$ e $z_3=e^{4\\pi i/3}$."
+        },
+        {
+          "type": "math",
+          "tex": "|z_1-z_2|=\\sqrt{3}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Os afixos formam um triângulo equilátero de lado $\\sqrt{3}$, pelo que o perímetro é $3\\sqrt{3}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Identificar $z^2$ com $\\rho^2e^{2i\\theta}$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Identificar $\\overline{z}$ com $\\rho e^{-i\\theta}$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\rho^2e^{2i\\theta}=\\rho e^{-i\\theta}$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $\\rho^2=\\rho\\land 2\\theta=-\\theta+2k\\pi,\\ k\\in\\mathbb{Z}$",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Obter o valor de $\\rho$ ($1$)",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r6",
+          "label": "Resolver a equação $2\\theta=-\\theta+2k\\pi,\\ k\\in\\mathbb{Z}$, em ordem a $\\theta$",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r7",
+          "label": "Determinar $|z_1-z_2|$, sendo $z_1$ e $z_2$ duas das soluções não nulas da equação $z^2=\\overline{z}$",
+          "points": 5,
+          "sourcePage": 6
+        },
+        {
+          "id": "r8",
+          "label": "Reconhecer que o polígono é um triângulo",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r9",
+          "label": "Obter o perímetro do polígono ($3\\sqrt{3}$)",
+          "points": 2,
+          "sourcePage": 6
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q4-2",
+      "number": "4.2.",
+      "parentNumber": "4.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere, em $\\mathbb{C}$, a condição $\\operatorname{Re}(z)\\times\\operatorname{Im}(z)=1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Em qual das opções seguintes pode estar representado, no plano complexo, o conjunto de pontos definido por esta condição?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "image",
+              "assetId": "mat-a-635-2020-f1-figura-6.webp",
+              "alt": "Gráfico da opção (A): ramos de hipérbole no segundo e no quarto quadrantes, em referencial com eixo real Re z e eixo imaginário Im z."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "image",
+              "assetId": "mat-a-635-2020-f1-figura-7.webp",
+              "alt": "Gráfico da opção (B): parábola de concavidade voltada para cima com vértice na origem, em referencial com eixo real Re z e eixo imaginário Im z."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "image",
+              "assetId": "mat-a-635-2020-f1-figura-8.webp",
+              "alt": "Gráfico da opção (C): parábola de concavidade voltada para baixo com vértice na origem, em referencial com eixo real Re z e eixo imaginário Im z."
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "image",
+              "assetId": "mat-a-635-2020-f1-figura-9.webp",
+              "alt": "Gráfico da opção (D): ramos de hipérbole no primeiro e no terceiro quadrantes, em referencial com eixo real Re z e eixo imaginário Im z."
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 6
+      },
+      "quick": {
+        "estimatedSeconds": 25,
+        "explanation": "Fazendo $z=x+iy$, a condição $\\operatorname{Re}(z)\\times\\operatorname{Im}(z)=1$ corresponde a $xy=1$, cujo gráfico é uma hipérbole com ramos no primeiro e no terceiro quadrantes. Opção D."
+      }
+    },
+    {
+      "id": "q5-1",
+      "number": "5.1.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine $\\overline{BC}$, sabendo que o volume do cilindro é igual a $10\\pi$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O ponto $A$ pertence ao eixo $Oy$ e ao plano $ABC$: tem abcissa e cota nulas, pelo que $4y-12=0$, isto é, $A=(0,3,0)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O ponto $B$ pertence ao eixo $Ox$ e ao plano $ABC$: tem ordenada e cota nulas, pelo que $3x-12=0$, isto é, $B=(4,0,0)$."
+        },
+        {
+          "type": "math",
+          "tex": "\\overline{AB}=\\sqrt{(4-0)^2+(0-3)^2+(0-0)^2}=5"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como o cilindro é reto e as bases têm centros $A$ e $B$, o seu volume é $\\pi\\times\\overline{BC}^2\\times\\overline{AB}$."
+        },
+        {
+          "type": "math",
+          "tex": "\\pi\\times\\overline{BC}^2\\times5=10\\pi\\iff\\overline{BC}^2=2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $\\overline{BC}=\\sqrt{2}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar as coordenadas do ponto $A$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Determinar as coordenadas do ponto $B$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Determinar $\\overline{AB}$",
+          "points": 4,
+          "sourcePage": 6
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $\\pi\\times\\overline{BC}^2\\times\\overline{AB}=10\\pi$ (ou equivalente)",
+          "points": 4,
+          "sourcePage": 6
+        },
+        {
+          "id": "r5",
+          "label": "Obter o valor de $\\overline{BC}$ ($\\sqrt{2}$)",
+          "points": 4,
+          "sourcePage": 6
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6
+      }
+    },
+    {
+      "id": "q5-2",
+      "number": "5.2.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $P$ o ponto de coordenadas $(3,5,6)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine as coordenadas do ponto do plano $ABC$ que se encontra mais próximo do ponto $P$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Seja $r$ a reta que passa no ponto $P$ e é perpendicular ao plano $ABC$. Um vetor normal ao plano é $(3,4,4)$, pelo que"
+        },
+        {
+          "type": "math",
+          "tex": "(x,y,z)=(3,5,6)+k(3,4,4),\\quad k\\in\\mathbb{R}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Um ponto genérico da reta $r$ tem coordenadas $(3+3k,5+4k,6+4k)$. Substituindo na equação do plano $ABC$:"
+        },
+        {
+          "type": "math",
+          "tex": "3(3+3k)+4(5+4k)+4(6+4k)-12=0\\iff41+41k=0\\iff k=-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "O ponto pedido é $(3-3,5-4,6-4)=(0,1,2)$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $(x,y,z)=(3,5,6)+k(3,4,4),\\ k\\in\\mathbb{R}$",
+          "points": 5,
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Escrever as coordenadas de um ponto genérico da reta $r$, em função de $k$",
+          "points": 3,
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Obter uma equação na variável $k$, substituindo $x$, $y$ e $z$ na equação do plano $ABC$ pelas coordenadas de um ponto genérico da reta $r$",
+          "points": 4,
+          "sourcePage": 6
+        },
+        {
+          "id": "r4",
+          "label": "Obter o valor de $k$",
+          "points": 3,
+          "sourcePage": 6
+        },
+        {
+          "id": "r5",
+          "label": "Obter as coordenadas do ponto pedido ($(0,1,2)$)",
+          "points": 5,
+          "sourcePage": 6
+        }
+      ],
+      "points": 20,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6
+      }
+    },
+    {
+      "id": "q6",
+      "number": "6.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual dos valores seguintes é o valor, aproximado às centésimas, da amplitude, em radianos, do ângulo $STU$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$4{,}25$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$2{,}68$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$2{,}03$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1{,}82$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "trigonometria",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 7
+      },
+      "quick": {
+        "estimatedSeconds": 70,
+        "explanation": "A reta $y=2x+4$ interseta os eixos em $S=(0,4)$ e $T=(-2,0)$. O ângulo $STU$ é o ângulo entre o vetor $\\overrightarrow{TS}=(2,4)$ e o semieixo negativo $Ox$, pelo que $\\cos\\angle STU=\\dfrac{(2,4)\\cdot(-1,0)}{\\sqrt{20}}=\\dfrac{-1}{\\sqrt{5}}$ e $\\angle STU\\approx2{,}03$ rad. Opção C."
+      }
+    },
+    {
+      "id": "q7-1",
+      "number": "7.1.",
+      "parentNumber": "7.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual é, em centímetros, o comprimento da biela neste mecanismo?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$2$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$3$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$4$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$5$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "trigonometria",
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 7
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "De $d(t)=\\cos t+\\sqrt{9-\\operatorname{sen}^2t}$, a distância máxima é $4$ cm, atingida em $t=0$. Como a manivela tem $1$ cm e, na posição de distância máxima, a manivela e a biela estão alinhadas, o comprimento da biela é $4-1=3$ cm. Opção B."
+      }
+    },
+    {
+      "id": "q7-2",
+      "number": "7.2.",
+      "parentNumber": "7.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Durante os primeiros cinco segundos, após o início do movimento, registou-se, num certo instante $t_0$, a distância do pistão ao ponto $O$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que, dois segundos após esse instante, a distância do pistão ao ponto $O$ diminuiu $25\\%$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, recorrendo às capacidades gráficas da calculadora, a distância, em centímetros, arredondada às décimas, do pistão ao ponto $O$ no instante $t_0$, sabendo-se que este valor existe e é único."
+        },
+        {
+          "type": "paragraph",
+          "text": "Não justifique a validade do resultado obtido na calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "apresente uma equação que lhe permita resolver o problema;",
+            "reproduza, num referencial, o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora que lhe permite(m) resolver a equação e apresente as coordenadas do(s) ponto(s) relevante(s) arredondadas às centésimas;",
+            "apresente o valor pedido em centímetros, arredondado às décimas."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Se, nos cálculos intermédios, proceder a arredondamentos, conserve, no mínimo, duas casas decimais."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "A distância diminuiu $25\\%$, pelo que a distância dois segundos após $t_0$ é $0{,}75$ da distância em $t_0$. A equação que traduz o problema é"
+        },
+        {
+          "type": "math",
+          "tex": "\\cos(t+2)+\\sqrt{9-\\operatorname{sen}^2(t+2)}=0{,}75\\left(\\cos t+\\sqrt{9-\\operatorname{sen}^2t}\\right)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reproduzindo na calculadora os gráficos das funções definidas pelos dois membros e determinando as coordenadas do ponto relevante, obtém-se o valor pedido, arredondado às décimas: $2{,}8$ cm."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Apresentar a equação $\\cos(t+2)+\\sqrt{9-\\operatorname{sen}^2(t+2)}=0{,}75\\left(\\cos t+\\sqrt{9-\\operatorname{sen}^2t}\\right)$ (ou uma equação equivalente)",
+          "points": 6,
+          "detail": "Nota 1: se a equação apresentada não traduzir corretamente o problema, a pontuação a atribuir nesta etapa é $0$ pontos. Nota 2: se não for apresentada qualquer equação, a pontuação a atribuir nesta etapa é $0$ pontos; as restantes etapas são pontuadas de acordo com o desempenho evidenciado.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Reproduzir o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora que permite(m) resolver a equação",
+          "points": 5,
+          "detail": "Nota 3: se não for apresentado o referencial, a pontuação a atribuir nesta etapa é desvalorizada em $1$ ponto.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Apresentar as coordenadas do(s) ponto(s) relevante(s)",
+          "points": 4,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar o valor pedido ($2{,}8$)",
+          "points": 5,
+          "sourcePage": 7
+        }
+      ],
+      "points": 20,
+      "topics": [
+        "trigonometria",
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 7
+      }
+    },
+    {
+      "id": "q8",
+      "number": "8.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual das expressões seguintes dá, em função de $a$, a abcissa do ponto $B$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{\\sqrt{a^2+1}}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\sqrt{a^2+1}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{\\sqrt{a^2-1}}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\sqrt{a^2-1}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (A)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "trigonometria",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 7
+      },
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "Como $A=(1,a)$, a reta $OA$ tem declive $a$; o ponto $B$ pertence à circunferência trigonométrica e à semirreta $OA$, pelo que as suas coordenadas são proporcionais a $(1,a)$ e verificam $x^2+y^2=1$. Assim, $B=\\left(\\dfrac{1}{\\sqrt{a^2+1}},\\dfrac{a}{\\sqrt{a^2+1}}\\right)$, pelo que a abcissa é $\\dfrac{1}{\\sqrt{a^2+1}}$. Opção A."
+      }
+    },
+    {
+      "id": "q9-1",
+      "number": "9.1.",
+      "parentNumber": "9.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "O gráfico de $f$ tem uma assíntota oblíqua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine uma equação dessa assíntota."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para $x\\to-\\infty$, tem-se $e^x+1\\to1$ e $\\ln(e^x+1)\\to0$. Comece-se por determinar o declive da assíntota:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to-\\infty}\\frac{f(x)}{x}=\\lim_{x\\to-\\infty}\\frac{x+\\ln(e^x+1)}{x}=\\lim_{x\\to-\\infty}\\left(1+\\frac{\\ln(e^x+1)}{x}\\right)=1+0=1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine-se agora o termo independente:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to-\\infty}(f(x)-x)=\\lim_{x\\to-\\infty}\\ln(e^x+1)=0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, a equação da assíntota oblíqua é $y=x$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\lim_{x\\to-\\infty}\\dfrac{f(x)}{x}=\\lim_{x\\to-\\infty}\\dfrac{x+\\ln(e^x+1)}{x}$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\lim_{x\\to-\\infty}\\dfrac{x+\\ln(e^x+1)}{x}=\\lim_{x\\to-\\infty}\\left(1+\\dfrac{\\ln(e^x+1)}{x}\\right)$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\lim_{x\\to-\\infty}\\left(1+\\dfrac{\\ln(e^x+1)}{x}\\right)=1+\\lim_{x\\to-\\infty}\\dfrac{\\ln(e^x+1)}{x}$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Determinar $\\lim_{x\\to-\\infty}\\dfrac{\\ln(e^x+1)}{x}$",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Obter $\\lim_{x\\to-\\infty}\\dfrac{f(x)}{x}=1$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r6",
+          "label": "Escrever $\\lim_{x\\to-\\infty}(f(x)-x)=\\lim_{x\\to-\\infty}(x+\\ln(e^x+1)-x)$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r7",
+          "label": "Obter $\\lim_{x\\to-\\infty}(f(x)-x)=0$",
+          "points": 4,
+          "sourcePage": 8
+        },
+        {
+          "id": "r8",
+          "label": "Concluir que a equação da assíntota é $y=x$",
+          "points": 2,
+          "sourcePage": 8
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 7
+      }
+    },
+    {
+      "id": "q9-2",
+      "number": "9.2.",
+      "parentNumber": "9.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "A equação $f(x)=2x+1$ tem uma única solução."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine essa solução e apresente-a na forma $-\\ln k$, com $k>0$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "math",
+          "tex": "x+\\ln(e^x+1)=2x+1\\iff\\ln(e^x+1)=x+1"
+        },
+        {
+          "type": "math",
+          "tex": "e^x+1=e^{x+1}=e\\,e^x"
+        },
+        {
+          "type": "math",
+          "tex": "e^x(e-1)=1\\iff e^x=\\dfrac{1}{e-1}"
+        },
+        {
+          "type": "math",
+          "tex": "x=\\ln\\left(\\dfrac{1}{e-1}\\right)=-\\ln(e-1)"
+        },
+        {
+          "type": "paragraph",
+          "text": "A solução pedida é $-\\ln(e-1)$, com $k=e-1$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $x+\\ln(e^x+1)=2x+1$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Obter $e^x+1=e^{x+1}$",
+          "points": 4,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Obter $e^x=\\dfrac{1}{e-1}$",
+          "points": 5,
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Obter $x=\\ln\\left(\\dfrac{1}{e-1}\\right)$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r5",
+          "label": "Obter $x=-\\ln(e-1)$",
+          "points": 4,
+          "sourcePage": 8
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 8
+      }
+    },
+    {
+      "id": "q9-3",
+      "number": "9.3.",
+      "parentNumber": "9.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $h$ a função definida em $]-\\infty,2]$ por $h(x)=f(x)-x$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das expressões seguintes pode ser a expressão analítica da função $h^{-1}$, função inversa de $h$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$e^x-1$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1-e^x$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\ln(e^x-1)$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\ln(1-e^x)$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 16,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 8
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "Tem-se $h(x)=f(x)-x=\\ln(e^x+1)$. Resolvendo $y=\\ln(e^x+1)$ em ordem a $x$, vem $e^y=e^x+1$, $e^x=e^y-1$ e $x=\\ln(e^y-1)$. Logo, $h^{-1}(x)=\\ln(e^x-1)$. Opção C."
+      }
+    },
+    {
+      "id": "q10-1",
+      "number": "10.1.",
+      "parentNumber": "10.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Averigue se a função $g$ é contínua em $x=0$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Calcule-se o limite à esquerda:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to0^-}g(x)=\\lim_{x\\to0^-}\\left(1+\\dfrac{\\operatorname{sen}x}{1-e^x}\\right)=1+\\lim_{x\\to0^-}\\dfrac{\\operatorname{sen}x}{x}\\times\\lim_{x\\to0^-}\\dfrac{x}{1-e^x}=1-1=0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Calcule-se o limite à direita, usando $y=\\dfrac{1}{x}$:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to0^+}g(x)=\\lim_{x\\to0^+}(x^2\\ln x)=\\lim_{y\\to+\\infty}\\dfrac{-\\ln y}{y^2}=-\\lim_{y\\to+\\infty}\\dfrac{\\ln y}{y}\\times\\lim_{y\\to+\\infty}\\dfrac{1}{y}=0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $g(0)=0$ e $\\lim_{x\\to0^-}g(x)=\\lim_{x\\to0^+}g(x)=g(0)$, a função $g$ é contínua no ponto $0$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\lim_{x\\to0^-}g(x)=\\lim_{x\\to0^-}\\left(1+\\dfrac{\\operatorname{sen}x}{1-e^x}\\right)$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\lim_{x\\to0^-}\\left(1+\\dfrac{\\operatorname{sen}x}{1-e^x}\\right)=1+\\lim_{x\\to0^-}\\dfrac{\\operatorname{sen}x}{1-e^x}$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $1+\\lim_{x\\to0^-}\\dfrac{\\operatorname{sen}x}{1-e^x}=1+\\lim_{x\\to0^-}\\dfrac{\\operatorname{sen}x}{x}\\times\\lim_{x\\to0^-}\\dfrac{x}{1-e^x}$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $1+\\lim_{x\\to0^-}\\dfrac{\\operatorname{sen}x}{x}\\times\\lim_{x\\to0^-}\\dfrac{x}{1-e^x}=1-\\lim_{x\\to0^-}\\dfrac{x}{e^x-1}$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $1-\\lim_{x\\to0^-}\\dfrac{x}{e^x-1}=1-\\lim_{x\\to0^-}\\dfrac{1}{\\dfrac{e^x-1}{x}}$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r6",
+          "label": "Obter $\\lim_{x\\to0^-}g(x)=0$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r7",
+          "label": "Escrever $\\lim_{x\\to0^+}g(x)=\\lim_{x\\to0^+}(x^2\\ln x)$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r8",
+          "label": "Escrever $\\lim_{x\\to0^+}(x^2\\ln x)=\\lim_{y\\to+\\infty}\\left(\\dfrac{1}{y^2}\\ln\\dfrac{1}{y}\\right)$ (com $y=\\dfrac{1}{x}$)",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r9",
+          "label": "Escrever $\\lim_{y\\to+\\infty}\\left(\\dfrac{1}{y^2}\\ln\\dfrac{1}{y}\\right)=\\lim_{y\\to+\\infty}\\dfrac{-\\ln y}{y^2}$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r10",
+          "label": "Escrever $\\lim_{y\\to+\\infty}\\dfrac{-\\ln y}{y^2}=-\\lim_{y\\to+\\infty}\\dfrac{\\ln y}{y}\\times\\lim_{y\\to+\\infty}\\dfrac{1}{y}$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r11",
+          "label": "Obter $\\lim_{x\\to0^+}g(x)=0$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r12",
+          "label": "Referir que $g(0)=0$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r13",
+          "label": "Concluir que a função $g$ é contínua no ponto $0$",
+          "points": 1,
+          "sourcePage": 9
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 8
+      }
+    },
+    {
+      "id": "q10-2",
+      "number": "10.2.",
+      "parentNumber": "10.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude a função $g$ quanto à monotonia em $]0,+\\infty[$ e determine, caso existam, os extremos relativos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta, apresente o(s) intervalo(s) de monotonia."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Em $]0,+\\infty[$, tem-se $g(x)=x^2\\ln x$, pelo que"
+        },
+        {
+          "type": "math",
+          "tex": "g'(x)=2x\\ln x+x^2\\times\\dfrac{1}{x}=x(2\\ln x+1)"
+        },
+        {
+          "type": "math",
+          "tex": "g'(x)=0\\iff2\\ln x+1=0\\iff\\ln x=-\\dfrac{1}{2}\\iff x=e^{-1/2}=\\dfrac{1}{\\sqrt{e}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tem-se $g'(x)<0$ em $]0,\\frac{1}{\\sqrt{e}}[$ e $g'(x)>0$ em $]\\frac{1}{\\sqrt{e}},+\\infty[$, pelo que $g$ é decrescente em $]0,\\frac{1}{\\sqrt{e}}]$ e crescente em $[\\frac{1}{\\sqrt{e}},+\\infty[$."
+        },
+        {
+          "type": "math",
+          "tex": "g\\left(\\dfrac{1}{\\sqrt{e}}\\right)=\\left(\\dfrac{1}{\\sqrt{e}}\\right)^2\\ln\\left(\\dfrac{1}{\\sqrt{e}}\\right)=\\dfrac{1}{e}\\times\\left(-\\dfrac{1}{2}\\right)=-\\dfrac{1}{2e}"
+        },
+        {
+          "type": "paragraph",
+          "text": "A função $g$ atinge um mínimo relativo em $x=\\dfrac{1}{\\sqrt{e}}$, de valor $-\\dfrac{1}{2e}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $g'(x)$ em $]0,+\\infty[$",
+          "points": 4,
+          "detail": "Nota 1: se for evidente a intenção de determinar a derivada da função, a pontuação mínima a atribuir nesta etapa é $1$ ponto.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $g'(x)=0$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Determinar o zero de $g'$ em $]0,+\\infty[$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar um quadro de sinal de $g'$ e de monotonia de $g$ em $]0,+\\infty[$ (ou equivalente)",
+          "points": 5,
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Apresentar os intervalos de monotonia da função",
+          "points": 1,
+          "detail": "Nota 2: se for referido que a função $g$ é decrescente em $]0,\\frac{1}{\\sqrt{e}}[$, em vez de $]0,\\frac{1}{\\sqrt{e}}]$, e crescente em $]\\frac{1}{\\sqrt{e}},+\\infty[$, em vez de $[\\frac{1}{\\sqrt{e}},+\\infty[$, esta etapa deve ser considerada como cumprida.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Obter $g\\left(\\dfrac{1}{\\sqrt{e}}\\right)=-\\dfrac{1}{2e}$",
+          "points": 3,
+          "sourcePage": 9
+        }
+      ],
+      "points": 16,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 9
+      }
+    }
+  ],
+  "content": {
+    "status": "validated",
+    "revision": 1,
+    "updatedAt": "2026-12-21"
+  }
+}

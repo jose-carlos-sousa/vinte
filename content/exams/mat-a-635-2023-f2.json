@@ -1,0 +1,2214 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-a-635-2023-f2",
+  "slug": "mat-a-635-2023-f2",
+  "title": "Matemática A · Prova 635 · 2.ª Fase 2023",
+  "subtitle": "Exame Final Nacional do Ensino Secundário",
+  "subject": {
+    "name": "Matemática A",
+    "code": "635",
+    "shortName": "Matemática A",
+    "slug": "matematica-a"
+  },
+  "year": 2023,
+  "phase": "second",
+  "phaseLabel": "2.ª Fase",
+  "version": "1",
+  "durationMinutes": 150,
+  "toleranceMinutes": 30,
+  "totalPoints": 200,
+  "summary": "Prova completa de Matemática A (635), 2.ª fase de 2023, com 12 itens obrigatórios e escolha dos 3 melhores entre 6 itens opcionais.",
+  "topics": [
+    "combinatoria",
+    "funcoes",
+    "geometria",
+    "sucessoes",
+    "trigonometria",
+    "complexos"
+  ],
+  "documents": [
+    {
+      "id": "mat-a-635-2023-f2-exam",
+      "role": "exam",
+      "title": "Exame Final Nacional de Matemática A, Prova 635, 2.ª Fase, 2023 · Enunciado",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2023/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2023_net.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2023/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2023_net.pdf",
+      "fetchedAt": "2026-12-21T15:02:09.387Z",
+      "sha256": "0012d5507d753bc7f433adbf8383b5c3449c75cc4b6121839032e2b9f0afc927",
+      "pageCount": 8,
+      "version": "VD"
+    },
+    {
+      "id": "mat-a-635-2023-f2-criteria",
+      "role": "criteria",
+      "title": "Critérios de Classificação Definitivos · Matemática A 635, 2.ª Fase, 2023",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2023/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2023-CC-VD.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2023/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2023-CC-VD.pdf",
+      "fetchedAt": "2026-12-21T15:02:09.596Z",
+      "sha256": "96bb65b8ea814a4b8fa7093f940f270880f44dd8573adc6e72f91ecf3691594f",
+      "pageCount": 13,
+      "version": "VD"
+    }
+  ],
+  "scoring": {
+    "sections": [
+      {
+        "id": "obrigatorios",
+        "label": "Itens obrigatórios",
+        "description": "As respostas a estes 12 itens contribuem obrigatoriamente para a classificação final.",
+        "slots": [
+          {
+            "id": "s-1",
+            "label": "1.",
+            "questionIds": [
+              "q1"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-3",
+            "label": "3.",
+            "questionIds": [
+              "q3"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-5",
+            "label": "5.",
+            "questionIds": [
+              "q5"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-7",
+            "label": "7.",
+            "questionIds": [
+              "q7"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-8-1",
+            "label": "8.1.",
+            "questionIds": [
+              "q8-1"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-8-2",
+            "label": "8.2.",
+            "questionIds": [
+              "q8-2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-10",
+            "label": "10.",
+            "questionIds": [
+              "q10"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-11",
+            "label": "11.",
+            "questionIds": [
+              "q11"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-13",
+            "label": "13.",
+            "questionIds": [
+              "q13"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-14-1",
+            "label": "14.1.",
+            "questionIds": [
+              "q14-1"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-15",
+            "label": "15.",
+            "questionIds": [
+              "q15"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-16",
+            "label": "16.",
+            "questionIds": [
+              "q16"
+            ],
+            "points": 14
+          }
+        ],
+        "subtotal": 158
+      },
+      {
+        "id": "opcionais",
+        "label": "Itens opcionais",
+        "description": "Dos restantes 6 itens, apenas contribuem para a classificação final os 3 com melhor pontuação.",
+        "pick": 3,
+        "slots": [
+          {
+            "id": "s-2",
+            "label": "2.",
+            "questionIds": [
+              "q2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-4",
+            "label": "4.",
+            "questionIds": [
+              "q4"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-6",
+            "label": "6.",
+            "questionIds": [
+              "q6"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-9",
+            "label": "9.",
+            "questionIds": [
+              "q9"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-12",
+            "label": "12.",
+            "questionIds": [
+              "q12"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-14-2",
+            "label": "14.2.",
+            "questionIds": [
+              "q14-2"
+            ],
+            "points": 14
+          }
+        ],
+        "subtotal": 42
+      }
+    ],
+    "totalPoints": 200
+  },
+  "groups": [
+    {
+      "id": "g-1",
+      "context": [],
+      "questionIds": [
+        "q1"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-2",
+      "label": "Item 2",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Considere um triângulo equilátero $[ABC]$, com $\\overline{AB}=1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Unindo os pontos médios dos lados desse triângulo, obtém-se um segundo triângulo; unindo os pontos médios dos lados do segundo triângulo, obtém-se um terceiro triângulo. Continuando a proceder deste modo, obtém-se uma sequência de $n$ triângulos, sendo $n>4$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na Figura 1, representam-se os primeiros quatro triângulos da sequência."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2023-f2-figura-1.webp",
+          "alt": "Quatro triângulos equiláteros encaixados sucessivamente, obtidos unindo os pontos médios dos lados do triângulo anterior, com os vértices A, B e C assinalados no triângulo exterior.",
+          "caption": "Figura 1",
+          "sourcePage": 3
+        }
+      ],
+      "questionIds": [
+        "q2"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-3",
+      "context": [],
+      "questionIds": [
+        "q3"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-4",
+      "context": [],
+      "questionIds": [
+        "q4"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-5",
+      "label": "Item 5",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Uma certa composição geométrica é formada por $n$ hexágonos regulares inscritos em circunferências concêntricas, contidas num mesmo plano, de centro no ponto $V$, sendo $n\\ge 3$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A Figura 2 é um esquema de parte dessa composição, e nela estão representados três dos $n$ hexágonos que formam a composição."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2023-f2-figura-2.webp",
+          "alt": "Três hexágonos regulares concêntricos inscritos em circunferências tracejadas, com o centro comum V e eixos tracejados que passam por V.",
+          "caption": "Figura 2",
+          "sourcePage": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere o conjunto de pontos formado pelo ponto $V$ e pelos vértices de todos os hexágonos da composição."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que, selecionando, ao acaso, dois pontos desse conjunto, a probabilidade de estes serem vértices do mesmo hexágono é igual a $\\dfrac{5}{49}$."
+        }
+      ],
+      "questionIds": [
+        "q5"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-6",
+      "context": [],
+      "questionIds": [
+        "q6"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-7",
+      "context": [],
+      "questionIds": [
+        "q7"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-8",
+      "label": "Item 8",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 3, está representado, em referencial o.n. $Oxyz$, o prisma hexagonal reto $[ABCDEFGHIJKL]$, de bases $[ABCDEF]$ e $[GHIJKL]$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2023-f2-figura-3.webp",
+          "alt": "Prisma hexagonal reto ABCDEFGHIJKL em referencial Oxyz, com as bases ABCDEF e GHIJKL e a origem O no interior.",
+          "caption": "Figura 3",
+          "sourcePage": 5
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "as coordenadas dos vértices $A$ e $G$ do prisma são, respetivamente, $(4,0,0)$ e $\\left(12,\\dfrac{13}{2},2\\right)$;",
+            "a reta $EL$ é definida pela equação vetorial $(x,y,z)=(-2,-8,4)+k(3,4,0)$, $k\\in\\mathbb{R}$."
+          ]
+        }
+      ],
+      "questionIds": [
+        "q8-1",
+        "q8-2"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-9",
+      "label": "Item 9",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 4, está representado, em referencial o.n. $Oxy$, o retângulo $[OABC]$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2023-f2-figura-4.webp",
+          "alt": "Retângulo OABC em referencial Oxy, com A no semieixo positivo Ox, C no semieixo positivo Oy, D em [OA], E em [CB] e os segmentos [DC] e [DE].",
+          "caption": "Figura 4",
+          "sourcePage": 5
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "o ponto $A$ pertence ao semieixo positivo $Ox$;",
+            "o ponto $C$ pertence ao semieixo positivo $Oy$;",
+            "o ponto $D$ pertence ao segmento de reta $[OA]$;",
+            "o ponto $E$ pertence ao segmento de reta $[CB]$;",
+            "$\\overline{EB}=\\overline{OD}=\\dfrac{\\overline{OA}}{3}$;",
+            "$\\overline{OC}=\\dfrac{\\overline{OA}}{4}$;",
+            "$\\vec{DC}\\cdot\\vec{DE}=-7$."
+          ]
+        }
+      ],
+      "questionIds": [
+        "q9"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-10",
+      "label": "Item 10",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $g$ uma função par, diferenciável, de domínio $\\mathbb{R}\\setminus\\{-1,1\\}$, tal que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$\\displaystyle\\lim_{x\\to1^-}g(x)=+\\infty$;",
+            "$g(0)<0$;",
+            "$g'(x)<0$, $\\forall x\\in]-\\infty,-1[$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Em cada um dos referenciais o.n. $Oxy$ seguintes, I, II e III, estão representadas parte do gráfico de uma função e a assíntota a esse gráfico, de equação $x=-1$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2023-f2-figura-7.webp",
+          "alt": "Três referenciais I, II e III com parte do gráfico de uma função e a assíntota vertical tracejada de equação x = −1.",
+          "caption": "Referenciais I, II e III",
+          "sourcePage": 6
+        }
+      ],
+      "questionIds": [
+        "q10"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-11",
+      "label": "Item 11",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 5, está representado, no plano complexo, um triângulo equilátero, $[ABC]$, inscrito numa circunferência de centro na origem do referencial, $O$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O ponto $A$ pertence ao semieixo imaginário positivo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Os pontos $A$ e $B$ são os afixos dos números complexos $z_1$ e $z_2$, respetivamente."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2023-f2-figura-5.webp",
+          "alt": "Triângulo equilátero ABC inscrito numa circunferência centrada na origem O do plano complexo, com A no semieixo imaginário positivo, B no terceiro quadrante e C no quarto quadrante.",
+          "caption": "Figura 5",
+          "sourcePage": 6
+        }
+      ],
+      "questionIds": [
+        "q11"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-12",
+      "context": [],
+      "questionIds": [
+        "q12"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-13",
+      "context": [],
+      "questionIds": [
+        "q13"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-14",
+      "label": "Item 14",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Considere a função $f$, de domínio $]0,+\\infty[$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "f(x)=\\dfrac{\\ln x+2x}{x}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 14.1. e 14.2. sem recorrer à calculadora."
+        }
+      ],
+      "questionIds": [
+        "q14-1",
+        "q14-2"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-15",
+      "label": "Item 15",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 6, estão representados, em referencial o.n. $Oxy$, uma semicircunferência de raio $2$, e centro na origem do referencial, e o triângulo isósceles $[ABC]$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2023-f2-figura-6.webp",
+          "alt": "Semicircunferência de raio 2 centrada na origem O, triângulo isósceles ABC com A no semieixo positivo Ox, B no semieixo positivo Oy e C no semieixo negativo Ox, lado AB tangente à semicircunferência em T e ângulo AOT igual a α.",
+          "caption": "Figura 6",
+          "sourcePage": 8
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "o vértice $A$ pertence ao semieixo positivo $Ox$;",
+            "o vértice $B$ pertence ao semieixo positivo $Oy$;",
+            "o vértice $C$ pertence ao semieixo negativo $Ox$;",
+            "$\\overline{AB}=\\overline{BC}$;",
+            "o lado $[AB]$ é tangente à semicircunferência no ponto $T$;",
+            "$A\\hat{O}T=\\alpha$, $\\alpha\\in\\left]0,\\dfrac{\\pi}{2}\\right[$."
+          ]
+        }
+      ],
+      "questionIds": [
+        "q15"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "id": "g-16",
+      "context": [],
+      "questionIds": [
+        "q16"
+      ],
+      "sourcePages": [
+        8
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "number": "1.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $(u_n)$ uma sucessão tal que $\\lim u_n=0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das expressões seguintes pode ser termo geral de $(u_n)$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\left(1-\\dfrac{2}{n}\\right)^n$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-\\dfrac{n^2+1}{n}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{4n+3}{3n+4}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{(-1)^n}{n}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "O termo geral $\\frac{(-1)^n}{n}$ tende para 0, porque $(-1)^n$ é limitada e $\\frac{1}{n}\\to0$; as restantes expressões não tendem para 0. Opção D."
+      }
+    },
+    {
+      "id": "q2",
+      "number": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Mostre que a soma dos perímetros dos $n$ triângulos da sequência é menor do que $6$ unidades, qualquer que seja o valor de $n$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Os perímetros dos triângulos da sequência são $3$, $\\dfrac{3}{2}$, $\\dfrac{3}{4}$, ... , termos consecutivos de uma progressão geométrica de primeiro termo $3$ e razão $\\dfrac{1}{2}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A soma dos perímetros dos $n$ triângulos é"
+        },
+        {
+          "type": "math",
+          "tex": "S_n=3\\times\\dfrac{1-\\left(\\dfrac{1}{2}\\right)^n}{1-\\dfrac{1}{2}}=6\\left(1-\\left(\\dfrac{1}{2}\\right)^n\\right)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $1-\\left(\\dfrac{1}{2}\\right)^n<1$ é uma condição universal, tem-se $S_n<6$, qualquer que seja o valor de $n$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer que os perímetros dos triângulos da sequência são termos consecutivos de uma progressão geométrica",
+          "points": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": "r2",
+          "label": "Identificar a razão da progressão $\\left(\\dfrac{1}{2}\\right)$",
+          "points": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": "r3",
+          "label": "Identificar o primeiro termo da progressão ($3$)",
+          "points": 1,
+          "sourcePage": 4
+        },
+        {
+          "id": "r4",
+          "label": "Escrever uma expressão para a soma dos perímetros dos $n$ triângulos ($S_n=3\\times\\dfrac{1-(1/2)^n}{1-1/2}$, ou equivalente)",
+          "points": 3,
+          "detail": "1.º Processo dos critérios oficiais. No 2.º Processo, esta etapa também vale 3 pontos.",
+          "sourcePage": 4
+        },
+        {
+          "id": "r5",
+          "label": "Reconhecer que $1-\\left(\\dfrac{1}{2}\\right)^n<1$ é uma condição universal",
+          "points": 4,
+          "detail": "1.º Processo dos critérios oficiais (4 pontos). No 2.º Processo: calcular o limite da sucessão $S_n$ (3 pontos) e referir que $(S_n)$ é crescente (2 pontos).",
+          "sourcePage": 4
+        },
+        {
+          "id": "r6",
+          "label": "Concluir o pretendido",
+          "points": 2,
+          "detail": "1.º Processo dos critérios oficiais (2 pontos). No 2.º Processo, esta etapa vale 1 ponto.",
+          "sourcePage": 4
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      }
+    },
+    {
+      "id": "q3",
+      "number": "3.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere todos os números naturais de seis algarismos que é possível formar com os algarismos de $1$ a $9$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Destes números, quantos têm exatamente dois cincos?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "98 415"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "61 440"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "36 015"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "25 200"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "Para escolher as duas posições dos cincos há $\\binom{6}{2}=15$ possibilidades; cada uma das outras quatro posições pode ser ocupada por qualquer dos 8 algarismos diferentes de 5, dando $8^4=4096$ possibilidades. Assim, o total é $15\\times4096=61\\,440$ (opção B)."
+      }
+    },
+    {
+      "id": "q4",
+      "number": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $E$, conjunto finito, o espaço amostral associado a uma experiência aleatória, e sejam $A$ e $B$ dois acontecimentos ($A\\subset E$ e $B\\subset E$)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$A$ e $B$ são acontecimentos equiprováveis;",
+            "$P(\\overline{A})=0{,}6$;",
+            "$P(A\\cup\\overline{B})=0{,}7$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine o valor de $P((A\\cup\\overline{B})\\mid B)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado na forma de fração irredutível."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Como $P(\\overline{A})=0{,}6$, tem-se $P(A)=0{,}4$. Sendo $A$ e $B$ equiprováveis, $P(B)=P(A)=0{,}4$ e $P(\\overline{B})=0{,}6$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tem-se $(A\\cup\\overline{B})\\cap B=A\\cap B$. Por outro lado,"
+        },
+        {
+          "type": "math",
+          "tex": "P(A\\cup\\overline{B})=P(A)+P(\\overline{B})-P(A\\cap\\overline{B})"
+        },
+        {
+          "type": "paragraph",
+          "text": "donde $0{,}7=0{,}4+0{,}6-P(A\\cap\\overline{B})$, isto é, $P(A\\cap\\overline{B})=0{,}3$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $P(A\\cap B)=P(A)-P(A\\cap\\overline{B})=0{,}4-0{,}3=0{,}1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Finalmente,"
+        },
+        {
+          "type": "math",
+          "tex": "P((A\\cup\\overline{B})\\mid B)=\\dfrac{P((A\\cup\\overline{B})\\cap B)}{P(B)}=\\dfrac{P(A\\cap B)}{P(B)}=\\dfrac{0{,}1}{0{,}4}=\\dfrac{1}{4}"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $P((A\\cup\\overline{B})\\mid B)=\\dfrac{P((A\\cup\\overline{B})\\cap B)}{P(B)}$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Obter $P(A)$ ($0{,}4$)",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Reconhecer que $P(B)=P(A)$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Obter $P(\\overline{B})$ ($0{,}6$)",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Reconhecer que $(A\\cup\\overline{B})\\cap B=A\\cap B$",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r6",
+          "label": "Escrever $P(A\\cup\\overline{B})=P(A)+P(\\overline{B})-P(A\\cap\\overline{B})$ (ou equivalente)",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r7",
+          "label": "Obter $P(A\\cap\\overline{B})$ ($0{,}3$)",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r8",
+          "label": "Escrever $P(A\\cap B)=P(A)-P(A\\cap\\overline{B})$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r9",
+          "label": "Obter $P(A\\cap B)$ ($0{,}1$)",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r10",
+          "label": "Obter o valor pedido $\\left(\\dfrac{1}{4}\\right)$",
+          "points": 1,
+          "sourcePage": 5
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q5",
+      "number": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine o valor de $n$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O conjunto de pontos é formado pelo ponto $V$ e pelos vértices dos $n$ hexágonos, num total de $6n+1$ pontos. O número de casos possíveis é ${}^{6n+1}C_2$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Os casos favoráveis são os pares de vértices do mesmo hexágono: há $n$ hexágonos e, em cada um, ${}^{6}C_2$ pares, pelo que o número de casos favoráveis é ${}^{6}C_2\\times n$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim,"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{{}^{6}C_2\\times n}{{}^{6n+1}C_2}=\\dfrac{5}{49}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolvendo a equação, obtém-se $n=8$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Identificar o número de casos possíveis com ${}^{6n+1}C_2$ (ou com ${}^{6n+1}A_2$)",
+          "points": 4,
+          "detail": "Nota oficial 1: se a expressão apresentada não for equivalente a ${}^{6n+1}C_2$ (ou a ${}^{6n+1}A_2$), a pontuação a atribuir nesta etapa é 0 pontos.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Identificar o número de casos favoráveis com ${}^{6}C_2\\times n$ (ou, tendo em conta a etapa anterior, com ${}^{6}A_2\\times n$)",
+          "points": 4,
+          "detail": "Nota oficial 2: se a expressão apresentada não for equivalente a ${}^{6}C_2\\times n$ (ou, tendo em conta a etapa anterior, a ${}^{6}A_2\\times n$), a pontuação a atribuir nesta etapa é 0 pontos.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Escrever a equação $\\dfrac{{}^{6}C_2\\times n}{{}^{6n+1}C_2}=\\dfrac{5}{49}$ (ou equivalente)",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Obter o valor pedido ($8$)",
+          "points": 3,
+          "sourcePage": 5
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q6",
+      "number": "6.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ uma função, de domínio $\\mathbb{R}$, definida por $f(x)=a+e^{bx}$, em que $a$ e $b$ são números reais."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabendo que o gráfico da função $f$ contém os pontos de coordenadas $(1,5)$ e $(2,7)$, determine os valores de $a$ e de $b$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Como o gráfico de $f$ contém os pontos $(1,5)$ e $(2,7)$, tem-se $f(1)=5$ e $f(2)=7$, ou seja,"
+        },
+        {
+          "type": "math",
+          "tex": "a+e^b=5\\quad\\land\\quad a+e^{2b}=7"
+        },
+        {
+          "type": "paragraph",
+          "text": "Subtraindo as duas igualdades, obtém-se $e^{2b}-e^b=2$, isto é, $e^{2b}-e^b-2=0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fazendo $y=e^b$, vem $y^2-y-2=0$, donde $y=2$ ou $y=-1$. Como $e^b>0$, a condição $e^b=-1$ é impossível, pelo que $e^b=2$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $b=\\ln 2$ e $a=5-e^b=5-2=3$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer que $f(1)=5$ e que $f(2)=7$",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $a+e^b=5\\land a+e^{2b}=7$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Obter $e^{2b}-e^b-2=0$ (ou equivalente) ou $a^2-9a+18=0$ (ou equivalente)",
+          "points": 4,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Obter $e^b=2\\lor e^b=-1$ ou $a=6\\lor a=3$",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Reconhecer que $e^b=-1$ é uma condição impossível",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r6",
+          "label": "Obter os valores pedidos ($a=3$ e $b=\\ln 2$)",
+          "points": 2,
+          "sourcePage": 5
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q7",
+      "number": "7.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $\\displaystyle\\lim_{x\\to0}\\dfrac{\\operatorname{sen}(2x)}{x}$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "0"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{2}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "2"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 6
+      },
+      "quick": {
+        "estimatedSeconds": 25,
+        "explanation": "Usando o limite notável $\\lim_{x\\to0}\\frac{\\operatorname{sen}x}{x}=1$, tem-se $\\frac{\\operatorname{sen}(2x)}{x}=2\\cdot\\frac{\\operatorname{sen}(2x)}{2x}\\to2$. Opção D."
+      }
+    },
+    {
+      "id": "q8-1",
+      "number": "8.1.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual das seguintes equações define a superfície esférica de diâmetro $[AG]$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x-8)^2+\\left(y-\\dfrac{13}{4}\\right)^2+(z-1)^2=\\dfrac{441}{16}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x-8)^2+\\left(y-\\dfrac{13}{4}\\right)^2+(z-1)^2=\\dfrac{441}{4}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x-4)^2+y^2+z^2=\\dfrac{441}{16}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x-4)^2+y^2+z^2=\\dfrac{441}{4}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6
+      },
+      "parentNumber": "8.",
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "O centro é o ponto médio de $[AG]$: $\\left(\\frac{4+12}{2},\\frac{0+13/2}{2},\\frac{0+2}{2}\\right)=\\left(8,\\frac{13}{4},1\\right)$. O quadrado do raio é $\\frac{8^2+(13/2)^2+2^2}{4}=\\frac{441}{16}$. Logo a equação é $(x-8)^2+\\left(y-\\frac{13}{4}\\right)^2+(z-1)^2=\\frac{441}{16}$ (opção A)."
+      }
+    },
+    {
+      "id": "q8-2",
+      "number": "8.2.",
+      "parentNumber": "8.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Resolva este item sem recorrer à calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine as coordenadas do vértice $F$ do prisma."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "A reta $EL$ é perpendicular ao plano $ABC$, pelo que o vetor de coordenadas $(3,4,0)$ é um vetor normal ao plano $ABC$. O ponto $A(4,0,0)$ pertence a este plano, pelo que uma equação do plano $ABC$ é $3x+4y+d=0$, com $3\\times4+d=0$, isto é, $d=-12$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, o plano $ABC$ tem equação $3x+4y-12=0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A reta $FG$ é paralela à reta $EL$, pelo que as coordenadas do ponto $F$ são da forma"
+        },
+        {
+          "type": "math",
+          "tex": "\\left(12+3k,\\dfrac{13}{2}+4k,2\\right)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $F$ pertence ao plano $ABC$,"
+        },
+        {
+          "type": "math",
+          "tex": "3(12+3k)+4\\left(\\dfrac{13}{2}+4k\\right)-12=0"
+        },
+        {
+          "type": "paragraph",
+          "text": "ou seja, $50+25k=0$, donde $k=-2$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Portanto, o ponto $F$ tem coordenadas $\\left(6,-\\dfrac{3}{2},2\\right)$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer que a reta $EL$ é perpendicular ao plano $ABC$",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Identificar o vetor de coordenadas $(3,4,0)$ como vetor normal ao plano $ABC$",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $3x+4y+d=0$",
+          "points": 2,
+          "detail": "1.º Processo dos critérios oficiais (também é aceite o 2.º Processo).",
+          "sourcePage": 6
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $3\\times4+d=0$",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r5",
+          "label": "Obter o valor de $d$ ($-12$)",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r6",
+          "label": "Reconhecer que a reta $FG$ é paralela à reta $EL$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r7",
+          "label": "Reconhecer que as coordenadas do ponto $F$ são da forma $\\left(12+3k,\\dfrac{13}{2}+4k,2\\right)$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r8",
+          "label": "Escrever $3(12+3k)+4\\left(\\dfrac{13}{2}+4k\\right)-12=0$ (ou equivalente)",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r9",
+          "label": "Obter o valor de $k$ ($-2$)",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r10",
+          "label": "Obter o pedido $\\left(\\left(6,-\\dfrac{3}{2},2\\right)\\right)$",
+          "points": 1,
+          "sourcePage": 6
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6
+      }
+    },
+    {
+      "id": "q9",
+      "number": "9.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine $\\overline{OA}$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Seja $a$ a abcissa do ponto $A$. As coordenadas dos pontos $C$, $D$ e $E$ são, respetivamente,"
+        },
+        {
+          "type": "math",
+          "tex": "C=\\left(0,\\dfrac{a}{4}\\right),\\qquad D=\\left(\\dfrac{a}{3},0\\right),\\qquad E=\\left(\\dfrac{2a}{3},\\dfrac{a}{4}\\right)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $\\vec{DC}=\\left(-\\dfrac{a}{3},\\dfrac{a}{4}\\right)$ e $\\vec{DE}=\\left(\\dfrac{a}{3},\\dfrac{a}{4}\\right)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo,"
+        },
+        {
+          "type": "math",
+          "tex": "\\vec{DC}\\cdot\\vec{DE}=-\\dfrac{a}{3}\\times\\dfrac{a}{3}+\\dfrac{a}{4}\\times\\dfrac{a}{4}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $\\vec{DC}\\cdot\\vec{DE}=-7$, tem-se"
+        },
+        {
+          "type": "math",
+          "tex": "-\\dfrac{a^2}{9}+\\dfrac{a^2}{16}=-7"
+        },
+        {
+          "type": "paragraph",
+          "text": "donde $a^2=144$. Como $a>0$, obtém-se $a=12$, pelo que $\\overline{OA}=12$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer que as coordenadas dos pontos $C$, $D$ e $E$ são, respetivamente, $\\left(0,\\dfrac{a}{4}\\right)$, $\\left(\\dfrac{a}{3},0\\right)$ e $\\left(\\dfrac{2a}{3},\\dfrac{a}{4}\\right)$",
+          "points": 3,
+          "detail": "1.º Processo dos critérios oficiais (são aceites os 2.º e 3.º processos).",
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Determinar as coordenadas de $\\vec{DC}$ em função de $a$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Determinar as coordenadas de $\\vec{DE}$ em função de $a$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Obter $\\vec{DC}\\cdot\\vec{DE}=-\\dfrac{a}{3}\\times\\dfrac{a}{3}+\\dfrac{a}{4}\\times\\dfrac{a}{4}$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $-\\dfrac{a^2}{9}+\\dfrac{a^2}{16}=-7$ (ou equivalente)",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r6",
+          "label": "Obter o valor pedido ($12$)",
+          "points": 1,
+          "sourcePage": 7
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 7
+      }
+    },
+    {
+      "id": "q10",
+      "number": "10.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Justifique que em nenhum dos referenciais, I, II e III, pode estar representada parte do gráfico da função $g$ em $]-\\infty,0[\\setminus\\{-1\\}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta, apresente, para cada um dos referenciais, uma razão que justifique a impossibilidade de nele estar representada parte do gráfico da função $g$ em $]-\\infty,0[\\setminus\\{-1\\}$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Referencial I: dado que $g$, por ser diferenciável, é contínua, tem-se $\\displaystyle\\lim_{x\\to0^-}g(x)=g(0)<0$. Na função representada no referencial I, o limite quando $x$ tende para $0$, por valores à esquerda, é positivo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Referencial II: dado que $g'(x)<0$, $\\forall x\\in]-\\infty,-1[$, a função $g$ é decrescente em $]-\\infty,-1[$. A função representada no referencial II não é decrescente no intervalo $]-\\infty,-1[$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Referencial III: dado que $g$ é par e $\\displaystyle\\lim_{x\\to1^-}g(x)=+\\infty$, tem-se $\\displaystyle\\lim_{x\\to-1^+}g(x)=+\\infty$, o que não se observa na representação gráfica do referencial III."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r-content",
+          "label": "Conteúdos: justificação da impossibilidade relativa aos referenciais I, II e III",
+          "points": 12,
+          "detail": "Parâmetro A dos critérios oficiais.",
+          "sourcePage": 9,
+          "levels": [
+            {
+              "id": "5",
+              "points": 12,
+              "label": "Nível 5",
+              "detail": "Apresenta, de forma completa, as três justificações."
+            },
+            {
+              "id": "4",
+              "points": 10,
+              "label": "Nível 4",
+              "detail": "Apresenta, de forma completa, duas justificações e, de forma incompleta, uma justificação."
+            },
+            {
+              "id": "3",
+              "points": 8,
+              "label": "Nível 3",
+              "detail": "Apresenta, de forma completa, apenas duas justificações. OU Apresenta, de forma completa, uma justificação e, de forma incompleta, duas justificações."
+            },
+            {
+              "id": "2",
+              "points": 5,
+              "label": "Nível 2",
+              "detail": "Apresenta, de forma completa, apenas uma justificação e, de forma incompleta, apenas outra justificação. OU Apresenta, de forma incompleta, as três justificações."
+            },
+            {
+              "id": "1",
+              "points": 3,
+              "label": "Nível 1",
+              "detail": "Apresenta, de forma completa, apenas uma justificação. OU Apresenta, de forma incompleta, apenas duas justificações."
+            }
+          ]
+        },
+        {
+          "id": "r-language",
+          "label": "Linguagem científica: vocabulário específico da Matemática",
+          "points": 2,
+          "detail": "Parâmetro B dos critérios oficiais.",
+          "sourcePage": 9,
+          "levels": [
+            {
+              "id": "2",
+              "points": 2,
+              "label": "Nível 2",
+              "detail": "Utiliza adequadamente o vocabulário específico da Matemática."
+            },
+            {
+              "id": "1",
+              "points": 1,
+              "label": "Nível 1",
+              "detail": "Utiliza, embora com uma ou mais falhas, o vocabulário específico da Matemática."
+            }
+          ]
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 9
+      }
+    },
+    {
+      "id": "q11",
+      "number": "11.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "A qual dos quadrantes do plano complexo pertence o afixo do número complexo $z_1^2\\times z_2$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Ao primeiro."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Ao segundo."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Ao terceiro."
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Ao quarto."
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 9
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "Sendo o triângulo equilátero inscrito na circunferência de centro $O$ e estando $A$ no semieixo imaginário positivo, pela figura $B$ está a $210^\\circ$ (ou $7\\pi/6$) e $A$ a $90^\\circ$ (ou $\\pi/2$). Assim, $\\arg(z_1^2z_2)=2\\cdot\\frac{\\pi}{2}+\\frac{7\\pi}{6}=\\frac{13\\pi}{6}$, que é equivalente a $\\frac{\\pi}{6}$ no intervalo $[0,2\\pi[$. O afixo pertence ao primeiro quadrante (opção A)."
+      }
+    },
+    {
+      "id": "q12",
+      "number": "12.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere, em $\\mathbb{C}$, conjunto dos números complexos, o número $z=\\dfrac{2i^{11}e^{i\\alpha}}{-1-\\sqrt{3}i}$, com $\\alpha\\in[0,2\\pi[$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$\\operatorname{Re}(z)=-\\operatorname{Im}(z)$;",
+            "o afixo de $z$ pertence ao 4.º quadrante."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, sem recorrer à calculadora, o valor de $\\alpha$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $i^{11}=i^3=-i$, pelo que $-2i=2e^{i\\frac{3\\pi}{2}}$ e"
+        },
+        {
+          "type": "math",
+          "tex": "2i^{11}e^{i\\alpha}=-2ie^{i\\alpha}=2e^{i\\frac{3\\pi}{2}}\\times e^{i\\alpha}=2e^{i\\left(\\frac{3\\pi}{2}+\\alpha\\right)}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Por outro lado, $-1-\\sqrt{3}i$ tem módulo $2$ e um argumento $\\dfrac{4\\pi}{3}$, pelo que $-1-\\sqrt{3}i=2e^{i\\frac{4\\pi}{3}}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim,"
+        },
+        {
+          "type": "math",
+          "tex": "z=\\dfrac{2e^{i\\left(\\frac{3\\pi}{2}+\\alpha\\right)}}{2e^{i\\frac{4\\pi}{3}}}=e^{i\\left(\\frac{\\pi}{6}+\\alpha\\right)}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como o afixo de $z$ pertence ao 4.º quadrante e $\\operatorname{Re}(z)=-\\operatorname{Im}(z)$, tem-se $z=e^{i\\frac{7\\pi}{4}}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $\\dfrac{\\pi}{6}+\\alpha=\\dfrac{7\\pi}{4}+2k\\pi$, $k\\in\\mathbb{Z}$, donde"
+        },
+        {
+          "type": "math",
+          "tex": "\\alpha=\\dfrac{19\\pi}{12}+2k\\pi,\\quad k\\in\\mathbb{Z}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $\\alpha\\in[0,2\\pi[$, o valor pedido é $\\alpha=\\dfrac{19\\pi}{12}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Substituir $i^{11}$ por $-i$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $-2i=2e^{i\\frac{3\\pi}{2}}$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r3",
+          "label": "Obter $2e^{i\\frac{3\\pi}{2}}\\times e^{i\\alpha}=2e^{i\\left(\\frac{3\\pi}{2}+\\alpha\\right)}$ (ou equivalente)",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r4",
+          "label": "Determinar $|-1-\\sqrt{3}i|$",
+          "points": 1,
+          "detail": "Etapa da escrita de $-1-\\sqrt{3}i$ na forma trigonométrica (3 pontos, dos quais 1 ponto para o módulo e 2 pontos para um argumento).",
+          "sourcePage": 10
+        },
+        {
+          "id": "r5",
+          "label": "Determinar um argumento de $-1-\\sqrt{3}i$",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r6",
+          "label": "Obter $z=e^{i\\left(\\frac{\\pi}{6}+\\alpha\\right)}$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r7",
+          "label": "Reconhecer que $z=e^{i\\frac{7\\pi}{4}}$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r8",
+          "label": "Concluir que $\\alpha=\\dfrac{19\\pi}{12}+2k\\pi$, $k\\in\\mathbb{Z}$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r9",
+          "label": "Obter o valor pedido $\\left(\\dfrac{19\\pi}{12}\\right)$",
+          "points": 1,
+          "sourcePage": 10
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 10
+      }
+    },
+    {
+      "id": "q13",
+      "number": "13.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Para fazer obras de remodelação das instalações, uma pequena empresa pretende pedir um empréstimo a um banco, a pagar em prestações mensais iguais."
+        },
+        {
+          "type": "paragraph",
+          "text": "De acordo com a proposta do banco, o valor da prestação mensal a pagar, $p$, em euros, é dado, em função da taxa de juro anual aplicada, $j$, em percentagem, pela expressão"
+        },
+        {
+          "type": "math",
+          "tex": "p(j)=\\dfrac{62{,}5\\,j}{1-\\left(1+\\dfrac{j}{1200}\\right)^{-120}},\\quad\\text{com }j>0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que, no caso de a taxa de juro anual inicial duplicar, a prestação mensal aumentará $120$ euros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, utilizando a calculadora gráfica, a taxa de juro anual inicial."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado em percentagem, arredondado às milésimas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "apresente uma equação que lhe permita resolver o problema;",
+            "represente, num referencial, o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora e assinale o(s) ponto(s) relevante(s), que lhe permitem resolver a equação."
+          ]
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "A prestação mensal após o acréscimo de $120$ euros é $p(j)+120$. Se a taxa de juro anual duplicar, a prestação mensal passa a ser $p(2j)$, pelo que se pretende resolver a equação"
+        },
+        {
+          "type": "math",
+          "tex": "p(2j)=p(j)+120"
+        },
+        {
+          "type": "paragraph",
+          "text": "Representando num referencial os gráficos das funções $x\\mapsto p(2x)$ e $x\\mapsto p(x)+120$ e assinalando o ponto de interseção relevante, obtém-se para abcissa desse ponto $j\\approx3{,}281$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A taxa de juro anual inicial é, aproximadamente, $3{,}281\\%$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Identificar a prestação mensal após o acréscimo de $120$ euros com $p(j)+120$",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r2",
+          "label": "Apresentar a equação $p(2j)=p(j)+120$ (ou equivalente)",
+          "points": 3,
+          "detail": "Nota oficial 1: se não for apresentada qualquer equação, a pontuação a atribuir nesta etapa é 0 pontos. As restantes etapas são pontuadas de acordo com o desempenho, desde que seja inequívoco que correspondem à resolução da equação que traduz corretamente o problema.",
+          "sourcePage": 10
+        },
+        {
+          "id": "r3",
+          "label": "Representar o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora que permite(m) resolver a equação",
+          "points": 5,
+          "detail": "Nota oficial 2: se não for apresentado um referencial, a pontuação a atribuir nesta etapa é desvalorizada em 1 ponto.",
+          "sourcePage": 10
+        },
+        {
+          "id": "r4",
+          "label": "Assinalar o ponto relevante",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r5",
+          "label": "Apresentar o valor pedido ($3{,}281\\%$)",
+          "points": 2,
+          "sourcePage": 10
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 10
+      }
+    },
+    {
+      "id": "q14-1",
+      "number": "14.1.",
+      "parentNumber": "14.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "O gráfico da função $f$ admite uma assíntota vertical e uma assíntota horizontal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine uma equação de cada uma dessas assíntotas."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Assíntota vertical: como $\\displaystyle\\lim_{x\\to0^+}\\ln x=-\\infty$, tem-se"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to0^+}f(x)=\\lim_{x\\to0^+}\\left(\\dfrac{\\ln x}{x}+2\\right)=-\\infty"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $x=0$ é uma equação da assíntota vertical."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assíntota horizontal:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(\\dfrac{\\ln x}{x}+2\\right)=\\lim_{x\\to+\\infty}\\dfrac{\\ln x}{x}+2=0+2=2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $y=2$ é uma equação da assíntota horizontal."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer que $\\displaystyle\\lim_{x\\to0^+}\\ln x=-\\infty$",
+          "points": 2,
+          "detail": "1.º Processo dos critérios oficiais para a assíntota vertical (também é aceite o 2.º Processo: referir que $f$ é contínua em $]0,+\\infty[$ (4 pontos) e concluir que $x=0$ é assíntota vertical (2 pontos)).",
+          "sourcePage": 11
+        },
+        {
+          "id": "r2",
+          "label": "Obter $\\displaystyle\\lim_{x\\to0^+}f(x)=-\\infty$",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r3",
+          "label": "Concluir que $x=0$ é uma equação da assíntota vertical",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{\\ln x+2x}{x}=\\lim_{x\\to+\\infty}\\left(\\dfrac{\\ln x}{x}+2\\right)$",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r5",
+          "label": "Reconhecer que $\\displaystyle\\lim_{x\\to+\\infty}\\left(\\dfrac{\\ln x}{x}+2\\right)=\\lim_{x\\to+\\infty}\\dfrac{\\ln x}{x}+2$",
+          "points": 1,
+          "sourcePage": 11
+        },
+        {
+          "id": "r6",
+          "label": "Reconhecer que $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{\\ln x}{x}=0$",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r7",
+          "label": "Obter $\\displaystyle\\lim_{x\\to+\\infty}f(x)=2$",
+          "points": 1,
+          "sourcePage": 11
+        },
+        {
+          "id": "r8",
+          "label": "Concluir que $y=2$ é uma equação da assíntota horizontal",
+          "points": 2,
+          "sourcePage": 11
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 11
+      }
+    },
+    {
+      "id": "q14-2",
+      "number": "14.2.",
+      "parentNumber": "14.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude a função $f$ quanto à monotonia e quanto à existência de extremos relativos e determine esses extremos, caso existam."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta, apresente o(s) intervalo(s) de monotonia da função $f$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $f(x)=\\dfrac{\\ln x}{x}+2$, pelo que, para $x>0$,"
+        },
+        {
+          "type": "math",
+          "tex": "f'(x)=\\dfrac{1-\\ln x}{x^2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "A condição $f'(x)=0$ equivale a $1-\\ln x=0$, isto é, $x=e$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para $x\\in]0,e[$, tem-se $f'(x)>0$; para $x\\in]e,+\\infty[$, tem-se $f'(x)<0$. Assim, $f$ é crescente em $]0,e]$ e decrescente em $[e,+\\infty[$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A função $f$ tem um máximo relativo em $x=e$, com"
+        },
+        {
+          "type": "math",
+          "tex": "f(e)=\\dfrac{\\ln e}{e}+2=\\dfrac{1}{e}+2"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $f'(x)$",
+          "points": 3,
+          "detail": "Nota oficial 1: se for evidente a intenção de determinar a derivada da função, a pontuação mínima a atribuir nesta etapa é 1 ponto.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $f'(x)=0$",
+          "points": 1,
+          "sourcePage": 11
+        },
+        {
+          "id": "r3",
+          "label": "Determinar os zeros de $f'$",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar um quadro de sinal de $f'$ e de monotonia de $f$",
+          "points": 4,
+          "sourcePage": 11
+        },
+        {
+          "id": "r5",
+          "label": "Apresentar os intervalos de monotonia de $f$",
+          "points": 1,
+          "detail": "Nota oficial 2: se for referido que a função $f$ é crescente em $]0,e[$ em vez de $]0,e]$ e decrescente em $]e,+\\infty[$ em vez de $[e,+\\infty[$, esta etapa deve ser considerada cumprida.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r6",
+          "label": "Reconhecer que o extremo relativo é $f(e)$",
+          "points": 1,
+          "sourcePage": 11
+        },
+        {
+          "id": "r7",
+          "label": "Determinar $f(e)$ $\\left(\\dfrac{1}{e}+2\\right)$, ou equivalente",
+          "points": 2,
+          "sourcePage": 11
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 11
+      }
+    },
+    {
+      "id": "q15",
+      "number": "15.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Prove que a área do triângulo $[ABC]$ é dada, em função de $\\alpha$, por $\\dfrac{8}{\\operatorname{sen}(2\\alpha)}$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "No triângulo retângulo $OBT$, tem-se $\\dfrac{2}{\\overline{OB}}=\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)$, pelo que $\\overline{OB}=\\dfrac{2}{\\operatorname{sen}\\alpha}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "No triângulo retângulo $OAT$, tem-se $\\dfrac{2}{\\overline{OA}}=\\cos\\alpha$, pelo que $\\overline{OA}=\\dfrac{2}{\\cos\\alpha}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $\\overline{AB}=\\overline{BC}$ e $B$ pertence ao semieixo positivo $Oy$, os pontos $A$ e $C$ são simétricos em relação ao eixo $Oy$, pelo que $\\overline{AC}=2\\,\\overline{OA}=\\dfrac{4}{\\cos\\alpha}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A área do triângulo $[ABC]$ é"
+        },
+        {
+          "type": "math",
+          "tex": "A_{[ABC]}=\\dfrac{1}{2}\\times\\overline{AC}\\times\\overline{OB}=\\dfrac{\\dfrac{4}{\\cos\\alpha}\\times\\dfrac{2}{\\operatorname{sen}\\alpha}}{2}=\\dfrac{4}{\\operatorname{sen}\\alpha\\cos\\alpha}=\\dfrac{8}{2\\operatorname{sen}\\alpha\\cos\\alpha}=\\dfrac{8}{\\operatorname{sen}(2\\alpha)}"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\dfrac{2}{\\overline{OB}}=\\cos\\left(\\dfrac{\\pi}{2}-\\alpha\\right)$ (ou equivalente)",
+          "points": 3,
+          "detail": "1.º Processo dos critérios oficiais (é aceite o 2.º Processo).",
+          "sourcePage": 12
+        },
+        {
+          "id": "r2",
+          "label": "Obter $\\overline{OB}=\\dfrac{2}{\\operatorname{sen}\\alpha}$",
+          "points": 2,
+          "sourcePage": 12
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\dfrac{2}{\\overline{OA}}=\\cos\\alpha$",
+          "points": 2,
+          "sourcePage": 12
+        },
+        {
+          "id": "r4",
+          "label": "Obter $\\overline{OA}=\\dfrac{2}{\\cos\\alpha}$",
+          "points": 1,
+          "sourcePage": 12
+        },
+        {
+          "id": "r5",
+          "label": "Reconhecer que $\\overline{AC}=\\dfrac{4}{\\cos\\alpha}$",
+          "points": 1,
+          "sourcePage": 12
+        },
+        {
+          "id": "r6",
+          "label": "Identificar a área do triângulo $[ABC]$ com $\\dfrac{\\dfrac{4}{\\cos\\alpha}\\times\\dfrac{2}{\\operatorname{sen}\\alpha}}{2}$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 12
+        },
+        {
+          "id": "r7",
+          "label": "Obter $\\dfrac{8}{2\\operatorname{sen}\\alpha\\cos\\alpha}$",
+          "points": 1,
+          "sourcePage": 12
+        },
+        {
+          "id": "r8",
+          "label": "Concluir o pretendido",
+          "points": 2,
+          "sourcePage": 12
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "trigonometria",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 12
+      }
+    },
+    {
+      "id": "q16",
+      "number": "16.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere as funções $f$ e $g$, de domínio $]0,+\\infty[$, definidas por $f(x)=\\dfrac{k}{x}$ e por $g(x)=-\\dfrac{k}{x}$, com $k>0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere ainda:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "dois pontos $P$ e $Q$, com a mesma abcissa, pertencentes, respetivamente, ao gráfico da função $f$ e ao gráfico da função $g$;",
+            "a reta $s$, tangente ao gráfico da função $f$ no ponto $P$;",
+            "a reta $t$, tangente ao gráfico da função $g$ no ponto $Q$;",
+            "o ponto $R$, ponto de interseção das retas $s$ e $t$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mostre que, qualquer que seja a abcissa dos pontos $P$ e $Q$, a área do triângulo $[PQR]$ é igual a $k$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Seja $a$ a abcissa dos pontos $P$ e $Q$. As ordenadas dos pontos $P$ e $Q$ são, respetivamente, $\\dfrac{k}{a}$ e $-\\dfrac{k}{a}$, pelo que $P=\\left(a,\\dfrac{k}{a}\\right)$ e $Q=\\left(a,-\\dfrac{k}{a}\\right)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tem-se $f'(x)=-\\dfrac{k}{x^2}$ e $g'(x)=\\dfrac{k}{x^2}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "As equações das retas tangentes são, respetivamente,"
+        },
+        {
+          "type": "math",
+          "tex": "s:\\ y=-\\dfrac{k}{a^2}x+\\dfrac{2k}{a},\\qquad t:\\ y=\\dfrac{k}{a^2}x-\\dfrac{2k}{a}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Intersetando as retas $s$ e $t$, obtém-se $R=(2a,0)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A altura do triângulo $[PQR]$ relativa ao lado $[PQ]$ é igual a $a$, e o comprimento de $[PQ]$ é $\\dfrac{2k}{a}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, a área do triângulo $[PQR]$ é"
+        },
+        {
+          "type": "math",
+          "tex": "A_{[PQR]}=\\dfrac{1}{2}\\times\\dfrac{2k}{a}\\times a=k"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer que as ordenadas dos pontos $P$ e $Q$ são, respetivamente, $\\dfrac{k}{a}$ e $-\\dfrac{k}{a}$",
+          "points": 2,
+          "sourcePage": 13
+        },
+        {
+          "id": "r2",
+          "label": "Determinar $f'(x)$ e $g'(x)$",
+          "points": 2,
+          "sourcePage": 13
+        },
+        {
+          "id": "r3",
+          "label": "Obter as equações das retas tangentes aos gráficos das funções $f$ e $g$, respetivamente, nos pontos $P$ e $Q$",
+          "points": 2,
+          "sourcePage": 13
+        },
+        {
+          "id": "r4",
+          "label": "Determinar as coordenadas do ponto $R$",
+          "points": 2,
+          "sourcePage": 13
+        },
+        {
+          "id": "r5",
+          "label": "Reconhecer que $a$ é a altura do triângulo $[PQR]$ relativa ao lado $[PQ]$",
+          "points": 2,
+          "sourcePage": 13
+        },
+        {
+          "id": "r6",
+          "label": "Reconhecer que $\\dfrac{2k}{a}$ é o comprimento de $[PQ]$",
+          "points": 2,
+          "sourcePage": 13
+        },
+        {
+          "id": "r7",
+          "label": "Concluir o pretendido",
+          "points": 2,
+          "sourcePage": 13
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 13
+      }
+    }
+  ],
+  "content": {
+    "status": "validated",
+    "revision": 1,
+    "updatedAt": "2026-12-21"
+  }
+}

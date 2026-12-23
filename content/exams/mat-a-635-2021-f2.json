@@ -1,0 +1,2044 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-a-635-2021-f2",
+  "slug": "mat-a-635-2021-f2",
+  "title": "Matemática A · Prova 635 · 2.ª Fase 2021",
+  "subtitle": "Exame Final Nacional do Ensino Secundário",
+  "subject": {
+    "name": "Matemática A",
+    "code": "635",
+    "shortName": "Matemática A",
+    "slug": "matematica-a"
+  },
+  "year": 2021,
+  "phase": "second",
+  "phaseLabel": "2.ª Fase",
+  "version": "1",
+  "durationMinutes": 150,
+  "toleranceMinutes": 30,
+  "totalPoints": 200,
+  "summary": "Prova completa de Matemática A (635), 2.ª fase de 2021, com 11 itens obrigatórios e escolha dos 4 melhores entre os restantes 7 itens.",
+  "topics": [
+    "combinatoria",
+    "complexos",
+    "funcoes",
+    "geometria",
+    "sucessoes",
+    "trigonometria"
+  ],
+  "documents": [
+    {
+      "id": "mat-a-635-2021-f2-exam",
+      "role": "exam",
+      "title": "Exame Final Nacional de Matemática A, Prova 635, 2.ª Fase, 2021 · Enunciado",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2021/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2021_net.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2021/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2021_net.pdf",
+      "fetchedAt": "2026-12-21T15:02:07.701Z",
+      "sha256": "676a7a5474b4c1f7268068798ca5b0c4d1cd9be53a22bd356c004f52bb92b30d",
+      "pageCount": 8,
+      "version": "VD"
+    },
+    {
+      "id": "mat-a-635-2021-f2-criteria",
+      "role": "criteria",
+      "title": "Critérios de Classificação Definitivos · Matemática A 635, 2.ª Fase, 2021",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2021/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2021-CC-VD_net.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2021/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2021-CC-VD_net.pdf",
+      "fetchedAt": "2026-12-21T15:02:07.900Z",
+      "sha256": "e003e6bbe1728c3d6c164b68cc3e982cdf587509a09173fc71db75819cd8d5b6",
+      "pageCount": 10,
+      "version": "VD"
+    }
+  ],
+  "scoring": {
+    "sections": [
+      {
+        "id": "obrigatorios",
+        "label": "Itens obrigatórios",
+        "description": "As respostas a estes 11 itens contribuem obrigatoriamente para a classificação final.",
+        "slots": [
+          {
+            "id": "s-1-1",
+            "label": "1.1.",
+            "questionIds": [
+              "q1-1"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-1-2",
+            "label": "1.2.",
+            "questionIds": [
+              "q1-2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-3-1",
+            "label": "3.1.",
+            "questionIds": [
+              "q3-1"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-3-2",
+            "label": "3.2.",
+            "questionIds": [
+              "q3-2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-5",
+            "label": "5.",
+            "questionIds": [
+              "q5"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-7",
+            "label": "7.",
+            "questionIds": [
+              "q7"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-9-1",
+            "label": "9.1.",
+            "questionIds": [
+              "q9-1"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-9-2",
+            "label": "9.2.",
+            "questionIds": [
+              "q9-2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-11-1",
+            "label": "11.1.",
+            "questionIds": [
+              "q11-1"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-11-2",
+            "label": "11.2.",
+            "questionIds": [
+              "q11-2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-14",
+            "label": "14.",
+            "questionIds": [
+              "q14"
+            ],
+            "points": 14
+          }
+        ],
+        "subtotal": 144
+      },
+      {
+        "id": "opcionais",
+        "label": "Itens opcionais",
+        "description": "Dos restantes 7 itens, apenas contribuem para a classificação final os 4 itens cujas respostas obtenham melhor pontuação.",
+        "pick": 4,
+        "slots": [
+          {
+            "id": "s-2",
+            "label": "2.",
+            "questionIds": [
+              "q2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-4",
+            "label": "4.",
+            "questionIds": [
+              "q4"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-6",
+            "label": "6.",
+            "questionIds": [
+              "q6"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-8",
+            "label": "8.",
+            "questionIds": [
+              "q8"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-10",
+            "label": "10.",
+            "questionIds": [
+              "q10"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-12",
+            "label": "12.",
+            "questionIds": [
+              "q12"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-13",
+            "label": "13.",
+            "questionIds": [
+              "q13"
+            ],
+            "points": 14
+          }
+        ],
+        "subtotal": 56
+      }
+    ],
+    "totalPoints": 200
+  },
+  "groups": [
+    {
+      "id": "g-1",
+      "label": "Item 1",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 1, está representado, num referencial o.n. $Oxyz$, um trapézio $[PQRS]$, de bases $[PQ]$ e $[RS]$, em que o lado $[PS]$ é perpendicular às bases."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tem-se $P(1,-1,2)$, $Q(-2,1,1)$ e $R(-5,5,-3)$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2021-f2-figura-1.webp",
+          "alt": "Trapézio [PQRS] num referencial Oxyz, com vértices P, Q, R e S; a base [PQ] é paralela a [RS] e o lado [PS] é perpendicular às bases.",
+          "caption": "Figura 1",
+          "sourcePage": 3
+        }
+      ],
+      "questionIds": [
+        "q1-1",
+        "q1-2"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-2",
+      "context": [],
+      "questionIds": [
+        "q2"
+      ],
+      "sourcePages": [
+        3
+      ]
+    },
+    {
+      "id": "g-3",
+      "label": "Item 3",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Numa dada localidade, existe um clube onde se pratica badmínton e ténis."
+        }
+      ],
+      "questionIds": [
+        "q3-1",
+        "q3-2"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-4",
+      "context": [],
+      "questionIds": [
+        "q4"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-5",
+      "label": "Item 5",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 2, está representada parte do gráfico de uma função $g$, de domínio $\\mathbb{R}\\setminus\\{2\\}$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2021-f2-figura-2.webp",
+          "alt": "Parte do gráfico da função g, com uma assíntota vertical em x = 2; o gráfico passa por um ponto de ordenada 1 em x = 2 e tem uma assíntota horizontal em y = 0.",
+          "caption": "Figura 2",
+          "sourcePage": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "A reta de equação $x=2$ é uma assíntota vertical ao gráfico da função $g$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja $(v_n)$ a sucessão de termo geral $v_n=2-\\dfrac{5}{n+3}$."
+        }
+      ],
+      "questionIds": [
+        "q5"
+      ],
+      "sourcePages": [
+        4
+      ]
+    },
+    {
+      "id": "g-6",
+      "context": [],
+      "questionIds": [
+        "q6"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-7",
+      "context": [],
+      "questionIds": [
+        "q7"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-8",
+      "context": [],
+      "questionIds": [
+        "q8"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-9",
+      "label": "Item 9",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ a função, de domínio $\\mathbb{R}$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "f(x)=\\begin{cases}\\dfrac{x-e^{-x}}{x} & \\text{se } x<0 \\\\[6pt] \\dfrac{\\sqrt{x^2+1}}{x+1}-3 & \\text{se } x\\ge 0\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 9.1. e 9.2. sem recorrer à calculadora."
+        }
+      ],
+      "questionIds": [
+        "q9-1",
+        "q9-2"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-10",
+      "context": [],
+      "questionIds": [
+        "q10"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-11",
+      "label": "Item 11",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Num laboratório cuja temperatura ambiente é constante, aqueceu-se uma substância até atingir uma certa temperatura, superior à temperatura ambiente, e, a seguir, deixou-se arrefecer essa substância durante uma hora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Admita que a temperatura dessa substância, em graus Celsius, $t$ minutos após o início do arrefecimento, é dada por"
+        },
+        {
+          "type": "math",
+          "tex": "T(t)=20+100e^{-kt},\\quad 0\\le t\\le 60"
+        },
+        {
+          "type": "paragraph",
+          "text": "em que $k$ é uma constante real positiva."
+        }
+      ],
+      "questionIds": [
+        "q11-1",
+        "q11-2"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-12",
+      "context": [],
+      "questionIds": [
+        "q12"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-13",
+      "context": [],
+      "questionIds": [
+        "q13"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-14",
+      "label": "Item 14",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 3, está representada a circunferência trigonométrica."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2021-f2-figura-3.webp",
+          "alt": "Circunferência trigonométrica com centro O, ponto A no semieixo positivo Ox, ponto B no primeiro quadrante e ponto C no segundo quadrante, com os segmentos OB e OC.",
+          "caption": "Figura 3",
+          "sourcePage": 7
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "os pontos $A$, $B$ e $C$ pertencem à circunferência;",
+            "o ponto $A$ pertence ao semieixo positivo $Ox$ e o ponto $B$ pertence ao primeiro quadrante;",
+            "a amplitude do ângulo $BOC$ é igual ao dobro da amplitude do ângulo $AOB$;",
+            "a área do triângulo $[AOB]$ é igual a $k$ $\\left(0<k<\\dfrac{1}{2}\\right)$."
+          ]
+        }
+      ],
+      "questionIds": [
+        "q14"
+      ],
+      "sourcePages": [
+        7
+      ]
+    }
+  ],
+  "content": {
+    "status": "validated",
+    "revision": 1,
+    "updatedAt": "2026-12-21"
+  },
+  "questions": [
+    {
+      "id": "q1-1",
+      "number": "1.1.",
+      "parentNumber": "1.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual das condições seguintes define a superfície esférica de centro no ponto $R$ e que passa no ponto $Q$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x-5)^2+(y+5)^2+(z-3)^2=59$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x-5)^2+(y+5)^2+(z-3)^2=41$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x+5)^2+(y-5)^2+(z+3)^2=41$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x+5)^2+(y-5)^2+(z+3)^2=59$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      },
+      "quick": {
+        "estimatedSeconds": 25,
+        "explanation": "O centro é $R(-5,5,-3)$ e o raio é a distância $RQ$: $\\overrightarrow{RQ}=Q-R=(3,-4,4)$, pelo que $RQ^2=3^2+(-4)^2+4^2=41$. A superfície esférica é $(x+5)^2+(y-5)^2+(z+3)^2=41$ (opção C)."
+      }
+    },
+    {
+      "id": "q1-2",
+      "number": "1.2.",
+      "parentNumber": "1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine uma equação do plano perpendicular à reta $RS$ e que passa no ponto $P$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente essa equação na forma $ax+by+cz+d=0$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O vetor $\\overrightarrow{PQ}=Q-P=(-2,1,1)-(1,-1,2)=(-3,2,-1)$ é um vetor normal ao plano pedido."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uma equação do plano é da forma $-3x+2y-z+d=0$."
+        },
+        {
+          "type": "math",
+          "tex": "-3\\times1+2\\times(-1)-2+d=0\\ \\Leftrightarrow\\ d=7"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uma equação do plano na forma pedida é $-3x+2y-z+7=0$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Identificar o vetor $\\overrightarrow{PQ}$ como um vetor normal ao plano pedido",
+          "points": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": "r2",
+          "label": "Determinar as coordenadas do vetor $\\overrightarrow{PQ}$",
+          "points": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $-3x+2y-z+d=0$",
+          "points": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $-3\\times1+2\\times(-1)-2+d=0$",
+          "points": 4,
+          "sourcePage": 4
+        },
+        {
+          "id": "r5",
+          "label": "Obter o valor de $d$",
+          "points": 1,
+          "sourcePage": 4
+        },
+        {
+          "id": "r6",
+          "label": "Escrever uma equação do plano na forma pedida ($-3x+2y-z+7=0$ ou outra equação equivalente)",
+          "points": 2,
+          "sourcePage": 4
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      }
+    },
+    {
+      "id": "q2",
+      "number": "2.",
+      "kind": "short-answer",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que $\\operatorname{sen}\\left(\\alpha-\\dfrac{\\pi}{2}\\right)=-\\dfrac{1}{5}$ e que $\\alpha\\in\\left]0,\\dfrac{\\pi}{2}\\right[$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, sem recorrer à calculadora, o valor de $\\operatorname{tg}(\\pi-\\alpha)+2\\cos\\left(-\\dfrac{7\\pi}{2}+\\alpha\\right)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado na forma $\\dfrac{a\\sqrt{b}}{c}$, $a\\in\\mathbb{Z}$, $b\\in\\mathbb{N}$ e $c\\in\\mathbb{N}$."
+        }
+      ],
+      "correctAnswer": {
+        "value": "\\frac{-7\\sqrt{24}}{5}",
+        "accepted": [
+          "-7\\sqrt{24}/5",
+          "\\frac{-7\\sqrt{24}}{5}",
+          "\\dfrac{-7\\sqrt{24}}{5}",
+          "-7√24/5",
+          "\\frac{-14\\sqrt{6}}{5}",
+          "-14√6/5"
+        ]
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $\\operatorname{sen}\\left(\\alpha-\\dfrac{\\pi}{2}\\right)=-\\cos\\alpha$, logo $-\\cos\\alpha=-\\dfrac{1}{5}$ e, portanto, $\\cos\\alpha=\\dfrac{1}{5}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $\\alpha\\in\\left]0,\\dfrac{\\pi}{2}\\right[$, vem $\\operatorname{sen}\\alpha=\\sqrt{1-\\left(\\dfrac{1}{5}\\right)^2}=\\dfrac{\\sqrt{24}}{5}$ e $\\operatorname{tg}\\alpha=\\dfrac{\\operatorname{sen}\\alpha}{\\cos\\alpha}=\\sqrt{24}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $\\operatorname{tg}(\\pi-\\alpha)=-\\operatorname{tg}\\alpha=-\\sqrt{24}$ e $\\cos\\left(-\\dfrac{7\\pi}{2}+\\alpha\\right)=-\\operatorname{sen}\\alpha=-\\dfrac{\\sqrt{24}}{5}$."
+        },
+        {
+          "type": "math",
+          "tex": "\\operatorname{tg}(\\pi-\\alpha)+2\\cos\\left(-\\frac{7\\pi}{2}+\\alpha\\right)=-\\sqrt{24}+2\\left(-\\frac{\\sqrt{24}}{5}\\right)=-\\frac{7\\sqrt{24}}{5}"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\operatorname{sen}\\left(\\alpha-\\dfrac{\\pi}{2}\\right)=-\\cos\\alpha$",
+          "points": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": "r2",
+          "label": "Concluir que $\\cos\\alpha=\\dfrac{1}{5}$",
+          "points": 1,
+          "sourcePage": 4
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\operatorname{tg}(\\pi-\\alpha)=-\\operatorname{tg}\\alpha$",
+          "points": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $\\cos\\left(-\\dfrac{7\\pi}{2}+\\alpha\\right)=-\\operatorname{sen}\\alpha$",
+          "points": 2,
+          "sourcePage": 4
+        },
+        {
+          "id": "r5",
+          "label": "Obter $\\operatorname{sen}\\alpha=\\dfrac{\\sqrt{24}}{5}$",
+          "points": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": "r6",
+          "label": "Obter $\\operatorname{tg}\\alpha=\\sqrt{24}$",
+          "points": 3,
+          "sourcePage": 4
+        },
+        {
+          "id": "r7",
+          "label": "Apresentar o resultado na forma pedida ($-\\dfrac{7\\sqrt{24}}{5}$ ou equivalente)",
+          "points": 1,
+          "sourcePage": 4
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 3,
+        "criteriaPage": 4
+      }
+    },
+    {
+      "id": "q3-1",
+      "number": "3.1.",
+      "parentNumber": "3.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Com doze raquetes distintas, sendo seis de badmínton e seis de ténis, formam-se, ao acaso, dois conjuntos de seis raquetes cada um."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor, arredondado às centésimas, da probabilidade de cada um dos dois conjuntos ficar com três raquetes de badmínton e três raquetes de ténis?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "0,22"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "0,43"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "0,50"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "0,87"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 4
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "Há ${}^{12}C_6$ maneiras de escolher um dos conjuntos de seis raquetes. Os casos favoráveis consistem em escolher $3$ das $6$ raquetes de badmínton e $3$ das $6$ de ténis, ou seja, ${}^{6}C_3\\times{}^{6}C_3=20\\times20=400$. A probabilidade é $\\dfrac{400}{{}^{12}C_6}=\\dfrac{400}{924}=\\dfrac{100}{231}\\approx0{,}43$ (opção B)."
+      }
+    },
+    {
+      "id": "q3-2",
+      "number": "3.2.",
+      "parentNumber": "3.",
+      "kind": "short-answer",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Relativamente a este clube, sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "cada sócio pratica uma e só uma das duas modalidades;",
+            "$65\\%$ dos sócios são mulheres;",
+            "$\\dfrac{1}{7}$ dos homens pratica badmínton;",
+            "$\\dfrac{5}{6}$ dos praticantes de badmínton são mulheres."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Escolhe-se, ao acaso, um sócio deste clube."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine a probabilidade de o sócio escolhido ser uma mulher que pratica ténis."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado na forma de percentagem."
+        }
+      ],
+      "correctAnswer": {
+        "value": "40%",
+        "accepted": [
+          "40%",
+          "40 %",
+          "40",
+          "40,0%"
+        ]
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Designem-se por $M$ o acontecimento «o sócio escolhido é mulher», por $H$ o acontecimento «o sócio escolhido é homem», por $B$ o acontecimento «o sócio escolhido pratica badmínton» e por $T$ o acontecimento «o sócio escolhido pratica ténis»."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tem-se $P(M)=0{,}65$, pelo que $P(H)=0{,}35$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $P(B\\mid H)=\\dfrac{1}{7}$, vem $P(B\\cap H)=0{,}35\\times\\dfrac{1}{7}=0{,}05$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $P(M\\mid B)=\\dfrac{5}{6}$ e $P(B)=P(B\\cap M)+P(B\\cap H)$, obtém-se $P(B\\cap M)=0{,}25$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, a probabilidade pedida é $P(M\\cap T)=P(M)-P(B\\cap M)=0{,}65-0{,}25=0{,}40=40\\%$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $P(M)=0{,}65$",
+          "points": 1,
+          "sourcePage": 4,
+          "detail": "Critérios oficiais (1.º processo). Este item pode ser resolvido por, pelo menos, dois processos."
+        },
+        {
+          "id": "r2",
+          "label": "Obter $P(H)=0{,}35$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $P(B\\mid H)=\\dfrac{1}{7}$",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Obter $P(B\\cap H)=0{,}05$",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $P(M\\mid B)=\\dfrac{5}{6}$",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r6",
+          "label": "Escrever $P(B)=P(B\\cap M)+P(B\\cap H)$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r7",
+          "label": "Obter $P(B\\cap M)=0{,}25$",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r8",
+          "label": "Obter a probabilidade pedida ($40\\%$)",
+          "points": 2,
+          "sourcePage": 5
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 4
+      }
+    },
+    {
+      "id": "q4",
+      "number": "4.",
+      "kind": "short-answer",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere, num plano $\\alpha$, duas retas paralelas $r$ e $s$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assinalam-se, na reta $r$, cinco pontos distintos e, na reta $s$, um certo número $n$ de pontos, igualmente distintos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que, com os pontos assinalados nas duas retas, é possível definir exatamente $175$ triângulos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine o valor de $n$."
+        }
+      ],
+      "correctAnswer": {
+        "value": "7",
+        "accepted": [
+          "7",
+          "n=7",
+          "n = 7"
+        ]
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para definir um triângulo, escolhem-se dois pontos de uma reta e um ponto da outra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, ${}^{5}C_2\\times n+{}^{n}C_2\\times5=175$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolvendo a equação, obtém-se $n=7$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever ${}^{5}C_2\\times n$ (ou ${}^{n+5}C_3$)",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Escrever ${}^{n}C_2\\times5$ (ou ${}^{n}C_3+{}^{5}C_3$)",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Escrever a equação ${}^{5}C_2\\times n+{}^{n}C_2\\times5=175$ (ou ${}^{n+5}C_3-({}^{n}C_3+{}^{5}C_3)=175$)",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Resolver a equação",
+          "points": 5,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Apresentar o valor de $n$ ($7$)",
+          "points": 1,
+          "sourcePage": 5,
+          "detail": "Nota oficial: se a etapa anterior tiver sido pontuada com 0 pontos, a pontuação a atribuir nesta etapa é 0 pontos."
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 5
+      }
+    },
+    {
+      "id": "q5",
+      "number": "5.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "A que é igual $\\lim g(v_n)$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "0"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "+$\\infty$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "funcoes",
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 6
+      },
+      "quick": {
+        "estimatedSeconds": 30,
+        "explanation": "Como $v_n=2-\\dfrac{5}{n+3}$, tem-se $v_n\\to2$ com $v_n<2$ para todo o $n$. Pela Figura 2, quando $x\\to2^-$, o gráfico de $g$ tende para $1$. Logo, $\\lim g(v_n)=1$ (opção B)."
+      }
+    },
+    {
+      "id": "q6",
+      "number": "6.",
+      "kind": "short-answer",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $(u_n)$ uma progressão aritmética."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que, relativamente a $(u_n)$, a soma do sexto termo com o vigésimo é igual a $-5$ e que o décimo nono termo é igual ao quádruplo do sétimo termo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine a soma dos dezasseis primeiros termos desta progressão."
+        }
+      ],
+      "correctAnswer": {
+        "value": "-22",
+        "accepted": [
+          "-22",
+          "−22"
+        ]
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $u_6+u_{20}=-5$ e $u_{19}=4u_7$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Escrevendo $u_n=u_1+(n-1)r$, obtém-se o sistema $\\begin{cases}u_1+5r+u_1+19r=-5\\\\u_1+18r=4(u_1+6r)\\end{cases}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Deste sistema resulta $r=-\\dfrac{1}{4}$ e $u_1=\\dfrac{1}{2}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A soma dos dezasseis primeiros termos é $S_{16}=\\dfrac{u_1+u_{16}}{2}\\times16=\\dfrac{u_1+u_1+15r}{2}\\times16=-22$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\begin{cases}u_6+u_{20}=-5\\\\u_{19}=4u_7\\end{cases}$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\begin{cases}u_1+5r+u_1+19r=-5\\\\u_1+18r=4(u_1+6r)\\end{cases}$ (ou um sistema equivalente, nas variáveis $u_1$ e $r$)",
+          "points": 3,
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Obter o valor de $r$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r4",
+          "label": "Obter o valor de $u_1$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $S_{16}=\\dfrac{u_1+u_1+15r}{2}\\times16$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r6",
+          "label": "Obter o valor de $S_{16}$ ($-22$)",
+          "points": 3,
+          "sourcePage": 6
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6
+      }
+    },
+    {
+      "id": "q7",
+      "number": "7.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Em $\\mathbb{C}$, conjunto dos números complexos, considere $z=2e^{i\\frac{3\\pi}{5}}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja $w$ o número complexo tal que $z\\times w=i$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual dos valores seguintes é um argumento do número complexo $w$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{19\\pi}{10}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{2\\pi}{5}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-\\dfrac{2\\pi}{5}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-\\dfrac{19\\pi}{10}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (A)."
+        }
+      ],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6
+      },
+      "quick": {
+        "estimatedSeconds": 30,
+        "explanation": "Tem-se $w=\\dfrac{i}{z}=\\dfrac{e^{i\\pi/2}}{2e^{i3\\pi/5}}=\\dfrac{1}{2}e^{i(\\pi/2-3\\pi/5)}=\\dfrac{1}{2}e^{-i\\pi/10}$. Logo, $-\\dfrac{\\pi}{10}$ é um argumento de $w$; somando $2\\pi$ obtém-se $\\dfrac{19\\pi}{10}$ (opção A)."
+      }
+    },
+    {
+      "id": "q8",
+      "number": "8.",
+      "kind": "short-answer",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Resolva este item sem recorrer à calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Em $\\mathbb{C}$, conjunto dos números complexos, a condição $(1+2i)z+(1-2i)\\overline{z}+10=0$ define, no plano complexo, uma reta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere todos os números complexos cujos afixos pertencem a esta reta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine qual deles tem menor módulo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente esse número complexo na forma $a+bi$, com $a,b\\in\\mathbb{R}$."
+        }
+      ],
+      "correctAnswer": {
+        "value": "-1+2i",
+        "accepted": [
+          "-1+2i",
+          "−1+2i",
+          "-1 + 2i",
+          "−1 + 2i"
+        ]
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Seja $z=x+yi$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A condição escreve-se $(1+2i)(x+yi)+(1-2i)(x-yi)+10=0$, de onde resulta $x-2y+5=0$, ou $y=\\dfrac{1}{2}x+\\dfrac{5}{2}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O número complexo de menor módulo corresponde ao ponto da reta mais próximo da origem, que é a interseção da reta com a perpendicular que passa pela origem, $y=-2x$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolvendo o sistema $\\begin{cases}y=\\dfrac{1}{2}x+\\dfrac{5}{2}\\\\y=-2x\\end{cases}$, obtém-se $x=-1$ e $y=2$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Portanto, o número complexo pedido é $-1+2i$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $(1+2i)(x+yi)+(1-2i)(x-yi)+10=0$",
+          "points": 2,
+          "sourcePage": 6,
+          "detail": "Seja $z=x+yi$. Critérios oficiais (1.º processo)."
+        },
+        {
+          "id": "r2",
+          "label": "Obter $y=\\dfrac{1}{2}x+\\dfrac{5}{2}$",
+          "points": 5,
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Escrever o sistema $\\begin{cases}y=\\dfrac{1}{2}x+\\dfrac{5}{2}\\\\y=-2x\\end{cases}$",
+          "points": 3,
+          "sourcePage": 6
+        },
+        {
+          "id": "r4",
+          "label": "Resolver o sistema",
+          "points": 3,
+          "sourcePage": 6
+        },
+        {
+          "id": "r5",
+          "label": "Concluir que o número complexo pedido é $-1+2i$",
+          "points": 1,
+          "sourcePage": 6
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6
+      }
+    },
+    {
+      "id": "q9-1",
+      "number": "9.1.",
+      "parentNumber": "9.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude a função $f$ quanto à existência de assíntotas horizontais ao seu gráfico e, caso estas existam, escreva as respetivas equações."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para $x<0$, $f(x)=\\dfrac{x-e^{-x}}{x}=1-\\dfrac{e^{-x}}{x}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando $x\\to-\\infty$, $\\displaystyle\\lim_{x\\to-\\infty}f(x)=\\lim_{x\\to-\\infty}\\left(1-\\frac{e^{-x}}{x}\\right)=1+\\lim_{y\\to+\\infty}\\frac{e^y}{y}=+\\infty$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, o gráfico de $f$ não tem qualquer assíntota horizontal quando $x\\to-\\infty$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para $x\\ge0$, $f(x)=\\dfrac{\\sqrt{x^2+1}}{x+1}-3$."
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(\\frac{\\sqrt{x^2+1}}{x+1}-3\\right)=-3+1=-2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, o gráfico de $f$ tem uma assíntota horizontal de equação $y=-2$ quando $x\\to+\\infty$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\lim_{x\\to-\\infty}f(x)=\\lim_{x\\to-\\infty}\\dfrac{x-e^{-x}}{x}$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\lim_{x\\to-\\infty}\\dfrac{x-e^{-x}}{x}=1-\\lim_{x\\to-\\infty}\\dfrac{e^{-x}}{x}$",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $1-\\lim_{x\\to-\\infty}\\dfrac{e^{-x}}{x}=1+\\lim_{y\\to+\\infty}\\dfrac{e^y}{y}$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Obter $\\lim_{x\\to-\\infty}f(x)=+\\infty$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\left(\\dfrac{\\sqrt{x^2+1}}{x+1}-3\\right)$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r6",
+          "label": "Escrever $\\lim_{x\\to+\\infty}\\left(\\dfrac{\\sqrt{x^2+1}}{x+1}-3\\right)=-3+\\lim_{x\\to+\\infty}\\dfrac{\\sqrt{x^2+1}}{x+1}$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r7",
+          "label": "Determinar $\\lim_{x\\to+\\infty}\\dfrac{\\sqrt{x^2+1}}{x+1}$",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r8",
+          "label": "Obter $\\lim_{x\\to+\\infty}f(x)=-2$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r9",
+          "label": "Concluir que o gráfico de $f$ não tem qualquer assíntota horizontal quando $x\\to-\\infty$ e que tem uma assíntota horizontal de equação $y=-2$ quando $x\\to+\\infty$",
+          "points": 2,
+          "sourcePage": 7
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 7
+      }
+    },
+    {
+      "id": "q9-2",
+      "number": "9.2.",
+      "parentNumber": "9.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine a equação reduzida da reta tangente ao gráfico da função $f$ no ponto de abcissa $-2$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Em $]-\\infty,0[$, $f(x)=1-\\dfrac{e^{-x}}{x}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Derivando, obtém-se $f'(x)=\\dfrac{(x+1)e^{-x}}{x^2}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $f'(-2)=\\dfrac{-e^2}{4}=-\\dfrac{e^2}{4}$, que é o declive da reta tangente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tem-se $f(-2)=1-\\dfrac{e^2}{-2}=1+\\dfrac{e^2}{2}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A equação reduzida da reta tangente é $y=f(-2)+f'(-2)(x+2)$, ou seja, $y=-\\dfrac{e^2}{4}x+1$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Identificar o declive da reta pedida com $f'(-2)$",
+          "points": 2,
+          "sourcePage": 7,
+          "detail": "Nota prévia oficial: se for utilizada a expressão $\\dfrac{\\sqrt{x^2+1}}{x+1}-3$, a classificação máxima a atribuir à resposta é 7 pontos."
+        },
+        {
+          "id": "r2",
+          "label": "Obter uma expressão de $f'(x)$, em $]-\\infty,0[$",
+          "points": 5,
+          "sourcePage": 7,
+          "detail": "Nota oficial: se for evidente a intenção de determinar a expressão da derivada da função, a pontuação mínima a atribuir nesta etapa é 1 ponto."
+        },
+        {
+          "id": "r3",
+          "label": "Obter $f'(-2)$",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Calcular $f(-2)$",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Obter a equação reduzida da reta pedida ($y=-\\dfrac{e^2}{4}x+1$)",
+          "points": 3,
+          "sourcePage": 7
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 7
+      }
+    },
+    {
+      "id": "q10",
+      "number": "10.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $h$ a função, de domínio $\\left[0,\\dfrac{\\pi}{2}\\right]$, definida por $h(x)=\\operatorname{sen}x+\\cos^2x$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Estude, sem recorrer à calculadora, a função $h$ quanto à monotonia e quanto à existência de extremos relativos, e determine, caso existam, esses extremos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta, apresente o(s) intervalo(s) de monotonia."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Derivando $h(x)=\\operatorname{sen}x+\\cos^2x$, obtém-se $h'(x)=\\cos x-2\\operatorname{sen}x\\cos x=\\cos x(1-2\\operatorname{sen}x)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Em $\\left[0,\\dfrac{\\pi}{2}\\right]$, $h'(x)=0$ quando $x=\\dfrac{\\pi}{6}$ ou $x=\\dfrac{\\pi}{2}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O quadro de sinal de $h'$ mostra que $h$ é crescente em $\\left[0,\\dfrac{\\pi}{6}\\right[$ e decrescente em $\\left]\\dfrac{\\pi}{6},\\dfrac{\\pi}{2}\\right]$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A função $h$ tem um máximo relativo em $x=\\dfrac{\\pi}{6}$, com $h\\left(\\dfrac{\\pi}{6}\\right)=\\dfrac{5}{4}$; tem-se ainda $h(0)=1$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $h'(x)$",
+          "points": 3,
+          "sourcePage": 8,
+          "detail": "Nota oficial 1: se for evidente a intenção de determinar a derivada da função, a pontuação mínima a atribuir nesta etapa é 1 ponto."
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $h'(x)=0$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Determinar os zeros de $h'$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar um quadro de sinal de $h'$ e de monotonia de $h$ (ou equivalente)",
+          "points": 4,
+          "sourcePage": 8
+        },
+        {
+          "id": "r5",
+          "label": "Apresentar os intervalos de monotonia da função",
+          "points": 1,
+          "sourcePage": 8,
+          "detail": "Nota oficial 2: se for referido que a função $h$ é crescente em $\\left[0,\\dfrac{\\pi}{6}\\right]$ e decrescente em $\\left]\\dfrac{\\pi}{6},\\dfrac{\\pi}{2}\\right]$, esta etapa deve ser considerada como cumprida."
+        },
+        {
+          "id": "r6",
+          "label": "Determinar $h(0)$ e $h\\left(\\dfrac{\\pi}{6}\\right)$ ($1$ e $\\dfrac{5}{4}$)",
+          "points": 3,
+          "sourcePage": 8
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 8
+      }
+    },
+    {
+      "id": "q11-1",
+      "number": "11.1.",
+      "parentNumber": "11.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Durante o arrefecimento, houve um instante $t_1$ em que a temperatura da substância foi $30$ ºC."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $k$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\ln\\left(\\dfrac{10}{t_1}\\right)$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$t_1-\\ln10$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{\\ln10}{t_1}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$t_1+\\ln10$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 12,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 8
+      },
+      "quick": {
+        "estimatedSeconds": 25,
+        "explanation": "Tem-se $T(t_1)=30$, isto é, $20+100e^{-kt_1}=30$. Logo $e^{-kt_1}=\\dfrac{1}{10}$, pelo que $-kt_1=-\\ln10$ e $k=\\dfrac{\\ln10}{t_1}$ (opção C)."
+      }
+    },
+    {
+      "id": "q11-2",
+      "number": "11.2.",
+      "parentNumber": "11.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere $k=0{,}04$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que, durante os primeiros $t_2$ minutos, a taxa média de variação da função $T$ foi igual a $-2{,}4$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, recorrendo às capacidades gráficas da calculadora, o valor de $t_2$, sabendo que esse valor existe e é único."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado em minutos e segundos (segundos arredondados às unidades)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Não justifique a validade do resultado obtido na calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "apresente uma equação que lhe permita resolver o problema;",
+            "reproduza, num referencial, o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora que lhe permite(m) resolver a equação, e apresente a(s) abcissa(s) do(s) ponto(s) relevante(s) arredondada(s) às milésimas."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Se, nos cálculos intermédios, proceder a arredondamentos, conserve, no mínimo, três casas decimais."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $T(0)=20+100=120$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A taxa média de variação nos primeiros $t$ minutos é $\\dfrac{T(t)-T(0)}{t}=\\dfrac{20+100e^{-0{,}04t}-120}{t}$."
+        },
+        {
+          "type": "math",
+          "tex": "\\frac{20+100e^{-0{,}04t}-120}{t}=-2{,}4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reproduzindo os gráficos das funções visualizadas na calculadora, obtém-se a abcissa do ponto relevante (cerca de $28{,}15$)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $t_2\\approx28\\text{ min }9\\text{ s}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $T(0)$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Apresentar a equação $\\dfrac{20+100e^{-0{,}04t}-120}{t}=-2{,}4$ (ou uma equação equivalente)",
+          "points": 4,
+          "sourcePage": 8,
+          "detail": "Notas oficiais 1 e 2: se a equação não traduzir corretamente o problema, ou se não for apresentada qualquer equação, a pontuação a atribuir nesta etapa é 0 pontos."
+        },
+        {
+          "id": "r3",
+          "label": "Reproduzir o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora que permite(m) resolver a equação",
+          "points": 4,
+          "sourcePage": 8,
+          "detail": "Nota oficial 3: se não for apresentado o referencial, a pontuação a atribuir nesta etapa é desvalorizada em 1 ponto."
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar a abcissa do ponto relevante",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r5",
+          "label": "Apresentar o valor de $t_2$ na forma pedida ($28\\text{ min }9\\text{ s}$)",
+          "points": 2,
+          "sourcePage": 8
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 8
+      }
+    },
+    {
+      "id": "q12",
+      "number": "12.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Resolva este item sem recorrer à calculadora."
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere, para um certo número real $k$, a função $g$, de domínio $\\mathbb{R}\\setminus\\{0\\}$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "g(x)=\\begin{cases}\\dfrac{x^3-x}{x^2-x}+k & \\text{se } x<0 \\\\[6pt] 2+x\\ln x & \\text{se } x>0\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que existe $\\lim_{x\\to0}g(x)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine o valor de $k$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para $x<0$, $\\displaystyle\\lim_{x\\to0^-}g(x)=\\lim_{x\\to0^-}\\left(\\frac{x^3-x}{x^2-x}+k\\right)=\\lim_{x\\to0^-}\\left(\\frac{x(x^2-1)}{x(x-1)}+k\\right)=\\lim_{x\\to0^-}\\left(\\frac{x^2-1}{x-1}+k\\right)=1+k$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para $x>0$, $\\displaystyle\\lim_{x\\to0^+}g(x)=\\lim_{x\\to0^+}(2+x\\ln x)=2$, pois, com $y=\\dfrac{1}{x}$, $\\displaystyle\\lim_{x\\to0^+}x\\ln x=\\lim_{y\\to+\\infty}\\left(\\frac{1}{y}\\ln\\frac{1}{y}\\right)=-\\lim_{y\\to+\\infty}\\frac{\\ln y}{y}=0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como existe $\\lim_{x\\to0}g(x)$, os limites laterais são iguais: $1+k=2$, donde $k=1$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\lim_{x\\to0^-}g(x)=\\lim_{x\\to0^-}\\left(\\dfrac{x^3-x}{x^2-x}+k\\right)$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\lim_{x\\to0^-}\\left(\\dfrac{x^3-x}{x^2-x}+k\\right)=\\lim_{x\\to0^-}\\left(\\dfrac{x(x^2-1)}{x(x-1)}+k\\right)$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\lim_{x\\to0^-}\\left(\\dfrac{x(x^2-1)}{x(x-1)}+k\\right)=\\lim_{x\\to0^-}\\left(\\dfrac{x^2-1}{x-1}+k\\right)$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Obter $\\lim_{x\\to0^-}g(x)=1+k$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $\\lim_{x\\to0^+}g(x)=\\lim_{x\\to0^+}(2+x\\ln x)$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Escrever $\\lim_{x\\to0^+}(2+x\\ln x)=\\lim_{y\\to+\\infty}\\left(2+\\dfrac{1}{y}\\ln\\left(\\dfrac{1}{y}\\right)\\right)$",
+          "points": 3,
+          "sourcePage": 9
+        },
+        {
+          "id": "r7",
+          "label": "Escrever $\\lim_{y\\to+\\infty}\\left(2+\\dfrac{1}{y}\\ln\\left(\\dfrac{1}{y}\\right)\\right)=2-\\lim_{y\\to+\\infty}\\dfrac{\\ln y}{y}$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r8",
+          "label": "Obter $\\lim_{x\\to0^+}g(x)=2$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r9",
+          "label": "Concluir que $k=1$",
+          "points": 1,
+          "sourcePage": 9
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 9
+      }
+    },
+    {
+      "id": "q13",
+      "number": "13.",
+      "kind": "short-answer",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine, sem recorrer à calculadora, os números reais que são solução da equação"
+        },
+        {
+          "type": "math",
+          "tex": "x\\ln(1-x)-\\ln(1-x)=(1-x)\\ln(3-2x)"
+        }
+      ],
+      "correctAnswer": {
+        "value": "1/2",
+        "accepted": [
+          "1/2",
+          "1 / 2",
+          "\\frac{1}{2}",
+          "\\dfrac{1}{2}"
+        ]
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O domínio da condição é $x<1$, pois $1-x>0$ e $3-2x>0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A equação escreve-se $(x-1)\\ln(1-x)=(1-x)\\ln(3-2x)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $1-x>0$, obtém-se $\\ln((1-x)(3-2x))=0$, ou seja, $(1-x)(3-2x)=1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolvendo a equação, $2x^2-5x+2=0$, donde $x=\\dfrac{1}{2}$ ou $x=2$; como $x<1$, a única solução é $x=\\dfrac{1}{2}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar o domínio da condição",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Obter $(x-1)\\ln(1-x)=(1-x)\\ln(3-2x)$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Obter $\\ln((1-x)(3-2x))=0$",
+          "points": 4,
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Obter $(1-x)(3-2x)=1$",
+          "points": 3,
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Resolver a equação $(1-x)(3-2x)=1$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Apresentar a solução $\\left(\\dfrac{1}{2}\\right)$",
+          "points": 1,
+          "sourcePage": 9
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 9
+      }
+    },
+    {
+      "id": "q14",
+      "number": "14.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Mostre que a ordenada do ponto $C$ é dada, em função de $k$, por $6k-32k^3$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Designemos por $\\alpha$ a amplitude do ângulo $AOB$. Os pontos $A$ e $B$ pertencem à circunferência trigonométrica, pelo que a área do triângulo $[AOB]$ é $\\dfrac{1}{2}\\times1\\times1\\times\\operatorname{sen}\\alpha=k$, donde $\\operatorname{sen}\\alpha=2k$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A amplitude do ângulo $BOC$ é igual ao dobro da amplitude do ângulo $AOB$, logo a amplitude do ângulo $AOC$ é $3\\alpha$, e a ordenada de $C$ é $\\operatorname{sen}(3\\alpha)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $\\operatorname{sen}(3\\alpha)=\\operatorname{sen}(\\alpha+2\\alpha)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Desenvolvendo, $\\operatorname{sen}(3\\alpha)=3\\operatorname{sen}\\alpha-4\\operatorname{sen}^3\\alpha$; substituindo $\\operatorname{sen}\\alpha=2k$, obtém-se $3(2k)-4(2k)^3=6k-32k^3$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $\\operatorname{sen}\\alpha$, em função de $k$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Indicar a ordenada do ponto $C$, em função de $\\alpha$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\operatorname{sen}(3\\alpha)=\\operatorname{sen}(\\alpha+2\\alpha)$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Obter a expressão pedida",
+          "points": 8,
+          "sourcePage": 9
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 9
+      }
+    }
+  ]
+}

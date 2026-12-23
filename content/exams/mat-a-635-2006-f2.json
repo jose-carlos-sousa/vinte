@@ -1,0 +1,2172 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-a-635-2006-f2",
+  "slug": "mat-a-635-2006-f2",
+  "title": "Matemática A · Prova 635 · 2.ª Fase 2006",
+  "subtitle": "Exame Nacional do Ensino Secundário",
+  "subject": {
+    "name": "Matemática A",
+    "code": "635",
+    "shortName": "Matemática A",
+    "slug": "matematica-a"
+  },
+  "examCode": "635",
+  "year": 2006,
+  "phase": "second",
+  "phaseLabel": "2.ª Fase",
+  "version": "2",
+  "durationMinutes": 120,
+  "totalPoints": 200,
+  "summary": "Prova completa de Matemática A (635), 2.ª fase de 2006: Grupo I com 7 itens de escolha múltipla (63 pontos) e Grupo II com itens de construção (137 pontos), todos obrigatórios.",
+  "topics": [
+    "combinatoria",
+    "complexos",
+    "estatistica",
+    "funcoes",
+    "geometria",
+    "trigonometria"
+  ],
+  "documents": [
+    {
+      "id": "mat-a-635-2006-f2-exam",
+      "role": "exam",
+      "title": "Exame Final Nacional de Matemática A, Prova 635, 2.ª Fase, 2006 · Enunciado",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2006/Matem%C3%A1tica%20-%20635/2-f/Matematica_635_06_F2V2.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2006/Matem%C3%A1tica%20-%20635/2-f/Matematica_635_06_F2V2.pdf",
+      "fetchedAt": "2026-12-22T15:54:16.034Z",
+      "sha256": "cd4161525f63e9df41afc1a7dd11fbe36973c694c29b4ccaa56812d9d5669a35",
+      "pageCount": 11,
+      "version": "VD"
+    },
+    {
+      "id": "mat-a-635-2006-f2-criteria",
+      "role": "criteria",
+      "title": "Critérios de Classificação · Matemática A 635, 2.ª Fase, 2006",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2006/Matem%C3%A1tica%20-%20635/2-f/matematica635_ccf2_06.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2006/Matem%C3%A1tica%20-%20635/2-f/matematica635_ccf2_06.pdf",
+      "fetchedAt": "2026-12-22T15:54:16.169Z",
+      "sha256": "61df6a88a28331c4100ccd15239967fe0c69a04d21f94a5d233ee6c23835765b",
+      "pageCount": 13,
+      "version": "VD"
+    }
+  ],
+  "scoring": {
+    "sections": [
+      {
+        "id": "grupo-i",
+        "label": "Grupo I",
+        "slots": [
+          {
+            "id": "s-mc-1",
+            "label": "1.",
+            "questionIds": [
+              "q-mc-1"
+            ],
+            "points": 9
+          },
+          {
+            "id": "s-mc-2",
+            "label": "2.",
+            "questionIds": [
+              "q-mc-2"
+            ],
+            "points": 9
+          },
+          {
+            "id": "s-mc-3",
+            "label": "3.",
+            "questionIds": [
+              "q-mc-3"
+            ],
+            "points": 9
+          },
+          {
+            "id": "s-mc-4",
+            "label": "4.",
+            "questionIds": [
+              "q-mc-4"
+            ],
+            "points": 9
+          },
+          {
+            "id": "s-mc-5",
+            "label": "5.",
+            "questionIds": [
+              "q-mc-5"
+            ],
+            "points": 9
+          },
+          {
+            "id": "s-mc-6",
+            "label": "6.",
+            "questionIds": [
+              "q-mc-6"
+            ],
+            "points": 9
+          },
+          {
+            "id": "s-mc-7",
+            "label": "7.",
+            "questionIds": [
+              "q-mc-7"
+            ],
+            "points": 9
+          }
+        ],
+        "subtotal": 63
+      },
+      {
+        "id": "grupo-ii",
+        "label": "Grupo II",
+        "slots": [
+          {
+            "id": "s-1-1",
+            "label": "1.1.",
+            "questionIds": [
+              "q1-1"
+            ],
+            "points": 12
+          },
+          {
+            "id": "s-1-2",
+            "label": "1.2.",
+            "questionIds": [
+              "q1-2"
+            ],
+            "points": 9
+          },
+          {
+            "id": "s-2-1",
+            "label": "2.1.",
+            "questionIds": [
+              "q2-1"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-2-2",
+            "label": "2.2.",
+            "questionIds": [
+              "q2-2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-3-1",
+            "label": "3.1.",
+            "questionIds": [
+              "q3-1"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-3-2-1",
+            "label": "3.2.1.",
+            "questionIds": [
+              "q3-2-1"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-3-2-2",
+            "label": "3.2.2.",
+            "questionIds": [
+              "q3-2-2"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-4",
+            "label": "4.",
+            "questionIds": [
+              "q4"
+            ],
+            "points": 14
+          },
+          {
+            "id": "s-5-1",
+            "label": "5.1.",
+            "questionIds": [
+              "q5-1"
+            ],
+            "points": 9
+          },
+          {
+            "id": "s-5-2",
+            "label": "5.2.",
+            "questionIds": [
+              "q5-2"
+            ],
+            "points": 9
+          },
+          {
+            "id": "s-6",
+            "label": "6.",
+            "questionIds": [
+              "q6"
+            ],
+            "points": 14
+          }
+        ],
+        "subtotal": 137
+      }
+    ],
+    "totalPoints": 200
+  },
+  "groups": [
+    {
+      "id": "g-mc-1",
+      "label": "Item 1",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na figura está representado, em referencial o.n. $xOy$, um arco $AB$, que está contido na circunferência de equação $x^2+y^2=1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O ponto $C$ pertence ao eixo $Ox$ e o segmento de recta $[AC]$ é perpendicular a este eixo."
+        },
+        {
+          "type": "paragraph",
+          "text": "$\\alpha$ é a amplitude, em radianos, do ângulo $AOB$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2006-f2-figura-1.webp",
+          "alt": "Arco AB contido na circunferência de centro na origem e raio 1, com A no primeiro quadrante, B no semieixo real positivo e C no eixo Ox; o segmento AC é perpendicular ao eixo Ox, o ângulo AOB está assinalado com alfa e a região entre AC, CB e o arco AB está sombreada.",
+          "caption": "Figura 1",
+          "sourcePage": 5
+        }
+      ],
+      "questionIds": [
+        "q-mc-1"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-mc-2",
+      "label": "Item 2",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Sejam $a$ e $b$ dois números reais positivos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na figura está parte do gráfico de uma função $f$, de domínio $\\mathbb{R}$, definida por $f(x)=a^x+b$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tal como a figura sugere, os pontos $(0,2)$ e $(1,3)$ pertencem ao gráfico de $f$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2006-f2-figura-2.webp",
+          "alt": "Gráfico de uma função exponencial crescente f que passa pelos pontos (0,2) e (1,3), com linhas tracejadas a assinalar estas coordenadas.",
+          "caption": "Figura 2",
+          "sourcePage": 5
+        }
+      ],
+      "questionIds": [
+        "q-mc-2"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-mc-3",
+      "label": "Item 3",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na figura abaixo está parte do gráfico de uma função $h$, de domínio $\\mathbb{R}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sejam $h'$ e $h''$ a primeira e a segunda derivadas de $h$, respectivamente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Admita que estas duas funções também têm domínio $\\mathbb{R}$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2006-f2-figura-3.webp",
+          "alt": "Gráfico de uma função h, definida em R, com um máximo local ligeiramente à direita do eixo Oy, seguido de um mínimo local, e que corta o eixo Ox à direita.",
+          "caption": "Figura 3",
+          "sourcePage": 6
+        }
+      ],
+      "questionIds": [
+        "q-mc-3"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-mc-4",
+      "label": "Item 4",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "De duas funções, $f$ e $g$, sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "o gráfico de $f$ é uma recta, cuja ordenada na origem é igual a $2$;",
+            "o gráfico de $g$ é uma hipérbole."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nas figuras seguintes estão representadas parte dessa recta e parte dessa hipérbole."
+        },
+        {
+          "type": "paragraph",
+          "text": "A recta de equação $x=1$ é assimptota do gráfico de $g$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2006-f2-figura-4.webp",
+          "alt": "Dois gráficos: à esquerda, uma recta crescente com ordenada na origem 2; à direita, uma hipérbole com assimptota vertical x=1, ramo esquerdo acima do eixo Ox e ramo direito abaixo.",
+          "caption": "Figura 4",
+          "sourcePage": 6
+        }
+      ],
+      "questionIds": [
+        "q-mc-4"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-mc-5",
+      "label": "Item 5",
+      "context": [],
+      "questionIds": [
+        "q-mc-5"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-mc-6",
+      "label": "Item 6",
+      "context": [],
+      "questionIds": [
+        "q-mc-6"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-mc-7",
+      "label": "Item 7",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na figura estão representadas, no plano complexo, duas circunferências, ambas com centro no eixo real, tendo uma delas raio $1$ e a outra raio $2$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A origem do referencial é o único ponto comum às duas circunferências."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2006-f2-figura-5.webp",
+          "alt": "Duas circunferências no plano complexo com centros no eixo real e raios 1 e 2, tangentes na origem; a região interior à circunferência maior e exterior à menor está sombreada.",
+          "caption": "Figura 5",
+          "sourcePage": 7
+        }
+      ],
+      "questionIds": [
+        "q-mc-7"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-1",
+      "label": "Item 1",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $\\mathbb{C}$ o conjunto dos números complexos; $i$ designa a unidade imaginária."
+        }
+      ],
+      "questionIds": [
+        "q1-1",
+        "q1-2"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "id": "g-2",
+      "label": "Item 2",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ a função, de domínio $]1,+\\infty[$, definida por $f(x)=x+x\\ln(x-1)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sem recorrer à calculadora, resolva as duas alíneas seguintes:"
+        }
+      ],
+      "questionIds": [
+        "q2-1",
+        "q2-2"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "id": "g-3",
+      "label": "Item 3",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Como sabe, a Terra descreve uma órbita elíptica em torno do Sol."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na figura está representado um esquema dessa órbita. Está assinalado o periélio, o ponto da órbita da Terra mais próximo do Sol."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na figura está assinalado um ângulo de amplitude $x$ radianos ($x\\in[0,2\\pi[$). Este ângulo tem o seu vértice no Sol, o seu lado origem passa no periélio e o seu lado extremidade passa na Terra."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2006-f2-figura-7.webp",
+          "alt": "Esquema da órbita elíptica da Terra em torno do Sol, com o periélio assinalado à esquerda, o Sol num dos focos, a Terra sobre a órbita e o ângulo x com vértice no Sol, lado origem a passar no periélio e lado extremidade a passar na Terra.",
+          "caption": "Figura 7",
+          "sourcePage": 9
+        },
+        {
+          "type": "paragraph",
+          "text": "A distância $d$, em milhões de quilómetros, da Terra ao Sol, é (aproximadamente) dada, em função de $x$, por"
+        },
+        {
+          "type": "math",
+          "tex": "d=149{,}6(1-0{,}0167\\cos x)"
+        }
+      ],
+      "questionIds": [
+        "q3-1",
+        "q3-2-1",
+        "q3-2-2"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "g-4",
+      "label": "Item 4",
+      "context": [],
+      "questionIds": [
+        "q4"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "g-5",
+      "label": "Item 5",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Numa sala de Tempos Livres, a distribuição dos alunos por idades e sexo é a seguinte:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sexo / idade",
+            "5 anos",
+            "6 anos",
+            "7 anos"
+          ],
+          "rows": [
+            [
+              "Rapaz",
+              "1",
+              "5",
+              "2"
+            ],
+            [
+              "Rapariga",
+              "3",
+              "5",
+              "7"
+            ]
+          ]
+        }
+      ],
+      "questionIds": [
+        "q5-1",
+        "q5-2"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "id": "g-6",
+      "label": "Item 6",
+      "context": [],
+      "questionIds": [
+        "q6"
+      ],
+      "sourcePages": [
+        10
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-mc-1",
+      "number": "1.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual é a expressão que dá o perímetro da região sombreada, em função de $\\alpha$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1+\\alpha-\\operatorname{sen}\\alpha+\\cos\\alpha$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1+\\alpha+\\operatorname{sen}\\alpha-\\cos\\alpha$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\pi\\times\\alpha+\\operatorname{sen}\\alpha+\\cos\\alpha$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\pi\\times\\alpha+\\operatorname{sen}\\alpha+1-\\cos\\alpha$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 9,
+      "topics": [
+        "geometria",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 2,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 55,
+        "explanation": "A região sombreada é limitada pelos segmentos $[AC]$ e $[CB]$ e pelo arco $AB$. Como $A=(\\cos\\alpha,\\operatorname{sen}\\alpha)$, tem-se $AC=\\operatorname{sen}\\alpha$, $CB=1-\\cos\\alpha$ e o arco $AB$, de raio $1$, mede $\\alpha$. O perímetro é $1+\\alpha+\\operatorname{sen}\\alpha-\\cos\\alpha$. Opção B."
+      }
+    },
+    {
+      "id": "q-mc-2",
+      "number": "2.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Quais são os valores de $a$ e de $b$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$a=3$ e $b=2$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$a=3$ e $b=1$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$a=2$ e $b=1$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$a=2$ e $b=3$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 9,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 2,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 25,
+        "explanation": "De $f(0)=a^0+b=2$ obtém-se $b=1$. De $f(1)=a+b=3$ conclui-se que $a=2$. Opção C."
+      }
+    },
+    {
+      "id": "q-mc-3",
+      "number": "3.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual das expressões seguintes designa um número positivo?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$h'(0)-h''(0)$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$h'(0)\\times h''(0)$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$h(0)+h''(0)$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$h(0)-h'(0)$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (A)."
+        }
+      ],
+      "rubric": [],
+      "points": 9,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 2,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "No ponto de abcissa $0$ a função é crescente, pelo que $h'(0)>0$, e o gráfico tem concavidade voltada para baixo, pelo que $h''(0)<0$. Logo $h'(0)-h''(0)>0$. Opção A."
+      }
+    },
+    {
+      "id": "q-mc-4",
+      "number": "4.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Indique o valor de $\\displaystyle\\lim_{x\\to1^+}\\dfrac{f(x)}{g(x)}$."
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-\\infty$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$2$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$+\\infty$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 9,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 2,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "Quando $x\\to1^+$, $g(x)\\to-\\infty$, enquanto $f(x)$ tende para um valor real finito $f(1)$ (a recta tem ordenada na origem $2$ e declive positivo). Assim o quociente tende para $0$. Opção B."
+      }
+    },
+    {
+      "id": "q-mc-5",
+      "number": "5.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Quatro raparigas e quatro rapazes entram num autocarro, no qual existem seis lugares sentados, ainda não ocupados. De quantas maneiras diferentes podem ficar ocupados esses seis lugares, supondo que ficam dois rapazes em pé?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$3560$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$3840$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$4180$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$4320$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "points": 9,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 2,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "Ficam sentados quatro raparigas e dois rapazes. Há $\\binom{4}{2}=6$ formas de escolher os rapazes e $6!$ formas de os dispor nos seis lugares, num total de $6\\times720=4320$. Opção D."
+      }
+    },
+    {
+      "id": "q-mc-6",
+      "number": "6.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "A tabela de distribuição de probabilidades de uma variável aleatória $X$ é"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "$x_i$",
+            "$0$",
+            "$1$",
+            "$2$"
+          ],
+          "rows": [
+            [
+              "$P(X=x_i)$",
+              "$a$",
+              "$a$",
+              "$0{,}4$"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "($a$ designa um número real)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor médio desta variável aleatória?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1{,}4$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1{,}3$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1{,}2$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1{,}1$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "points": 9,
+      "topics": [
+        "estatistica"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 2,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "A soma das probabilidades é $1$, pelo que $2a+0{,}4=1$, isto é, $a=0{,}3$. O valor médio é $0\\times0{,}3+1\\times0{,}3+2\\times0{,}4=1{,}1$. Opção D."
+      }
+    },
+    {
+      "id": "q-mc-7",
+      "number": "7.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Qual das condições seguintes define a região sombreada, incluindo a fronteira?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$|z-1|\\le1\\ \\land\\ |z-2|\\ge2$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$|z-1|\\le2\\ \\land\\ |z-2|\\ge1$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$|z-1|\\ge1\\ \\land\\ |z-2|\\le2$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$|z-1|\\ge2\\ \\land\\ |z-2|\\le1$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 9,
+      "topics": [
+        "complexos",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 2,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "A circunferência de raio $1$ tem centro em $1$, pelo que a sua parte exterior é $|z-1|\\ge1$; a de raio $2$ tem centro em $2$, pelo que o seu interior é $|z-2|\\le2$. A região sombreada é a intersecção destas condições. Opção C."
+      }
+    },
+    {
+      "id": "q1-1",
+      "number": "1.1.",
+      "parentNumber": "1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere $z_1=(2-i)\\left(2+\\operatorname{cis}\\dfrac{\\pi}{2}\\right)$ e $z_2=\\dfrac{1}{5}\\operatorname{cis}\\left(-\\dfrac{\\pi}{7}\\right)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sem recorrer à calculadora, escreva o número complexo $\\dfrac{z_1}{z_2}$ na forma trigonométrica."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $\\operatorname{cis}\\dfrac{\\pi}{2}=i$, pelo que"
+        },
+        {
+          "type": "math",
+          "tex": "z_1=(2-i)(2+i)=2^2+1=5"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $z_1=5\\operatorname{cis}(0)$ e $z_2=\\dfrac{1}{5}\\operatorname{cis}\\left(-\\dfrac{\\pi}{7}\\right)$. Efectuando a divisão na forma trigonométrica:"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{z_1}{z_2}=\\dfrac{5\\operatorname{cis}(0)}{\\dfrac{1}{5}\\operatorname{cis}\\left(-\\dfrac{\\pi}{7}\\right)}=25\\operatorname{cis}\\left(\\dfrac{\\pi}{7}\\right)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $\\dfrac{z_1}{z_2}=25\\operatorname{cis}\\left(\\dfrac{\\pi}{7}\\right)$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $z_1$ na forma algébrica: $\\operatorname{cis}\\dfrac{\\pi}{2}=i$",
+          "points": 2,
+          "detail": "Substituir $\\operatorname{cis}\\dfrac{\\pi}{2}$ por $i$ (2 pontos).",
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Concluir os restantes cálculos de $z_1$ na forma algébrica ($z_1=5$)",
+          "points": 4,
+          "detail": "Efectuar os restantes cálculos (4 pontos).",
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $z_1$ na forma trigonométrica ($z_1=5\\operatorname{cis}(0)$)",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Efectuar a divisão na forma trigonométrica ($\\dfrac{z_1}{z_2}=25\\operatorname{cis}\\left(\\dfrac{\\pi}{7}\\right)$)",
+          "points": 4,
+          "sourcePage": 5
+        }
+      ],
+      "points": 12,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    },
+    {
+      "id": "q1-2",
+      "number": "1.2.",
+      "parentNumber": "1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $z$ um número complexo cuja imagem geométrica, no plano complexo, é um ponto $A$ situado no primeiro quadrante."
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja $B$ a imagem geométrica de $\\overline{z}$, conjugado de $z$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja $O$ a origem do referencial."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que o triângulo $[AOB]$ é equilátero e tem perímetro $6$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Represente o triângulo $[AOB]$ e determine $z$ na forma algébrica."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Como $B$ é a imagem geométrica de $\\overline{z}$, os pontos $A$ e $B$ são simétricos relativamente ao eixo real, pelo que $OA=OB=|z|$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O triângulo $[AOB]$ é equilátero e tem perímetro $6$, logo cada lado mede $2$. Assim, $|z|=2$ e o ângulo $AOB$ mede $\\dfrac{\\pi}{3}$; por simetria relativamente ao eixo real, um argumento de $z$ é $\\dfrac{\\pi}{6}$."
+        },
+        {
+          "type": "math",
+          "tex": "z=2\\operatorname{cis}\\left(\\dfrac{\\pi}{6}\\right)=2\\left(\\cos\\dfrac{\\pi}{6}+i\\operatorname{sen}\\dfrac{\\pi}{6}\\right)=2\\left(\\dfrac{\\sqrt{3}}{2}+\\dfrac{1}{2}i\\right)=\\sqrt{3}+i"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $z=\\sqrt{3}+i$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Representar o triângulo $[AOB]$ no plano complexo (ver nota 1)",
+          "points": 3,
+          "detail": "Níveis de desempenho oficiais (nota 1).",
+          "sourcePage": 6,
+          "levels": [
+            {
+              "id": "n3",
+              "label": "Representação correcta: $A$ no primeiro quadrante, $B$ no quarto quadrante, $A$ e $B$ simétricos relativamente ao eixo real e com $AB=OA=OB$.",
+              "points": 3
+            },
+            {
+              "id": "n2",
+              "label": "Triângulo $[AOB]$ com $A$ no primeiro quadrante, $B$ no quarto quadrante e $A$ e $B$ simétricos relativamente ao eixo real, mas com $AB$ manifestamente diferente de $OA$ e de $OB$, sem referência à igualdade dos lados.",
+              "points": 2
+            },
+            {
+              "id": "n1",
+              "label": "Triângulo $[AOB]$ com $A$ no primeiro quadrante e $B$ no quarto quadrante, mas $A$ e $B$ não são simétricos relativamente ao eixo real, sem referência que evidencie a simetria.",
+              "points": 1
+            },
+            {
+              "id": "n0",
+              "label": "Outras situações.",
+              "points": 0
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $z$ na forma $x+yi$ (ver nota 2)",
+          "points": 6,
+          "detail": "Processos oficiais: $\\cos\\dfrac{\\pi}{6}=\\dfrac{x}{2}$ (3 pontos) e $z=\\sqrt{3}+i$ (3 pontos); ou aplicar o Teorema de Pitágoras para concluir que $x=\\sqrt{3}$ (3 pontos) e $z=\\sqrt{3}+i$ (3 pontos); ou $z=2\\operatorname{cis}\\dfrac{\\pi}{6}$ (4 pontos) e $z=\\sqrt{3}+i$ (2 pontos). Nota 2 oficial: se o examinando apresentar a parte real de $z$ na forma de um valor aproximado, em vez do valor exacto $\\sqrt{3}$, a cotação a atribuir a esta etapa deve ser desvalorizada em 1 ponto.",
+          "sourcePage": 6
+        }
+      ],
+      "points": 9,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    },
+    {
+      "id": "q2-1",
+      "number": "2.1.",
+      "parentNumber": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude a função quanto à existência de assimptotas do seu gráfico."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Quando $x\\to1^+$, tem-se $x-1\\to0^+$, pelo que $\\ln(x-1)\\to-\\infty$ e $x\\ln(x-1)\\to-\\infty$. Assim,"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to1^+}f(x)=-\\infty"
+        },
+        {
+          "type": "paragraph",
+          "text": "pelo que a recta de equação $x=1$ é assimptota vertical do gráfico de $f$. Como $f$ é contínua em todo o seu domínio $]1,+\\infty[$, o gráfico não tem mais assimptotas verticais."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para $x>1$,"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{f(x)}{x}=1+\\ln(x-1)"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to+\\infty}\\dfrac{f(x)}{x}=\\lim_{x\\to+\\infty}[1+\\ln(x-1)]=+\\infty"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, o gráfico de $f$ não tem assimptotas não verticais (nem horizontais nem oblíquas)."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\displaystyle\\lim_{x\\to1^+}f(x)=-\\infty$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Concluir que a recta de equação $x=1$ é assimptota do gráfico de $f$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Referir que, pelo facto de $f$ ser contínua em todo o seu domínio, o seu gráfico não tem mais assimptotas verticais",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $\\dfrac{f(x)}{x}=1+\\ln(x-1)$",
+          "points": 2,
+          "detail": "A etapa oficial de 3 pontos $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{f(x)}{x}=+\\infty$ é decomposta em $\\dfrac{f(x)}{x}=1+\\ln(x-1)$ (2 pontos) e no limite indicado na etapa seguinte (1 ponto).",
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $\\displaystyle\\lim_{x\\to+\\infty}[1+\\ln(x-1)]=+\\infty$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r6",
+          "label": "Concluir que não existem assimptotas não verticais do gráfico de $f$",
+          "points": 2,
+          "detail": "Nota oficial: se o examinando tentar verificar a existência de assimptotas não verticais quando $x\\to-\\infty$, a cotação a atribuir a esta questão deve ser desvalorizada em 2 pontos. Se, em consequência desta desvalorização, a cotação resultar negativa, deve ser convertida em 0 (zero) pontos.",
+          "sourcePage": 7
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 7,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    },
+    {
+      "id": "q2-2",
+      "number": "2.2.",
+      "parentNumber": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na figura estão representados, em referencial o.n. $xOy$, uma recta $r$ e um trapézio $[OPQR]$."
+        },
+        {
+          "type": "list",
+          "items": [
+            "$Q$ tem abcissa $2$ e pertence ao gráfico de $f$ (o qual não está representado na figura);",
+            "$r$ é tangente ao gráfico de $f$ no ponto $Q$;",
+            "$P$ é o ponto de intersecção da recta $r$ com o eixo $Ox$;",
+            "$R$ pertence ao eixo $Oy$ e tem ordenada igual à do ponto $Q$."
+          ]
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2006-f2-figura-6.webp",
+          "alt": "Trapézio OPQR no primeiro quadrante, com O na origem, P no eixo Ox, R no eixo Oy e Q no gráfico de f; a recta r tangente em Q passa por P e a região do trapézio está sombreada.",
+          "caption": "Figura 6",
+          "sourcePage": 8
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine a área do trapézio $[OPQR]$. Apresente o resultado na forma de fracção irredutível."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Derivando $f$, obtém-se"
+        },
+        {
+          "type": "math",
+          "tex": "f'(x)=1+\\ln(x-1)+x\\times\\dfrac{1}{x-1}"
+        },
+        {
+          "type": "math",
+          "tex": "f'(2)=1+\\ln1+\\dfrac{2}{1}=3"
+        },
+        {
+          "type": "math",
+          "tex": "f(2)=2+2\\ln1=2"
+        },
+        {
+          "type": "paragraph",
+          "text": "O ponto $Q$ tem coordenadas $(2,2)$ e a recta tangente $r$ tem declive $f'(2)=3$, pelo que a sua equação é"
+        },
+        {
+          "type": "math",
+          "tex": "y-2=3(x-2)\\iff y=3x-4"
+        },
+        {
+          "type": "paragraph",
+          "text": "O ponto $P$ é a intersecção de $r$ com o eixo $Ox$ ($y=0$): $3x-4=0$, donde $x=\\dfrac{4}{3}$. Assim, $P=\\left(\\dfrac{4}{3},0\\right)$. Como $R$ pertence ao eixo $Oy$ e tem ordenada igual à de $Q$, $R=(0,2)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O trapézio $[OPQR]$ tem bases paralelas $OP=\\dfrac{4}{3}$ e $RQ=2$ e altura $2$. A sua área é"
+        },
+        {
+          "type": "math",
+          "tex": "A=\\dfrac{OP+RQ}{2}\\times2=\\left(\\dfrac{4}{3}+2\\right)=\\dfrac{10}{3}"
+        },
+        {
+          "type": "paragraph",
+          "text": "A área do trapézio é $\\dfrac{10}{3}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $f'(x)=1+\\ln(x-1)+x\\times\\dfrac{1}{x-1}$ (ver nota 1)",
+          "points": 4,
+          "detail": "Nota 1 oficial: se o examinando evidenciar a intenção de determinar $f'(x)$, a cotação mínima a atribuir a esta etapa deverá ser de 1 ponto.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Determinar $f'(2)$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Determinar $f(2)$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Escrever uma equação da recta $r$",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Determinar a abcissa do ponto $P$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r6",
+          "label": "Determinar a área do trapézio (ver nota 2)",
+          "points": 3,
+          "detail": "Nota 2 oficial: se o examinando não apresentar o resultado na forma de fracção irredutível, a cotação a atribuir a esta etapa deve ser desvalorizada em 1 ponto.",
+          "sourcePage": 7
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 7,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    },
+    {
+      "id": "q3-1",
+      "number": "3.1.",
+      "parentNumber": "3.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Sem recorrer à calculadora, a não ser para efectuar eventuais cálculos numéricos, determine a distância máxima e a distância mínima da Terra ao Sol. Apresente os valores pedidos em milhões de quilómetros, arredondados às décimas."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Tem-se $-1\\le\\cos x\\le1$ para todo o $x$. Como $d(x)=149{,}6(1-0{,}0167\\cos x)$ e o coeficiente de $\\cos x$ é negativo, a distância é máxima quando $\\cos x=-1$, isto é, $x=\\pi$, e é mínima quando $\\cos x=1$, isto é, $x=0$."
+        },
+        {
+          "type": "math",
+          "tex": "d(\\pi)=149{,}6(1+0{,}0167)=152{,}09832\\approx152{,}1"
+        },
+        {
+          "type": "math",
+          "tex": "d(0)=149{,}6(1-0{,}0167)=147{,}10168\\approx147{,}1"
+        },
+        {
+          "type": "paragraph",
+          "text": "A distância máxima é aproximadamente $152{,}1$ milhões de quilómetros e a distância mínima é aproximadamente $147{,}1$ milhões de quilómetros."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Concluir que $\\pi$ é maximizante de $d$ (ver nota)",
+          "points": 3,
+          "detail": "Nota oficial: não se exige que o examinando utilize a relação entre zeros/sinal da derivada e extremos/monotonia da função. O examinando pode obter o maximizante e o minimizante por observação directa da figura do enunciado.",
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Determinar a distância máxima ($152{,}1$)",
+          "points": 4,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Concluir que $0$ é minimizante de $d$ (ver nota)",
+          "points": 3,
+          "detail": "Nota oficial: não se exige que o examinando utilize a relação entre zeros/sinal da derivada e extremos/monotonia da função.",
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Determinar a distância mínima ($147{,}1$)",
+          "points": 4,
+          "detail": "Processo alternativo oficial: $-1\\le\\cos x\\le1$ (3 pontos); $0{,}0167\\ge-0{,}0167\\cos x\\ge-0{,}0167$ (3 pontos); $1{,}0167\\ge1-0{,}0167\\cos x\\ge0{,}9833$ (3 pontos); $152{,}1\\ge149{,}6(1-0{,}0167\\cos x)\\ge147{,}1$ (3 pontos); conclusão (2 pontos).",
+          "sourcePage": 8
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    },
+    {
+      "id": "q3-2-1",
+      "number": "3.2.1.",
+      "parentNumber": "3.2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que $x$ verifica a relação $\\dfrac{2\\pi t}{T}=x-0{,}0167\\operatorname{sen}x$, em que $t$ é o tempo, em dias, que decorre desde a passagem da Terra pelo periélio até ao instante em que atinge a posição correspondente ao ângulo $x$, e $T$ é o tempo que a Terra demora a descrever uma órbita completa ($365{,}24$ dias)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mostre que, para $x=\\pi$, se tem $t=\\dfrac{T}{2}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Interprete este resultado no contexto da situação descrita."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Substituindo $x=\\pi$ na relação e atendendo a que $\\operatorname{sen}\\pi=0$, vem"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{2\\pi t}{T}=\\pi-0{,}0167\\operatorname{sen}\\pi=\\pi"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{2\\pi t}{T}=\\pi\\iff t=\\dfrac{T}{2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $T$ é o tempo que a Terra demora a descrever uma órbita completa, $t=\\dfrac{T}{2}$ significa que o tempo que decorre entre a passagem da Terra pelo periélio e o instante em que atinge o ponto mais afastado da sua órbita, relativamente ao Sol, é metade do tempo que a Terra demora a descrever uma órbita completa."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Substituir $x$ por $\\pi$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Obter a igualdade $\\dfrac{2\\pi t}{T}=\\pi$",
+          "points": 3,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Mostrar que $\\dfrac{2\\pi t}{T}=\\pi\\iff t=\\dfrac{T}{2}$",
+          "points": 4,
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Interpretar o resultado",
+          "points": 6,
+          "detail": "Níveis de desempenho oficiais.",
+          "sourcePage": 8,
+          "levels": [
+            {
+              "id": "n3",
+              "label": "Interpretação correcta (por exemplo: «O tempo que decorre entre a passagem da Terra pelo periélio e o instante em que a Terra atinge o ponto mais afastado da sua órbita, relativamente ao Sol, é metade do tempo que a Terra demora a descrever uma órbita completa.»)",
+              "points": 6
+            },
+            {
+              "id": "n2",
+              "label": "Interpretação mal redigida, mas onde existe evidência de o examinando ter compreendido a situação (por exemplo: «Quando o $x=\\pi$, demora-se metade dos dias a fazer uma volta completa de órbita.», «Quando $x=\\pi$ percorre-se metade da distância, demorando-se metade do tempo.»).",
+              "points": 3
+            },
+            {
+              "id": "n1",
+              "label": "Outras situações (por exemplo: «O tempo para se chegar ao periélio é metade do tempo que demora a alcançar o Sol.»).",
+              "points": 0
+            }
+          ]
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    },
+    {
+      "id": "q3-2-2",
+      "number": "3.2.2.",
+      "parentNumber": "3.2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que $x$ verifica a relação $\\dfrac{2\\pi t}{T}=x-0{,}0167\\operatorname{sen}x$, em que $t$ é o tempo, em dias, que decorre desde a passagem da Terra pelo periélio até ao instante em que atinge a posição correspondente ao ângulo $x$, e $T$ é o tempo que a Terra demora a descrever uma órbita completa ($365{,}24$ dias)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que a última passagem da Terra pelo periélio ocorreu a uma certa hora do dia 4 de Janeiro. Determine a distância a que a Terra se encontrava do Sol, à mesma hora do dia 14 de Fevereiro. Apresente o resultado em milhões de quilómetros, arredondado às décimas. Nos valores intermédios, utilize, no mínimo, quatro casas decimais."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota: a resolução desta questão envolve uma equação que deve ser resolvida graficamente, com recurso à calculadora; apresente todos os elementos recolhidos na utilização da calculadora, nomeadamente o gráfico, ou gráficos, obtido(s), bem como coordenadas relevantes de algum, ou de alguns, ponto(s)."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Entre o dia 4 de Janeiro e o dia 14 de Fevereiro decorrem $41$ dias: de 4 de Janeiro a 4 de Fevereiro vão $31$ dias e de 4 a 14 de Fevereiro vão $10$ dias."
+        },
+        {
+          "type": "paragraph",
+          "text": "Substituindo $t=41$ e $T=365{,}24$ na relação, obtém-se a equação"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{2\\pi\\times41}{365{,}24}=x-0{,}0167\\operatorname{sen}x"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolvendo graficamente, por exemplo pela intersecção do gráfico de $y=x-0{,}0167\\operatorname{sen}x$ com a recta horizontal $y=\\dfrac{2\\pi\\times41}{365{,}24}$, obtém-se $x\\approx0{,}7163$, solução pertencente ao intervalo $[0{,}7162;\\,0{,}7163]$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A distância pedida é"
+        },
+        {
+          "type": "math",
+          "tex": "d=149{,}6(1-0{,}0167\\cos x)\\approx149{,}6(1-0{,}0167\\times0{,}7543)\\approx147{,}7"
+        },
+        {
+          "type": "paragraph",
+          "text": "A Terra encontrava-se a aproximadamente $147{,}7$ milhões de quilómetros do Sol."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar o número de dias que decorrem entre 4 de Janeiro e 14 de Fevereiro (ver nota 1)",
+          "points": 2,
+          "detail": "Níveis de desempenho oficiais (nota 1).",
+          "sourcePage": 9,
+          "levels": [
+            {
+              "id": "n3",
+              "label": "Número de dias correcto ($41$).",
+              "points": 2
+            },
+            {
+              "id": "n2",
+              "label": "Número de dias igual a $40$ ou a $42$.",
+              "points": 1
+            },
+            {
+              "id": "n1",
+              "label": "Outras situações.",
+              "points": 0
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "label": "Escrever a equação $\\dfrac{2\\pi\\times41}{365{,}24}=x-0{,}0167\\operatorname{sen}x$",
+          "points": 3,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Resolver a equação: explicação do método utilizado (ver nota 2)",
+          "points": 3,
+          "detail": "Níveis de desempenho oficiais (nota 2).",
+          "sourcePage": 9,
+          "levels": [
+            {
+              "id": "n3",
+              "label": "Apresentação do gráfico da função definida por $x-0{,}0167\\operatorname{sen}x$, com respeito pelo domínio $[0,2\\pi[$, e da recta de equação $y=\\dfrac{2\\pi\\times41}{365{,}24}$, bem como do ponto de intersecção e respectiva abcissa (ou apresentação do gráfico da função definida por $x-0{,}0167\\operatorname{sen}x-\\dfrac{2\\pi\\times41}{365{,}24}$ e respectivo zero).",
+              "points": 3
+            },
+            {
+              "id": "n2",
+              "label": "Apresentação dos gráficos com ausência de alguns elementos (por exemplo, ausência da abcissa do ponto de intersecção) e/ou com algumas incorrecções (por exemplo, o gráfico da função não respeita o seu domínio) — 1 ou 2 pontos.",
+              "points": 2
+            },
+            {
+              "id": "n1",
+              "label": "Outras situações.",
+              "points": 0
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "label": "Indicar o valor de $x$ (ver nota 3)",
+          "points": 3,
+          "detail": "Níveis de desempenho oficiais (nota 3).",
+          "sourcePage": 9,
+          "levels": [
+            {
+              "id": "n4",
+              "label": "Solução no intervalo $[0{,}7162;\\,0{,}7163]$.",
+              "points": 3
+            },
+            {
+              "id": "n3",
+              "label": "Solução não pertencente ao intervalo anterior, mas pertencente ao intervalo $[0{,}71;\\,0{,}72]$.",
+              "points": 2
+            },
+            {
+              "id": "n2",
+              "label": "Solução não pertencente ao intervalo anterior, mas pertencente ao intervalo $[0{,}70;\\,0{,}73]$.",
+              "points": 1
+            },
+            {
+              "id": "n1",
+              "label": "Outras situações.",
+              "points": 0
+            }
+          ]
+        },
+        {
+          "id": "r5",
+          "label": "Substituir $x$ pelo valor encontrado na expressão $149{,}6(1-0{,}0167\\cos x)$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Resultado correctamente arredondado",
+          "points": 1,
+          "sourcePage": 9
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 9,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    },
+    {
+      "id": "q4",
+      "number": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f:[0,2]\\to\\mathbb{R}$ uma função contínua tal que $f(0)=f(2)=0$ e $f(1)>0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prove que existe pelo menos um número real $c$ no intervalo $]0,1[$ tal que $f(c)=f(c+1)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sugestão: considere a função $g:[0,1]\\to\\mathbb{R}$, definida por $g(x)=f(x)-f(x+1)$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Considere-se a função $g:[0,1]\\to\\mathbb{R}$ definida por $g(x)=f(x)-f(x+1)$. Como $f$ é contínua, $g$ é contínua em $[0,1]$."
+        },
+        {
+          "type": "math",
+          "tex": "g(0)=f(0)-f(1)=0-f(1)=-f(1)<0"
+        },
+        {
+          "type": "math",
+          "tex": "g(1)=f(1)-f(2)=f(1)-0=f(1)>0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $g(0)<0<g(1)$. Pelo Teorema de Bolzano, existe pelo menos um número real $c\\in]0,1[$ tal que $g(c)=0$. Logo $f(c)-f(c+1)=0$, isto é, $f(c)=f(c+1)$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Classificação da demonstração segundo os níveis de desempenho",
+          "points": 14,
+          "detail": "Os cinco pontos oficiais: referir a continuidade de $g$; justificar correctamente que $g(0)<0$ ($g(0)=-f(1)$ e $f(1)>0$); justificar correctamente que $g(1)>0$ ($g(1)=f(1)$ e $f(1)>0$); evocar o Teorema de Bolzano para concluir que $\\exists\\,c\\in]0,1[:g(c)=0$; referir que $g(c)=0\\iff f(c)=f(c+1)$.",
+          "sourcePage": 10,
+          "levels": [
+            {
+              "id": "n6",
+              "label": "O examinando explicita os cinco pontos de uma forma clara e encadeada, demonstrando assim o pretendido.",
+              "points": 14
+            },
+            {
+              "id": "n5",
+              "label": "O examinando explicita os cinco pontos, mas não o faz de uma forma clara e encadeada.",
+              "points": 10
+            },
+            {
+              "id": "n4",
+              "label": "O examinando explicita quatro pontos.",
+              "points": 8
+            },
+            {
+              "id": "n3",
+              "label": "O examinando explicita três pontos.",
+              "points": 6
+            },
+            {
+              "id": "n2",
+              "label": "O examinando explicita dois pontos.",
+              "points": 4
+            },
+            {
+              "id": "n1",
+              "label": "O examinando explicita um ponto.",
+              "points": 2
+            }
+          ]
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 10,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    },
+    {
+      "id": "q5-1",
+      "number": "5.1.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Escolhem-se dois alunos ao acaso."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é a probabilidade de a soma das suas idades ser igual a $12$? Apresente o resultado na forma de fracção irredutível."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Há $23$ alunos na sala: $4$ de $5$ anos ($1$ rapaz e $3$ raparigas), $10$ de $6$ anos ($5$ rapazes e $5$ raparigas) e $9$ de $7$ anos ($2$ rapazes e $7$ raparigas). O número de pares de alunos que se podem escolher é $\\binom{23}{2}=253$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para a soma das idades ser $12$, os pares têm de ser constituídos por um aluno de $5$ anos e um de $7$ anos, ou por dois alunos de $6$ anos. O número de casos favoráveis é"
+        },
+        {
+          "type": "math",
+          "tex": "4\\times9+\\binom{10}{2}=36+45=81"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, a probabilidade pedida é"
+        },
+        {
+          "type": "math",
+          "tex": "P=\\dfrac{81}{253}"
+        },
+        {
+          "type": "paragraph",
+          "text": "A fracção $\\dfrac{81}{253}$ é irredutível."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Expressão que dá a probabilidade (ver notas 1 e 2)",
+          "points": 8,
+          "detail": "1.º caso oficial (denominador $\\binom{23}{2}$): $\\dfrac{4\\times9+\\binom{10}{2}}{\\binom{23}{2}}$ (8 pontos); $\\dfrac{10\\times9+4\\times9}{\\binom{23}{2}}$ (6); $\\dfrac{4\\times9}{\\binom{23}{2}}$ (4); $\\dfrac{\\binom{10}{2}}{\\binom{23}{2}}$ (4); $\\dfrac{\\binom{13}{2}+\\binom{10}{2}}{\\binom{23}{2}}$ (4); outras situações (2). 2.º caso (denominador $23\\times22$): $\\dfrac{2\\times4\\times9+{}^{10}A_2}{23\\times22}$ (8); $\\dfrac{4\\times9+10\\times9}{23\\times22}$ (6); $\\dfrac{4\\times9\\times2}{23\\times22}$ (4); $\\dfrac{{}^{10}A_2}{23\\times22}$ (4); $\\dfrac{4\\times9}{23\\times22}$ (3); outras situações (2). 3.º caso (denominador $23^2$): $\\dfrac{2\\times4\\times9+10^2}{23^2}$ (2); outras situações (0). 4.º caso: fracções com outros denominadores (0). Nota 2 oficial: se o examinando indicar apenas o número de casos possíveis e o número de casos favoráveis, mas não escrever a fracção, deverá ser atribuído menos 1 ponto do que nas situações atrás referidas.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r2",
+          "label": "Resultado na forma de fracção irredutível (ver nota 3)",
+          "points": 1,
+          "detail": "Nota 3 oficial: a pontuação relativa a esta etapa só pode ser atribuída se a primeira etapa não tiver sido cotada com 0 (zero) pontos.",
+          "sourcePage": 11
+        }
+      ],
+      "points": 9,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 11,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    },
+    {
+      "id": "q5-2",
+      "number": "5.2.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Escolhe-se um aluno ao acaso."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sejam $A$ e $B$ os acontecimentos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$A$: «o aluno tem $7$ anos»;",
+            "$B$: «o aluno é rapaz»."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Indique, justificando, o valor da probabilidade condicionada $P(B\\mid A)$. Apresente o resultado na forma de fracção irredutível."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota: no caso de utilizar a fórmula da probabilidade condicionada, explicite os valores das duas probabilidades envolvidas nessa fórmula."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O acontecimento $A$ é «o aluno tem $7$ anos». Na tabela, existem $9$ alunos com $7$ anos, dos quais $2$ são rapazes. Logo,"
+        },
+        {
+          "type": "math",
+          "tex": "P(B\\mid A)=\\dfrac{2}{9}"
+        },
+        {
+          "type": "paragraph",
+          "text": "A probabilidade pedida é $\\dfrac{2}{9}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Referir que existem $9$ alunos com sete anos, dos quais $2$ são rapazes",
+          "points": 7,
+          "detail": "2.º processo oficial: referir que $P(B\\mid A)=\\dfrac{P(B\\cap A)}{P(A)}$ (2 pontos); concluir que $P(B\\mid A)=\\dfrac{\\frac{2}{23}}{\\frac{9}{23}}$ (6 pontos); concluir que a probabilidade pedida é $\\dfrac{2}{9}$ (1 ponto). Nota 1 oficial: se a fórmula apresentada pelo examinando estiver incorrecta, deve ser atribuída a cotação de 0 (zero) pontos à totalidade da resposta a este item. Nota 2 oficial: se o examinando não explicitar os valores de $P(B\\cap A)$ e de $P(A)$, a cotação a atribuir a esta etapa deve ser desvalorizada em 3 pontos.",
+          "sourcePage": 12
+        },
+        {
+          "id": "r2",
+          "label": "Concluir que a probabilidade pedida é $\\dfrac{2}{9}$",
+          "points": 2,
+          "sourcePage": 12
+        }
+      ],
+      "points": 9,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 12,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    },
+    {
+      "id": "q6",
+      "number": "6.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Uma turma de $12.º$ ano é constituída por raparigas, umas de $16$ anos e as restantes de $17$ anos, e por rapazes, uns de $17$ anos e os restantes de $18$ anos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Os alunos dessa turma estão numerados consecutivamente, a partir do número $1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Escolhe-se, ao acaso, um aluno dessa turma e regista-se o número, a idade e o sexo desse aluno."
+        },
+        {
+          "type": "paragraph",
+          "text": "Em cada uma das opções seguintes estão indicados dois acontecimentos, $X$ e $Y$, associados a esta experiência aleatória."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Opção 1: $X$: «O aluno escolhido tem idade superior ou igual a $17$ anos»; $Y$: «O aluno escolhido tem $16$ ou $17$ anos».",
+            "Opção 2: $X$: «O número do aluno escolhido é par»; $Y$: «O número do aluno escolhido é múltiplo de $4$».",
+            "Opção 3: $X$: «O aluno escolhido tem $18$ anos»; $Y$: «O aluno escolhido é rapariga».",
+            "Opção 4: $X$: «O aluno escolhido é rapaz»; $Y$: «O aluno escolhido tem $17$ anos»."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Em apenas uma das opções acima apresentadas os acontecimentos $X$ e $Y$ são tais que são verdadeiras as três afirmações seguintes:"
+        },
+        {
+          "type": "math",
+          "tex": "P(X\\cup Y)>P(X),\\qquad P(X\\cup Y)<1\\quad\\text{e}\\quad P(X\\cap Y)>0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é essa opção? Numa pequena composição, explique por que é que rejeita as outras três opções (para cada uma delas, indique, justificando, qual é a afirmação falsa)."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Opção 1: $X\\cup Y$ é o acontecimento certo, pois todos os alunos têm idade superior ou igual a $16$ anos; portanto $P(X\\cup Y)=1$, e não $P(X\\cup Y)<1$. A afirmação $P(X\\cup Y)<1$ é falsa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Opção 2: Todos os múltiplos de $4$ são pares, pelo que $Y\\subset X$ e $X\\cup Y=X$. Assim $P(X\\cup Y)=P(X)$, e não $P(X\\cup Y)>P(X)$. A afirmação $P(X\\cup Y)>P(X)$ é falsa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Opção 3: Não existem raparigas com $18$ anos, pelo que $X\\cap Y=\\varnothing$ e $P(X\\cap Y)=0$, e não $P(X\\cap Y)>0$. A afirmação $P(X\\cap Y)>0$ é falsa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na opção 4, $X$ é «o aluno escolhido é rapaz» e $Y$ é «o aluno escolhido tem $17$ anos». Existem raparigas com $17$ anos, pelo que $P(X\\cup Y)>P(X)$; existem raparigas com $16$ anos, pelo que $P(X\\cup Y)<1$; e existem rapazes com $17$ anos, pelo que $P(X\\cap Y)>0$. As três afirmações são verdadeiras, pelo que a opção correcta é a opção 4."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Explicar a rejeição da opção 1 (ver notas 1 e 2)",
+          "points": 4,
+          "detail": "Nota 2 oficial (mínimo aceite): a afirmação $P(X\\cup Y)<1$ é falsa porque, como todos os alunos têm idade superior ou igual a $16$ anos, $X\\cup Y$ é um acontecimento certo.",
+          "sourcePage": 13,
+          "levels": [
+            {
+              "id": "n4",
+              "label": "O examinando identifica a afirmação falsa, explica correctamente a razão pela qual a afirmação é falsa, utilizando sempre uma linguagem matematicamente correcta.",
+              "points": 4
+            },
+            {
+              "id": "n3",
+              "label": "O examinando identifica a afirmação falsa, explica correctamente a razão pela qual a afirmação é falsa, mas nem sempre utiliza uma linguagem matematicamente correcta.",
+              "points": 3
+            },
+            {
+              "id": "n2",
+              "label": "O examinando identifica a afirmação falsa, mas não explica correctamente a razão pela qual a afirmação é falsa.",
+              "points": 2
+            },
+            {
+              "id": "n1",
+              "label": "O examinando não identifica a afirmação falsa.",
+              "points": 0
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "label": "Explicar a rejeição da opção 2 (ver notas 1 e 2)",
+          "points": 4,
+          "detail": "Nota 2 oficial (mínimo aceite): a afirmação $P(X\\cup Y)>P(X)$ é falsa porque, como todos os números múltiplos de $4$ são pares, $X\\cup Y=X$.",
+          "sourcePage": 13,
+          "levels": [
+            {
+              "id": "n4",
+              "label": "O examinando identifica a afirmação falsa, explica correctamente a razão pela qual a afirmação é falsa, utilizando sempre uma linguagem matematicamente correcta.",
+              "points": 4
+            },
+            {
+              "id": "n3",
+              "label": "O examinando identifica a afirmação falsa, explica correctamente a razão pela qual a afirmação é falsa, mas nem sempre utiliza uma linguagem matematicamente correcta.",
+              "points": 3
+            },
+            {
+              "id": "n2",
+              "label": "O examinando identifica a afirmação falsa, mas não explica correctamente a razão pela qual a afirmação é falsa.",
+              "points": 2
+            },
+            {
+              "id": "n1",
+              "label": "O examinando não identifica a afirmação falsa.",
+              "points": 0
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "label": "Explicar a rejeição da opção 3 (ver notas 1 e 2)",
+          "points": 4,
+          "detail": "Nota 2 oficial (mínimo aceite): a afirmação $P(X\\cap Y)>0$ é falsa porque, como não existem raparigas com $18$ anos, $X\\cap Y=\\varnothing$.",
+          "sourcePage": 13,
+          "levels": [
+            {
+              "id": "n4",
+              "label": "O examinando identifica a afirmação falsa, explica correctamente a razão pela qual a afirmação é falsa, utilizando sempre uma linguagem matematicamente correcta.",
+              "points": 4
+            },
+            {
+              "id": "n3",
+              "label": "O examinando identifica a afirmação falsa, explica correctamente a razão pela qual a afirmação é falsa, mas nem sempre utiliza uma linguagem matematicamente correcta.",
+              "points": 3
+            },
+            {
+              "id": "n2",
+              "label": "O examinando identifica a afirmação falsa, mas não explica correctamente a razão pela qual a afirmação é falsa.",
+              "points": 2
+            },
+            {
+              "id": "n1",
+              "label": "O examinando não identifica a afirmação falsa.",
+              "points": 0
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "label": "Concluir que a opção 4 é a correcta (ver nota 3)",
+          "points": 2,
+          "detail": "Nota 3 oficial: a cotação relativa a esta etapa só deve ser atribuída se tiverem sido cotadas, com pelo menos 2 pontos, cada uma das três rejeições da etapa anterior, ou se o examinando justificar convenientemente porque é que as três afirmações são verdadeiras na opção 4.",
+          "sourcePage": 13
+        }
+      ],
+      "points": 14,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 13,
+        "examDocumentId": "mat-a-635-2006-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2006-f2-criteria"
+      }
+    }
+  ],
+  "content": {
+    "status": "validated",
+    "revision": 1,
+    "updatedAt": "2026-12-22T00:00:00.000Z"
+  }
+}

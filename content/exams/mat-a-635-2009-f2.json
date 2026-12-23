@@ -1,0 +1,2111 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-a-635-2009-f2",
+  "slug": "mat-a-635-2009-f2",
+  "title": "Matemática A · Prova 635 · 2.ª Fase 2009",
+  "subtitle": "Exame Final Nacional do Ensino Secundário",
+  "subject": {
+    "name": "Matemática A",
+    "code": "635",
+    "shortName": "Matemática A",
+    "slug": "matematica-a"
+  },
+  "examCode": "635",
+  "year": 2009,
+  "phase": "second",
+  "phaseLabel": "2.ª Fase",
+  "version": "1",
+  "durationMinutes": 150,
+  "toleranceMinutes": 30,
+  "totalPoints": 200,
+  "summary": "Prova completa de Matemática A (635), 2.ª fase de 2009: Grupo I com 8 itens de escolha múltipla (40 pontos) e Grupo II com itens de construção (160 pontos), todos obrigatórios.",
+  "topics": [
+    "combinatoria",
+    "complexos",
+    "funcoes",
+    "geometria",
+    "trigonometria"
+  ],
+  "documents": [
+    {
+      "id": "mat-a-635-2009-f2-exam",
+      "role": "exam",
+      "title": "Exame Final Nacional de Matemática A, Prova 635, 2.ª Fase, 2009 · Enunciado",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2009/Matem%C3%A1tica%20A%20-%20635/2-f/matematica_A635_pef2_09.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2009/Matem%C3%A1tica%20A%20-%20635/2-f/matematica_A635_pef2_09.pdf",
+      "fetchedAt": "2026-12-22T15:54:18.417Z",
+      "sha256": "f3580b01965d8397a015293960cf4cf49ed60c310928ef34c00f8549a3f96528",
+      "pageCount": 12,
+      "version": "VD"
+    },
+    {
+      "id": "mat-a-635-2009-f2-criteria",
+      "role": "criteria",
+      "title": "Critérios de Classificação · Matemática A 635, 2.ª Fase, 2009",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2009/Matem%C3%A1tica%20A%20-%20635/2-f/matematica_A635_ccf2_09.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2009/Matem%C3%A1tica%20A%20-%20635/2-f/matematica_A635_ccf2_09.pdf",
+      "fetchedAt": "2026-12-22T15:54:18.696Z",
+      "sha256": "5c2d8f263efbadc8a9ea5a8a8fd72d0780b7bf9da0ca5808168f1dfa87b03727",
+      "pageCount": 10,
+      "version": "VD"
+    }
+  ],
+  "scoring": {
+    "sections": [
+      {
+        "id": "grupo-i",
+        "label": "Grupo I",
+        "slots": [
+          {
+            "id": "s-mc-1",
+            "label": "1.",
+            "questionIds": [
+              "q-mc-1"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-2",
+            "label": "2.",
+            "questionIds": [
+              "q-mc-2"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-3",
+            "label": "3.",
+            "questionIds": [
+              "q-mc-3"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-4",
+            "label": "4.",
+            "questionIds": [
+              "q-mc-4"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-5",
+            "label": "5.",
+            "questionIds": [
+              "q-mc-5"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-6",
+            "label": "6.",
+            "questionIds": [
+              "q-mc-6"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-7",
+            "label": "7.",
+            "questionIds": [
+              "q-mc-7"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-8",
+            "label": "8.",
+            "questionIds": [
+              "q-mc-8"
+            ],
+            "points": 5
+          }
+        ],
+        "subtotal": 40
+      },
+      {
+        "id": "grupo-ii",
+        "label": "Grupo II",
+        "slots": [
+          {
+            "id": "s-1",
+            "label": "1.",
+            "questionIds": [
+              "q1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-2",
+            "label": "2.",
+            "questionIds": [
+              "q2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-3",
+            "label": "3.",
+            "questionIds": [
+              "q3"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-4-1",
+            "label": "4.1.",
+            "questionIds": [
+              "q4-1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-4-2",
+            "label": "4.2.",
+            "questionIds": [
+              "q4-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-5-1",
+            "label": "5.1.",
+            "questionIds": [
+              "q5-1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-5-2",
+            "label": "5.2.",
+            "questionIds": [
+              "q5-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-6-1",
+            "label": "6.1.",
+            "questionIds": [
+              "q6-1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-6-2",
+            "label": "6.2.",
+            "questionIds": [
+              "q6-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-7-1",
+            "label": "7.1.",
+            "questionIds": [
+              "q7-1"
+            ],
+            "points": 10
+          },
+          {
+            "id": "s-7-2",
+            "label": "7.2.",
+            "questionIds": [
+              "q7-2"
+            ],
+            "points": 15
+          }
+        ],
+        "subtotal": 160
+      }
+    ],
+    "totalPoints": 200
+  },
+  "groups": [
+    {
+      "id": "g-mc-1",
+      "label": "Item 1",
+      "context": [],
+      "questionIds": [
+        "q-mc-1"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-mc-2",
+      "label": "Item 2",
+      "context": [],
+      "questionIds": [
+        "q-mc-2"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-mc-3",
+      "label": "Item 3",
+      "context": [],
+      "questionIds": [
+        "q-mc-3"
+      ],
+      "sourcePages": [
+        5
+      ]
+    },
+    {
+      "id": "g-mc-4",
+      "label": "Item 4",
+      "context": [],
+      "questionIds": [
+        "q-mc-4"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-mc-5",
+      "label": "Item 5",
+      "context": [],
+      "questionIds": [
+        "q-mc-5"
+      ],
+      "sourcePages": [
+        6
+      ]
+    },
+    {
+      "id": "g-mc-6",
+      "label": "Item 6",
+      "context": [],
+      "questionIds": [
+        "q-mc-6"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-mc-7",
+      "label": "Item 7",
+      "context": [],
+      "questionIds": [
+        "q-mc-7"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "id": "g-mc-8",
+      "label": "Item 8",
+      "context": [],
+      "questionIds": [
+        "q-mc-8"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "id": "g-1",
+      "label": "Item 1",
+      "context": [],
+      "questionIds": [
+        "q1"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "g-2",
+      "label": "Item 2",
+      "context": [],
+      "questionIds": [
+        "q2"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "g-3",
+      "label": "Item 3",
+      "context": [],
+      "questionIds": [
+        "q3"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "g-4",
+      "label": "Item 4",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Considere um baralho com $52$ cartas, repartidas por quatro naipes (Copas, Ouros, Espadas e Paus)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Em cada naipe, há um Ás, três figuras (uma Dama, um Valete, um Rei) e mais nove cartas (do Dois ao Dez)."
+        }
+      ],
+      "questionIds": [
+        "q4-1",
+        "q4-2"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "id": "g-5",
+      "label": "Item 5",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ a função, de domínio $\\left[0,\\dfrac{\\pi}{2}\\right]$, definida por $f(x)=\\operatorname{sen}(2x)\\cos x$."
+        }
+      ],
+      "questionIds": [
+        "q5-1",
+        "q5-2"
+      ],
+      "sourcePages": [
+        10
+      ]
+    },
+    {
+      "id": "g-6",
+      "label": "Item 6",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Considere a função $h$, de domínio $\\mathbb{R}$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "h(x)=\\begin{cases}\\sqrt{x^2+4}-x & \\text{se } x>0,\\\\ 2 & \\text{se } x=0,\\\\ \\dfrac{e^{2x}-1}{x} & \\text{se } x<0.\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva, recorrendo a métodos exclusivamente analíticos, os dois itens seguintes."
+        }
+      ],
+      "questionIds": [
+        "q6-1",
+        "q6-2"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "id": "g-7",
+      "label": "Item 7",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Numa certa zona de cultivo, foi detectada uma doença que atinge as culturas. A área afectada pela doença começou por alastrar durante algum tempo, tendo depois começado a diminuir."
+        },
+        {
+          "type": "paragraph",
+          "text": "Admita que a área, em hectares, afectada pela doença, é dada, em função de $t$, por"
+        },
+        {
+          "type": "math",
+          "tex": "A(t)=2-t+5\\ln(t+1)"
+        },
+        {
+          "type": "paragraph",
+          "text": "sendo $t$ ($0\\le t<16$) o tempo, em semanas, decorrido após ter sido detectada essa doença."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva, recorrendo a métodos exclusivamente analíticos, os dois itens seguintes."
+        }
+      ],
+      "questionIds": [
+        "q7-1",
+        "q7-2"
+      ],
+      "sourcePages": [
+        11
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-mc-1",
+      "number": "1.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "A Maria gravou nove CD, sete com música rock e dois com música popular, mas esqueceu-se de identificar cada um deles."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é a probabilidade de, ao escolher dois CD ao acaso, um ser de música rock e o outro ser de música popular?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{7}{36}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{4}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{2}{9}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{7}{18}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "Há $7\\times2=14$ pares favoráveis (um CD de rock e um de música popular) entre $\\binom{9}{2}=36$ pares possíveis, pelo que a probabilidade é $\\dfrac{14}{36}=\\dfrac{7}{18}$. Opção D."
+      }
+    },
+    {
+      "id": "q-mc-2",
+      "number": "2.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Admita que um estudante tem de realizar dois testes no mesmo dia. A probabilidade de ter classificação positiva no primeiro teste é $0,7$, a de ter classificação positiva no segundo teste é $0,8$, e a de ter classificação negativa em ambos os testes é $0,1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é a probabilidade de o estudante ter negativa no segundo teste, sabendo que teve negativa no primeiro teste?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{8}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{7}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{3}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{2}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "Tem-se $P(\\text{negativa no 1.º})=0{,}3$. Logo, $P(\\text{negativa no 2.º}\\mid\\text{negativa no 1.º})=\\dfrac{0{,}1}{0{,}3}=\\dfrac{1}{3}$. Opção C."
+      }
+    },
+    {
+      "id": "q-mc-3",
+      "number": "3.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Uma certa linha do Triângulo de Pascal é constituída por todos os elementos da forma ${}^{14}C_p$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Escolhido, ao acaso, um elemento dessa linha, qual é a probabilidade de ele ser o número $14$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{15}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{14}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{2}{15}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{4}{15}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "A linha tem $15$ elementos ($p=0$ a $14$) e apenas ${}^{14}C_1={}^{14}C_{13}=14$ são iguais a $14$, pelo que a probabilidade é $\\dfrac{2}{15}$. Opção C."
+      }
+    },
+    {
+      "id": "q-mc-4",
+      "number": "4.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja a função $f$, de domínio $\\mathbb{R}$, definida por $f(x)=e^{x+1}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual dos pontos seguintes pertence ao gráfico de $f$?"
+        },
+        {
+          "type": "paragraph",
+          "text": "($\\ln$ designa logaritmo de base $e$.)"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(-1,\\,0)$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(\\ln 2,\\,2e)$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(\\ln 5,\\,6)$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(-2,\\,e)$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 30,
+        "explanation": "Para $x=\\ln 2$, tem-se $f(\\ln 2)=e^{\\ln 2+1}=e^{\\ln 2}\\cdot e=2e$, pelo que o ponto $(\\ln 2,2e)$ pertence ao gráfico. Opção B."
+      }
+    },
+    {
+      "id": "q-mc-5",
+      "number": "5.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na figura 1, estão representadas parte do gráfico de uma função $f$, de domínio $[-3,+\\infty[$, e parte da recta $r$, que é a única assimptota do gráfico de $f$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2009-f2-figura-1.webp",
+          "alt": "Gráfico de uma função f em referencial xOy, com parte da curva e a recta r, única assimptota do gráfico de f, passando pelos pontos de abcissa 0 e 1.",
+          "caption": "Figura 1",
+          "sourcePage": 6
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{f(x)}{x}$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-1$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$2$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "A recta $r$ é a única assimptota do gráfico de $f$ e, pela figura, tem declive $1$; portanto $\\lim_{x\\to+\\infty}\\dfrac{f(x)}{x}=1$. Opção C."
+      }
+    },
+    {
+      "id": "q-mc-6",
+      "number": "6.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na figura 2, está representada parte do gráfico de uma função $f'$, derivada de $f$, ambas de domínio $\\mathbb{R}$, em que o eixo $Ox$ é uma assimptota do gráfico de $f'$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2009-f2-figura-2.webp",
+          "alt": "Gráfico de uma função f' em referencial xOy, decrescente, com ordenada 1 em x = 0 e tendendo assintoticamente para o eixo Ox.",
+          "caption": "Figura 2",
+          "sourcePage": 7
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja a função $g$, de domínio $\\mathbb{R}$, definida por $g(x)=f(x)+x$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das figuras seguintes pode representar parte do gráfico da função $g'$, derivada de $g$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "image",
+              "assetId": "mat-a-635-2009-f2-figura-4.webp",
+              "alt": "Gráfico da opção A: função decrescente com ordenada 1 em x = 0, tendendo assintoticamente para o eixo Ox."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "image",
+              "assetId": "mat-a-635-2009-f2-figura-5.webp",
+              "alt": "Gráfico da opção B: parábola com concavidade voltada para cima, mínimo sobre o eixo Oy."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "image",
+              "assetId": "mat-a-635-2009-f2-figura-6.webp",
+              "alt": "Gráfico da opção C: parábola com concavidade voltada para cima, mínimo sobre o eixo Oy abaixo do eixo Ox."
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "image",
+              "assetId": "mat-a-635-2009-f2-figura-7.webp",
+              "alt": "Gráfico da opção D: função decrescente com ordenada 2 em x = 0, tendendo assintoticamente para a recta horizontal y = 1."
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 50,
+        "explanation": "Como $g'(x)=f'(x)+1$, o gráfico de $g'$ obtém-se do de $f'$ por uma translação vertical de $1$ unidade: é decrescente, tem ordenada $2$ em $x=0$ e tende para a assimptota horizontal $y=1$. Opção D."
+      }
+    },
+    {
+      "id": "q-mc-7",
+      "number": "7.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $k$ um número real, e $z_1=(k-i)(3-2i)$ um número complexo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $k$, para que $z_1$ seja um número imaginário puro?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-\\dfrac{3}{2}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-\\dfrac{2}{3}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{2}{3}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{3}{2}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "Desenvolvendo, $z_1=(3k-2)+(-2k-3)i$. Para ser imaginário puro, a parte real deve anular-se: $3k-2=0$, donde $k=\\dfrac{2}{3}$. Opção C."
+      }
+    },
+    {
+      "id": "q-mc-8",
+      "number": "8.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na figura 3, está representada uma região do plano complexo. O ponto $A$ tem coordenadas $(2,-1)$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2009-f2-figura-3.webp",
+          "alt": "Região triangular sombreada no plano complexo, em referencial Re(z)Im(z), com vértices em (1, -1), (2, 0) e A(2, -1).",
+          "caption": "Figura 3",
+          "sourcePage": 8
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das condições seguintes define em $\\mathbb{C}$, conjunto dos números complexos, a região sombreada, incluindo a fronteira?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$|z-1|\\ge|z-(2-i)|\\land\\operatorname{Re}(z)\\le2\\land\\operatorname{Im}(z)\\ge-1$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$|z-1|\\le|z-(2-i)|\\land\\operatorname{Re}(z)\\le2\\land\\operatorname{Im}(z)\\ge-1$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$|z+1|\\ge|z-(2+i)|\\land\\operatorname{Re}(z)\\le2\\land\\operatorname{Im}(z)\\ge-1$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$|z-1|\\ge|z-(2-i)|\\land\\operatorname{Im}(z)\\le2\\land\\operatorname{Re}(z)\\ge-1$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (A)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 50,
+        "explanation": "A região está à esquerda de $\\operatorname{Re}(z)=2$, acima de $\\operatorname{Im}(z)=-1$ e do lado do ponto $A=(2,-1)$ da mediatriz do segmento de extremos $1$ e $2-i$, isto é, $|z-1|\\ge|z-(2-i)|$. Opção A."
+      }
+    },
+    {
+      "id": "q1",
+      "number": "1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "No conjunto dos números complexos, seja"
+        },
+        {
+          "type": "math",
+          "tex": "z=\\dfrac{\\left(\\operatorname{cis}\\left(\\dfrac{\\pi}{7}\\right)\\right)^7+(2+i)^3}{4\\operatorname{cis}\\left(\\dfrac{3\\pi}{2}\\right)}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine $z$ na forma algébrica, sem recorrer à calculadora."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critérios oficiais: escrever na forma algébrica o numerador da fracção e calcular $\\dfrac{1+11i}{-4i}$ na forma algébrica."
+        },
+        {
+          "type": "math",
+          "tex": "\\left(\\operatorname{cis}\\left(\\dfrac{\\pi}{7}\\right)\\right)^7=\\operatorname{cis}(\\pi)=-1"
+        },
+        {
+          "type": "math",
+          "tex": "(2+i)^3=2+11i"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, o numerador é $-1+(2+11i)=1+11i$."
+        },
+        {
+          "type": "math",
+          "tex": "4\\operatorname{cis}\\left(\\dfrac{3\\pi}{2}\\right)=-4i"
+        },
+        {
+          "type": "paragraph",
+          "text": "Multiplicando ambos os termos da fracção por $i$, obtém-se:"
+        },
+        {
+          "type": "math",
+          "tex": "z=\\dfrac{1+11i}{-4i}=\\dfrac{(1+11i)i}{(-4i)i}=\\dfrac{-11+i}{4}=-\\dfrac{11}{4}+\\dfrac{1}{4}i"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\left(\\operatorname{cis}\\left(\\dfrac{\\pi}{7}\\right)\\right)^7=\\operatorname{cis}(\\pi)$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\operatorname{cis}(\\pi)=-1$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Calcular $(2+i)^3$",
+          "points": 4,
+          "detail": "Nota oficial: se o examinando escrever $(2+i)^3=8+i^3$, a classificação a atribuir a esta etapa é zero pontos.",
+          "sourcePage": 6
+        },
+        {
+          "id": "r4",
+          "label": "Efetuar os restantes cálculos do numerador",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $4\\operatorname{cis}\\left(\\dfrac{3\\pi}{2}\\right)=-4i$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r6",
+          "label": "Multiplicar ambos os termos da fracção por $i$ (por exemplo)",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r7",
+          "label": "Efetuar os restantes cálculos e apresentar $z$ na forma algébrica",
+          "points": 2,
+          "sourcePage": 6
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    },
+    {
+      "id": "q2",
+      "number": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere, em $\\mathbb{C}$, um número complexo $w$, cuja imagem geométrica no plano complexo é um ponto $A$, situado no 1.º quadrante. Sejam os pontos $B$ e $C$, respectivamente, as imagens geométricas de $\\overline{w}$ (conjugado de $w$) e de $(-w)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que $\\overline{BC}=8$ e que $|w|=5$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine a área do triângulo $[ABC]$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Seja $w=a+bi$, com $a>0$ e $b>0$. Então $A=(a,b)$, $B=(a,-b)$ e $C=(-a,-b)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "De $\\overline{BC}=8$ resulta $2a=8$, isto é, $a=4$. Como $|w|=5$, tem-se $a^2+b^2=25$, pelo que $b=3$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $A=(4,3)$, $B=(4,-3)$ e $C=(-4,-3)$. Portanto, $\\overline{AC}=10$, $\\overline{AB}=6$ e $\\overline{BC}=8$; como $6^2+8^2=10^2$, o triângulo $[ABC]$ é retângulo em $B$."
+        },
+        {
+          "type": "math",
+          "tex": "\\text{Área}_{[ABC]}=\\dfrac{1}{2}\\times\\overline{AB}\\times\\overline{BC}=\\dfrac{1}{2}\\times6\\times8=24"
+        },
+        {
+          "type": "paragraph",
+          "text": "A área do triângulo $[ABC]$ é $24$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Representar um ponto $A$ situado no 1.º quadrante",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Representar o ponto $B$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Representar o ponto $C$",
+          "points": 3,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Referir que $\\overline{AC}=10$",
+          "points": 3,
+          "detail": "Nota oficial: não é pedido no enunciado a representação dos pontos $A$, $B$ e $C$. Se o examinando referir que $\\overline{AC}=10$, consideram-se a primeira e a terceira etapas implícitas.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Calcular $\\overline{AB}$",
+          "points": 3,
+          "detail": "Nota oficial: se o examinando calcular $\\overline{AB}$, aplicando o Teorema de Pitágoras, consideram-se todas as etapas anteriores implícitas.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r6",
+          "label": "Calcular a área do triângulo $[ABC]$ ($\\text{Área}=24$)",
+          "points": 2,
+          "sourcePage": 7
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "complexos",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 7,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    },
+    {
+      "id": "q3",
+      "number": "3.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $\\Omega$ o espaço de resultados associado a uma certa experiência aleatória."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sejam $A$ e $B$ dois acontecimentos tais que $A\\subset\\Omega$, $B\\subset\\Omega$ e $P(B)\\neq0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mostre que $1-P(A\\mid B)\\times P(B)-P(A\\cap\\overline{B})=P(\\overline{A})$."
+        },
+        {
+          "type": "paragraph",
+          "text": "($P$ designa probabilidade, $\\overline{A}$ designa o acontecimento contrário de $A$, e $P(A\\mid B)$ designa a probabilidade de $A$ dado $B$.)"
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critérios oficiais: a demonstração deve abordar a propriedade relativa à probabilidade do acontecimento contrário, a fórmula da probabilidade condicionada e a propriedade $P(A\\cap B)=P(A)-P(A\\cap\\overline{B})$."
+        },
+        {
+          "type": "math",
+          "tex": "P(A\\mid B)\\times P(B)=P(A\\cap B)"
+        },
+        {
+          "type": "math",
+          "tex": "P(A\\cap\\overline{B})=P(A)-P(A\\cap B)"
+        },
+        {
+          "type": "math",
+          "tex": "1-P(A\\mid B)\\times P(B)-P(A\\cap\\overline{B})=1-P(A\\cap B)-P(A\\cap\\overline{B})"
+        },
+        {
+          "type": "math",
+          "tex": "=1-\\left[P(A\\cap B)+P(A\\cap\\overline{B})\\right]=1-P(A)=P(\\overline{A})"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Demonstração da igualdade proposta",
+          "points": 15,
+          "detail": "Nota oficial: no caso de a resposta não atingir o nível 1, a classificação a atribuir é zero pontos.",
+          "sourcePage": 7,
+          "levels": [
+            {
+              "id": "n4",
+              "label": "A demonstração aborda correctamente os três pontos, concluindo o pretendido.",
+              "points": 15
+            },
+            {
+              "id": "n3",
+              "label": "A demonstração aborda correctamente os três pontos, mas não conclui o pretendido.",
+              "points": 12
+            },
+            {
+              "id": "n2",
+              "label": "A demonstração aborda correctamente apenas dois pontos.",
+              "points": 8
+            },
+            {
+              "id": "n1",
+              "label": "A demonstração aborda correctamente apenas um ponto.",
+              "points": 4
+            }
+          ]
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 7,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    },
+    {
+      "id": "q4-1",
+      "number": "4.1.",
+      "parentNumber": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Retiram-se cinco cartas do baralho, que são colocadas lado a lado, em cima de uma mesa, segundo a ordem pela qual vão sendo retiradas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quantas sequências se podem formar com as cinco cartas retiradas, caso a primeira carta e a última carta sejam ases, e as restantes sejam figuras?"
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Pretende-se uma sequência de cinco cartas em que a primeira e a última são ases e as três restantes são figuras. Há $4$ ases e $3\\times4=12$ figuras no baralho."
+        },
+        {
+          "type": "math",
+          "tex": "{}^{4}A_2\\times{}^{12}A_3=4\\times3\\times12\\times11\\times10=15\\,840"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podem formar-se $15\\,840$ sequências."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Apresentar a expressão que dá o valor pedido",
+          "points": 12,
+          "detail": "Notas oficiais: ${}^{4}A_2\\times{}^{12}A_3$ (ou equivalente) — 12 pontos; ${}^{4}A'_2\\times{}^{12}A'_3$ (ou equivalente) — 4 pontos; outras situações — 0 pontos.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Apresentar o valor pedido ($15\\,840$)",
+          "points": 3,
+          "detail": "Nota oficial: a classificação relativa a esta etapa só é atribuída se a etapa anterior não tiver sido classificada com zero pontos.",
+          "sourcePage": 7
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 7,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    },
+    {
+      "id": "q4-2",
+      "number": "4.2.",
+      "parentNumber": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Admita que, num jogo, cada jogador recebe três cartas, por qualquer ordem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é a probabilidade de um determinado jogador receber exactamente dois ases?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uma resposta correcta a esta questão é"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{{}^{4}C_2\\times48}{{}^{52}C_3}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Numa pequena composição, justifique esta resposta, fazendo referência:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "à Regra de Laplace;",
+            "ao número de casos possíveis;",
+            "ao número de casos favoráveis."
+          ]
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "A composição deve abordar os seguintes pontos: enunciar a Regra de Laplace; explicar o número de casos possíveis e o número de casos favoráveis."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pela Regra de Laplace, a probabilidade de um acontecimento é o quociente entre o número de casos favoráveis e o número de casos possíveis, quando estes são todos equiprováveis."
+        },
+        {
+          "type": "paragraph",
+          "text": "O número de casos possíveis é ${}^{52}C_3$, que corresponde ao número de conjuntos formados com três cartas retiradas de um baralho com $52$ cartas."
+        },
+        {
+          "type": "paragraph",
+          "text": "O número de casos favoráveis é ${}^{4}C_2\\times48$, que corresponde ao número de hipóteses diferentes de escolher dois ases de entre os quatro ases existentes no baralho e uma carta que não seja ás, de entre as $48$ cartas restantes."
+        },
+        {
+          "type": "math",
+          "tex": "P=\\dfrac{{}^{4}C_2\\times48}{{}^{52}C_3}"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Composição que justifica a resposta, com referência à Regra de Laplace, aos casos possíveis e aos casos favoráveis",
+          "points": 15,
+          "detail": "Apenas podem ser atribuídas as classificações constantes do quadro oficial; não há lugar a classificações intermédias.",
+          "sourcePage": 8,
+          "levels": [
+            {
+              "id": "l3-p1",
+              "label": "Domínio específico nível 3; comunicação escrita nível 1",
+              "points": 13,
+              "detail": "A composição aborda correctamente os três pontos inerentes à questão de Matemática, mas apresenta uma composição sem estruturação aparente, com erros graves de sintaxe, pontuação e/ou ortografia que implicam perda frequente de inteligibilidade e/ou sentido."
+            },
+            {
+              "id": "l3-p2",
+              "label": "Domínio específico nível 3; comunicação escrita nível 2",
+              "points": 14,
+              "detail": "A composição aborda correctamente os três pontos inerentes à questão de Matemática, mas apresenta uma composição razoavelmente estruturada, com alguns erros de sintaxe, pontuação e/ou ortografia cuja gravidade não implica perda de inteligibilidade e/ou sentido."
+            },
+            {
+              "id": "l3-p3",
+              "label": "Domínio específico nível 3; comunicação escrita nível 3",
+              "points": 15,
+              "detail": "A composição aborda correctamente os três pontos inerentes à questão de Matemática e apresenta uma composição bem estruturada, sem erros de sintaxe, de pontuação e/ou de ortografia, ou com erros esporádicos cuja gravidade não implica perda de inteligibilidade e/ou sentido."
+            },
+            {
+              "id": "l2-p1",
+              "label": "Domínio específico nível 2; comunicação escrita nível 1",
+              "points": 8,
+              "detail": "A composição aborda correctamente apenas dois dos três pontos inerentes à questão de Matemática."
+            },
+            {
+              "id": "l2-p2",
+              "label": "Domínio específico nível 2; comunicação escrita nível 2",
+              "points": 9,
+              "detail": "A composição aborda correctamente apenas dois dos três pontos inerentes à questão de Matemática."
+            },
+            {
+              "id": "l2-p3",
+              "label": "Domínio específico nível 2; comunicação escrita nível 3",
+              "points": 10,
+              "detail": "A composição aborda correctamente apenas dois dos três pontos inerentes à questão de Matemática."
+            },
+            {
+              "id": "l1-p1",
+              "label": "Domínio específico nível 1; comunicação escrita nível 1",
+              "points": 3,
+              "detail": "A composição aborda correctamente apenas um dos três pontos inerentes à questão de Matemática."
+            },
+            {
+              "id": "l1-p2",
+              "label": "Domínio específico nível 1; comunicação escrita nível 2",
+              "points": 4,
+              "detail": "A composição aborda correctamente apenas um dos três pontos inerentes à questão de Matemática."
+            },
+            {
+              "id": "l1-p3",
+              "label": "Domínio específico nível 1; comunicação escrita nível 3",
+              "points": 5,
+              "detail": "A composição aborda correctamente apenas um dos três pontos inerentes à questão de Matemática."
+            }
+          ]
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    },
+    {
+      "id": "q5-1",
+      "number": "5.1.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine, recorrendo a métodos exclusivamente analíticos, a equação reduzida da recta tangente ao gráfico de $f$, no ponto de abcissa $0$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "math",
+          "tex": "f'(x)=2\\cos(2x)\\cos x-\\operatorname{sen}(2x)\\operatorname{sen}x"
+        },
+        {
+          "type": "math",
+          "tex": "m=f'(0)=2\\cos0\\cos0-\\operatorname{sen}0\\operatorname{sen}0=2"
+        },
+        {
+          "type": "math",
+          "tex": "f(0)=\\operatorname{sen}0\\cos0=0"
+        },
+        {
+          "type": "paragraph",
+          "text": "A recta tangente tem declive $2$ e passa no ponto $(0,0)$, pelo que a sua ordenada na origem é $0$."
+        },
+        {
+          "type": "math",
+          "tex": "y=2x"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $f'(x)$",
+          "points": 6,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Identificar $m=f'(0)$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Calcular $f'(0)$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Calcular $f(0)$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r5",
+          "label": "Indicar a ordenada na origem da recta tangente",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r6",
+          "label": "Escrever a equação reduzida da recta tangente ($y=2x$)",
+          "points": 2,
+          "sourcePage": 8
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    },
+    {
+      "id": "q5-2",
+      "number": "5.2.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "No domínio indicado, determine, recorrendo às capacidades gráficas da sua calculadora, um valor, aproximado às décimas, da área do triângulo $[ABC]$, em que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$A$ é o ponto do gráfico da função $f$ cuja ordenada é máxima;",
+            "$B$ e $C$ são os pontos de intersecção do gráfico da função $f$ com a recta de equação $y=0,3$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Reproduza, na folha de respostas, o gráfico, ou gráficos, visualizado(s) na calculadora, devidamente identificado(s), incluindo o referencial."
+        },
+        {
+          "type": "paragraph",
+          "text": "Desenhe o triângulo $[ABC]$, assinalando os pontos que representam os seus vértices."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota: Nas coordenadas dos vértices em que é necessário fazer arredondamentos, utilize duas casas decimais."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Recorrendo à calculadora gráfica, representam-se o gráfico de $f$ no intervalo $\\left[0,\\dfrac{\\pi}{2}\\right]$ e a recta de equação $y=0,3$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A partir dos gráficos, identificam-se o ponto $A$, de ordenada máxima, e os pontos de intersecção $B$ e $C$ do gráfico de $f$ com a recta $y=0,3$. Calculando a base e a altura do triângulo $[ABC]$ a partir das coordenadas obtidas, obtém-se a área pedida, arredondada às décimas: $0,2$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Representar graficamente a função $f$ no intervalo $\\left[0,\\dfrac{\\pi}{2}\\right]$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Representar a recta $y=0,3$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Identificar o(s) gráfico(s) (ver nota)",
+          "points": 1,
+          "detail": "Nota oficial: se o examinando identificar apenas 1 gráfico, a classificação a atribuir a esta etapa não deve ser desvalorizada.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Assinalar o ponto $A$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Assinalar os pontos $B$ e $C$ ($1+1$)",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Desenhar o triângulo $[ABC]$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r7",
+          "label": "Indicar a ordenada do ponto $A$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r8",
+          "label": "Indicar as abcissas dos pontos $B$ e $C$ ($1+1$)",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r9",
+          "label": "Calcular a base",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r10",
+          "label": "Calcular a altura",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r11",
+          "label": "Calcular a área do triângulo $[ABC]$ ($\\text{Área}=0,2$)",
+          "points": 2,
+          "sourcePage": 9
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 9,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    },
+    {
+      "id": "q6-1",
+      "number": "6.1.",
+      "parentNumber": "6.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude a continuidade de $h$ no domínio $\\mathbb{R}$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para $x\\to0^+$, tem-se:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to0^+}h(x)=\\lim_{x\\to0^+}\\left(\\sqrt{x^2+4}-x\\right)=2-0=2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Para $x\\to0^-$, tem-se a indeterminação $\\dfrac{0}{0}$, que se levanta usando o limite notável:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to0^-}h(x)=\\lim_{x\\to0^-}\\dfrac{e^{2x}-1}{x}=\\lim_{x\\to0^-}\\dfrac{e^{2x}-1}{2x}\\times2=1\\times2=2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $h(0)=2$ e $\\displaystyle\\lim_{x\\to0^+}h(x)=\\lim_{x\\to0^-}h(x)=h(0)$, a função $h$ é contínua em $x=0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Em $]0,+\\infty[$, $h(x)=\\sqrt{x^2+4}-x$ é contínua, por ser a diferença de funções contínuas. Em $]-\\infty,0[$, $h(x)=\\dfrac{e^{2x}-1}{x}$ é contínua, por ser o quociente de funções contínuas com denominador não nulo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, a função $h$ é contínua em $\\mathbb{R}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Calcular $\\displaystyle\\lim_{x\\to0^+}h(x)$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Levantar a indeterminação em $\\displaystyle\\lim_{x\\to0^-}h(x)$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Indicar o valor de $\\displaystyle\\lim_{x\\to0^-}h(x)$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Justificar que a função $h$ é contínua em $x=0$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Justificar a continuidade da função no intervalo $]0,+\\infty[$",
+          "points": 3,
+          "detail": "Nota oficial: se o examinando apenas referir que a função é contínua por ser a diferença entre duas funções contínuas, a classificação a atribuir a esta etapa é de 2 pontos.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Justificar a continuidade da função no intervalo $]-\\infty,0[$",
+          "points": 3,
+          "detail": "Nota oficial: se o examinando apenas referir que a função é contínua por ser o quociente de duas funções contínuas, a classificação a atribuir a esta etapa é de 2 pontos.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r7",
+          "label": "Concluir que a função é contínua em $\\mathbb{R}$",
+          "points": 2,
+          "sourcePage": 9
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 11,
+        "criteriaPage": 9,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    },
+    {
+      "id": "q6-2",
+      "number": "6.2.",
+      "parentNumber": "6.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude a função $h$ quanto à existência de assimptotas do seu gráfico paralelas aos eixos coordenados e, caso existam, escreva as suas equações."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Como $h$ é contínua em todo o seu domínio $\\mathbb{R}$, o gráfico de $h$ não tem assimptotas verticais."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando $x\\to+\\infty$, tem-se:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to+\\infty}h(x)=\\lim_{x\\to+\\infty}\\left(\\sqrt{x^2+4}-x\\right)=\\lim_{x\\to+\\infty}\\dfrac{4}{\\sqrt{x^2+4}+x}=0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, a recta de equação $y=0$ é assimptota horizontal do gráfico de $h$ quando $x\\to+\\infty$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando $x\\to-\\infty$, tem-se:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to-\\infty}h(x)=\\lim_{x\\to-\\infty}\\dfrac{e^{2x}-1}{x}=0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, a recta de equação $y=0$ é também assimptota horizontal do gráfico de $h$ quando $x\\to-\\infty$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Concluir da existência ou não de assimptotas verticais do gráfico da função $h$ (não existem)",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r2",
+          "label": "Levantar a indeterminação em $\\displaystyle\\lim_{x\\to+\\infty}h(x)$",
+          "points": 6,
+          "sourcePage": 10
+        },
+        {
+          "id": "r3",
+          "label": "Indicar o valor de $\\displaystyle\\lim_{x\\to+\\infty}h(x)$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r4",
+          "label": "Concluir que a recta de equação $y=0$ é assimptota horizontal do gráfico de $h$ quando $x\\to+\\infty$",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r5",
+          "label": "Calcular $\\displaystyle\\lim_{x\\to-\\infty}h(x)$",
+          "points": 3,
+          "sourcePage": 10
+        },
+        {
+          "id": "r6",
+          "label": "Concluir que a recta de equação $y=0$ é assimptota horizontal do gráfico de $h$ quando $x\\to-\\infty$",
+          "points": 2,
+          "sourcePage": 10
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 11,
+        "criteriaPage": 10,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    },
+    {
+      "id": "q7-1",
+      "number": "7.1.",
+      "parentNumber": "7.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Quando a doença foi detectada, já uma parte da área de cultivo estava afectada. Passada uma semana, a área de cultivo afectada pela doença aumentou."
+        },
+        {
+          "type": "paragraph",
+          "text": "De quanto foi esse aumento?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado em hectares, arredondado às centésimas."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "math",
+          "tex": "A(0)=2-0+5\\ln1=2"
+        },
+        {
+          "type": "math",
+          "tex": "A(1)=2-1+5\\ln2=1+5\\ln2\\approx4{,}4657"
+        },
+        {
+          "type": "math",
+          "tex": "A(1)-A(0)=5\\ln2-1\\approx2{,}4657"
+        },
+        {
+          "type": "paragraph",
+          "text": "O aumento foi de aproximadamente $2,47$ hectares."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Calcular $A(0)$",
+          "points": 3,
+          "sourcePage": 10
+        },
+        {
+          "id": "r2",
+          "label": "Calcular $A(1)$",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r3",
+          "label": "Calcular $A(1)-A(0)$",
+          "points": 5,
+          "sourcePage": 10
+        }
+      ],
+      "points": 10,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 11,
+        "criteriaPage": 10,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    },
+    {
+      "id": "q7-2",
+      "number": "7.2.",
+      "parentNumber": "7.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine a área máxima afectada pela doença."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado em hectares, arredondado às centésimas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota: A calculadora pode ser utilizada em eventuais cálculos numéricos; sempre que proceder a arredondamentos, use duas casas decimais."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "math",
+          "tex": "A'(t)=-1+\\dfrac{5}{t+1}=\\dfrac{4-t}{t+1}"
+        },
+        {
+          "type": "paragraph",
+          "text": "No domínio indicado, $t+1>0$, pelo que $A'(t)=0$ se e só se $t=4$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tem-se $A'(t)>0$ para $0\\le t<4$ e $A'(t)<0$ para $4<t<16$, pelo que $A$ é crescente em $[0,4]$ e decrescente em $[4,16[$. A área máxima é atingida em $t=4$."
+        },
+        {
+          "type": "math",
+          "tex": "A(4)=2-4+5\\ln5=-2+5\\ln5\\approx6{,}0472"
+        },
+        {
+          "type": "paragraph",
+          "text": "A área máxima afectada pela doença é, aproximadamente, $6,05$ hectares."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Calcular $A'(t)$ ($A'(t)=-1+\\dfrac{5}{t+1}$)",
+          "points": 3,
+          "sourcePage": 10
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $A'(t)=0$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r3",
+          "label": "Resolver a equação ($t=4$)",
+          "points": 3,
+          "sourcePage": 10
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar a primeira linha do quadro (relativa à variável $t$)",
+          "points": 1,
+          "detail": "Nota oficial: se o examinando não recorrer a um quadro, mas apresentar uma justificação equivalente, a classificação a atribuir a esta etapa não deve ser desvalorizada.",
+          "sourcePage": 10
+        },
+        {
+          "id": "r5",
+          "label": "Apresentar o sinal de $A'$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r6",
+          "label": "Relacionar o sinal de $A'$ com a monotonia de $A$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r7",
+          "label": "Determinar a área máxima afectada pela doença ($A=6{,}05$ ha)",
+          "points": 5,
+          "sourcePage": 10
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 11,
+        "criteriaPage": 10,
+        "examDocumentId": "mat-a-635-2009-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2009-f2-criteria"
+      }
+    }
+  ],
+  "content": {
+    "status": "validated",
+    "revision": 1,
+    "updatedAt": "2026-12-22T00:00:00.000Z"
+  }
+}

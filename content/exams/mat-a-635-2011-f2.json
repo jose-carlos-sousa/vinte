@@ -1,0 +1,2298 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-a-635-2011-f2",
+  "slug": "mat-a-635-2011-f2",
+  "title": "Matemática A · Prova 635 · 2.ª Fase 2011",
+  "subtitle": "Exame Final Nacional do Ensino Secundário",
+  "subject": {
+    "name": "Matemática A",
+    "code": "635",
+    "shortName": "Matemática A",
+    "slug": "matematica-a"
+  },
+  "examCode": "635",
+  "year": 2011,
+  "phase": "second",
+  "phaseLabel": "2.ª Fase",
+  "version": "1",
+  "durationMinutes": 150,
+  "toleranceMinutes": 30,
+  "totalPoints": 200,
+  "summary": "Prova completa de Matemática A (635), 2.ª fase de 2011: Grupo I com 8 itens de escolha múltipla (40 pontos) e Grupo II com itens de construção (160 pontos), todos obrigatórios.",
+  "topics": [
+    "combinatoria",
+    "funcoes",
+    "estatistica",
+    "complexos",
+    "geometria",
+    "trigonometria"
+  ],
+  "documents": [
+    {
+      "id": "mat-a-635-2011-f2-exam",
+      "role": "exam",
+      "title": "Exame Final Nacional de Matemática A, Prova 635, 2.ª Fase, 2011 · Enunciado",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2011/Matem%C3%A1tica%20A%20-%20635/2-f/MAT-A635_P2_V1_2011.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2011/Matem%C3%A1tica%20A%20-%20635/2-f/MAT-A635_P2_V1_2011.pdf",
+      "fetchedAt": "2026-12-22T15:54:21.575Z",
+      "sha256": "1ecf1eaa05422625b35741c416e1e503e7e755436d33d77e40a97808869edb96",
+      "pageCount": 13,
+      "version": "VD"
+    },
+    {
+      "id": "mat-a-635-2011-f2-criteria",
+      "role": "criteria",
+      "title": "Critérios de Classificação · Matemática A 635, 2.ª Fase, 2011",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2011/Matem%C3%A1tica%20A%20-%20635/2-f/MAT-A635_CC2_2011.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2011/Matem%C3%A1tica%20A%20-%20635/2-f/MAT-A635_CC2_2011.pdf",
+      "fetchedAt": "2026-12-22T15:54:21.785Z",
+      "sha256": "b83ea4b0f6367437da9b44fa9d768bb03c4a6bcf1a18f2074390168fe2abdcee",
+      "pageCount": 11,
+      "version": "VD"
+    }
+  ],
+  "scoring": {
+    "sections": [
+      {
+        "id": "grupo-i",
+        "label": "Grupo I",
+        "slots": [
+          {
+            "id": "s-mc-1",
+            "label": "1.",
+            "questionIds": [
+              "q-mc-1"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-2",
+            "label": "2.",
+            "questionIds": [
+              "q-mc-2"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-3",
+            "label": "3.",
+            "questionIds": [
+              "q-mc-3"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-4",
+            "label": "4.",
+            "questionIds": [
+              "q-mc-4"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-5",
+            "label": "5.",
+            "questionIds": [
+              "q-mc-5"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-6",
+            "label": "6.",
+            "questionIds": [
+              "q-mc-6"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-7",
+            "label": "7.",
+            "questionIds": [
+              "q-mc-7"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-8",
+            "label": "8.",
+            "questionIds": [
+              "q-mc-8"
+            ],
+            "points": 5
+          }
+        ],
+        "subtotal": 40
+      },
+      {
+        "id": "grupo-ii",
+        "label": "Grupo II",
+        "slots": [
+          {
+            "id": "s-1-1",
+            "label": "1.1.",
+            "questionIds": [
+              "q1-1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-1-2",
+            "label": "1.2.",
+            "questionIds": [
+              "q1-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-2-1",
+            "label": "2.1.",
+            "questionIds": [
+              "q2-1"
+            ],
+            "points": 20
+          },
+          {
+            "id": "s-2-2",
+            "label": "2.2.",
+            "questionIds": [
+              "q2-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-3-1",
+            "label": "3.1.",
+            "questionIds": [
+              "q3-1"
+            ],
+            "points": 10
+          },
+          {
+            "id": "s-3-2",
+            "label": "3.2.",
+            "questionIds": [
+              "q3-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-4",
+            "label": "4.",
+            "questionIds": [
+              "q4"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-5-1",
+            "label": "5.1.",
+            "questionIds": [
+              "q5-1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-5-2",
+            "label": "5.2.",
+            "questionIds": [
+              "q5-2"
+            ],
+            "points": 10
+          },
+          {
+            "id": "s-5-3",
+            "label": "5.3.",
+            "questionIds": [
+              "q5-3"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-6",
+            "label": "6.",
+            "questionIds": [
+              "q6"
+            ],
+            "points": 15
+          }
+        ],
+        "subtotal": 160
+      }
+    ],
+    "totalPoints": 200
+  },
+  "groups": [
+    {
+      "id": "g-mc-1",
+      "label": "Item 1",
+      "context": [],
+      "questionIds": [
+        "q-mc-1"
+      ],
+      "sourcePages": [
+        5
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-mc-2",
+      "label": "Item 2",
+      "context": [],
+      "questionIds": [
+        "q-mc-2"
+      ],
+      "sourcePages": [
+        5
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-mc-3",
+      "label": "Item 3",
+      "context": [],
+      "questionIds": [
+        "q-mc-3"
+      ],
+      "sourcePages": [
+        6
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-mc-4",
+      "label": "Item 4",
+      "context": [],
+      "questionIds": [
+        "q-mc-4"
+      ],
+      "sourcePages": [
+        6
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-mc-5",
+      "label": "Item 5",
+      "context": [],
+      "questionIds": [
+        "q-mc-5"
+      ],
+      "sourcePages": [
+        7
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-mc-6",
+      "label": "Item 6",
+      "context": [],
+      "questionIds": [
+        "q-mc-6"
+      ],
+      "sourcePages": [
+        7
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-mc-7",
+      "label": "Item 7",
+      "context": [],
+      "questionIds": [
+        "q-mc-7"
+      ],
+      "sourcePages": [
+        8
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-mc-8",
+      "label": "Item 8",
+      "context": [],
+      "questionIds": [
+        "q-mc-8"
+      ],
+      "sourcePages": [
+        9
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-1",
+      "label": "Item 1",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $\\mathbb{C}$ o conjunto dos números complexos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os dois itens seguintes, sem recorrer à calculadora."
+        }
+      ],
+      "questionIds": [
+        "q1-1",
+        "q1-2"
+      ],
+      "sourcePages": [
+        10
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-2",
+      "label": "Item 2",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "A MatFinance é uma empresa de consultoria financeira."
+        }
+      ],
+      "questionIds": [
+        "q2-1",
+        "q2-2"
+      ],
+      "sourcePages": [
+        10
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-3",
+      "label": "Item 3",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na estufa de um certo jardim botânico, existem dois lagos aquecidos, o lago $A$ e o lago $B$. Às zero horas do dia 1 de Março de 2010, cada lago recebeu uma espécie diferente de nenúfares, a saber, Victoria amazonica e Victoria cruziana."
+        },
+        {
+          "type": "paragraph",
+          "text": "$N_A(t)$ é o número aproximado de nenúfares existentes no lago $A$, $t$ dias após as zero horas do dia 1 de Março de 2010. Esses nenúfares são da espécie Victoria amazonica e desenvolvem-se segundo o modelo"
+        },
+        {
+          "type": "math",
+          "tex": "N_A(t)=\\dfrac{120}{1+7\\times e^{-0{,}2t}}\\quad\\text{com }t\\ge0"
+        },
+        {
+          "type": "paragraph",
+          "text": "$N_B(t)$ é o número aproximado de nenúfares existentes no lago $B$, $t$ dias após as zero horas do dia 1 de Março de 2010. Esses nenúfares são da espécie Victoria cruziana e desenvolvem-se segundo o modelo"
+        },
+        {
+          "type": "math",
+          "tex": "N_B(t)=\\dfrac{150}{1+50\\times e^{-0{,}4t}}\\quad\\text{com }t\\ge0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os dois itens seguintes recorrendo a métodos exclusivamente analíticos."
+        }
+      ],
+      "questionIds": [
+        "q3-1",
+        "q3-2"
+      ],
+      "sourcePages": [
+        11
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-4",
+      "label": "Item 4",
+      "context": [],
+      "questionIds": [
+        "q4"
+      ],
+      "sourcePages": [
+        12
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-5",
+      "label": "Item 5",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Considere a função $f$, de domínio $[0,+\\infty[$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "f(x)=\\begin{cases}\\dfrac{e^{2-x}-1}{x-2} & \\text{se } 0\\le x<2\\\\[6pt] \\dfrac{x+1}{\\ln(x+1)} & \\text{se } x\\ge2\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os três itens seguintes recorrendo a métodos exclusivamente analíticos."
+        }
+      ],
+      "questionIds": [
+        "q5-1",
+        "q5-2",
+        "q5-3"
+      ],
+      "sourcePages": [
+        12
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    },
+    {
+      "id": "g-6",
+      "label": "Item 6",
+      "context": [],
+      "questionIds": [
+        "q6"
+      ],
+      "sourcePages": [
+        12
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2011-f2-exam"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-mc-1",
+      "number": "1.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Os medicamentos produzidos num laboratório são embalados em caixas de igual aspecto exterior e indistinguíveis ao tacto. Um lote contém dez caixas de um medicamento X e vinte caixas de um medicamento Y. Desse lote, retiram-se, ao acaso, simultaneamente, quatro caixas para controlo de qualidade."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é a probabilidade de as caixas retiradas serem todas do medicamento Y?"
+        }
+      ],
+      "points": 5,
+      "topics": [
+        "combinatoria",
+        "estatistica"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\dfrac{{}^{10}C_4}{{}^{30}C_4}"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\dfrac{{}^{20}C_4}{{}^{30}C_4}"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\dfrac{4}{{}^{30}C_4}"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\left(\\dfrac{2}{3}\\right)^4"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "Existem ${}^{20}C_4$ formas de escolher as quatro caixas de medicamento Y entre as vinte existentes, num total de ${}^{30}C_4$ escolhas possíveis, pelo que a probabilidade é $\\dfrac{{}^{20}C_4}{{}^{30}C_4}$."
+      }
+    },
+    {
+      "id": "q-mc-2",
+      "number": "2.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "A tabela de distribuição de probabilidades de uma variável aleatória $X$ é a seguinte."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "$x_i$",
+            "$0$",
+            "$1$",
+            "$2$",
+            "$3$",
+            "$4$",
+            "$5$"
+          ],
+          "rows": [
+            [
+              "$P(X=x_i)$",
+              "$2a$",
+              "$a$",
+              "$b$",
+              "$b$",
+              "$b$",
+              "$\\dfrac{1}{10}$"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$a$ e $b$ são números reais",
+            "$P(X\\le1)=3P(X=5)$"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $b$?"
+        }
+      ],
+      "points": 5,
+      "topics": [
+        "estatistica"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\dfrac{1}{10}"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\dfrac{4}{15}"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\dfrac{7}{30}"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\dfrac{1}{5}"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "quick": {
+        "estimatedSeconds": 50,
+        "explanation": "Da tabela, $3a+3b+\\dfrac{1}{10}=1$, pelo que $a+b=\\dfrac{3}{10}$. Como $P(X\\le1)=3a=3P(X=5)=\\dfrac{3}{10}$, vem $a=\\dfrac{1}{10}$ e $b=\\dfrac{1}{5}$."
+      }
+    },
+    {
+      "id": "q-mc-3",
+      "number": "3.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $a$ um número real positivo e seja $X$ uma variável aleatória com distribuição Normal $N(0,1)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das igualdades seguintes é verdadeira?"
+        }
+      ],
+      "points": 5,
+      "topics": [
+        "estatistica"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "math",
+              "tex": "P(X\\le a)+P(X\\ge -a)=0"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "math",
+              "tex": "P(X\\le a)=P(X\\ge -a)"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "math",
+              "tex": "P(X\\le a)+P(X\\ge -a)=1"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "math",
+              "tex": "P(X\\le a)=P(X>a)"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "Como $X\\sim N(0,1)$ tem distribuição simétrica em relação a $0$ e $a>0$, tem-se $P(X\\ge -a)=P(X\\le a)$."
+      }
+    },
+    {
+      "id": "q-mc-4",
+      "number": "4.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 1, está representada, num referencial o. n. $xOy$, parte do gráfico de uma função polinomial $f$, de grau $4$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2011-f2-figura-1.webp",
+          "alt": "Gráfico de uma função polinomial f de grau 4, com dois mínimos relativos, um máximo relativo em x=0 e zeros em torno de x=-3 e x=3.",
+          "caption": "Figura 1",
+          "sourcePage": 6
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das expressões seguintes pode definir a função $f''$, segunda derivada de $f$?"
+        }
+      ],
+      "points": 5,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "math",
+              "tex": "(x-3)^2"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "math",
+              "tex": "(x+3)^2"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "math",
+              "tex": "9-x^2"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "math",
+              "tex": "x^2-9"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "O gráfico de $f$ tem concavidade voltada para baixo entre $-3$ e $3$ e voltada para cima fora desse intervalo, pelo que $f''(x)=x^2-9$ é negativa em $]-3,3[$ e positiva em $|x|>3$."
+      }
+    },
+    {
+      "id": "q-mc-5",
+      "number": "5.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Para um certo número real positivo, $k$, a função $g$ definida em $\\mathbb{R}$ por"
+        },
+        {
+          "type": "math",
+          "tex": "g(x)=\\begin{cases}\\dfrac{\\operatorname{sen}x}{3x} & \\text{se } x>0\\\\[6pt] \\ln(k-x) & \\text{se } x\\le 0\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "é contínua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $k$?"
+        }
+      ],
+      "points": 5,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\sqrt[3]{e}"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "math",
+              "tex": "e^3"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\dfrac{e}{3}"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "math",
+              "tex": "3e"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (A)."
+        }
+      ],
+      "rubric": [],
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "Para a continuidade em $x=0$, tem de ser $\\lim_{x\\to0^+}\\dfrac{\\operatorname{sen}x}{3x}=\\ln k$. Como $\\lim_{x\\to0}\\dfrac{\\operatorname{sen}x}{x}=1$, vem $\\ln k=\\dfrac{1}{3}$, logo $k=\\sqrt[3]{e}$."
+      }
+    },
+    {
+      "id": "q-mc-6",
+      "number": "6.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 2, está representado, num referencial o. n. $xOy$, o círculo trigonométrico."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2011-f2-figura-2.webp",
+          "alt": "Círculo trigonométrico de centro O com os pontos A e B antipodais, os pontos D e E no eixo Oy e dois triângulos sombreados OEA e ODB.",
+          "caption": "Figura 2",
+          "sourcePage": 7
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$C$ é o ponto de coordenadas $(1,0)$",
+            "os pontos $D$ e $E$ pertencem ao eixo $Oy$",
+            "$[AB]$ é um diâmetro do círculo trigonométrico",
+            "as rectas $EA$ e $BD$ são paralelas ao eixo $Ox$",
+            "$\\theta$ é a amplitude do ângulo $COA$",
+            "$\\theta\\in\\left]0,\\dfrac{\\pi}{2}\\right[$"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das expressões seguintes dá o perímetro da região sombreada na Figura 2?"
+        }
+      ],
+      "points": 5,
+      "topics": [
+        "trigonometria",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "math",
+              "tex": "2(\\cos\\theta+\\operatorname{sen}\\theta)"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "math",
+              "tex": "\\cos\\theta+\\operatorname{sen}\\theta"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "math",
+              "tex": "2(1+\\cos\\theta+\\operatorname{sen}\\theta)"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "math",
+              "tex": "1+\\cos\\theta+\\operatorname{sen}\\theta"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "quick": {
+        "estimatedSeconds": 50,
+        "explanation": "Cada um dos dois triângulos sombreados tem lados de comprimentos $1$, $\\cos\\theta$ e $\\operatorname{sen}\\theta$, pelo que o perímetro total da região é $2(1+\\cos\\theta+\\operatorname{sen}\\theta)$."
+      }
+    },
+    {
+      "id": "q-mc-7",
+      "number": "7.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 3, está representado, no plano complexo, a sombreado, um sector circular."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "o ponto $A$ é a imagem geométrica do número complexo $-\\sqrt{3}+i$",
+            "o ponto $B$ tem abcissa negativa, ordenada nula, e pertence à circunferência de centro na origem do referencial e raio igual a $OA$"
+          ]
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2011-f2-figura-3.webp",
+          "alt": "Sector circular sombreado no plano complexo, no segundo quadrante, entre o ponto B no semieixo real negativo e o ponto A de coordenadas (-√3, 1).",
+          "caption": "Figura 3",
+          "sourcePage": 8
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das condições seguintes define, em $\\mathbb{C}$, a região a sombreado, incluindo a fronteira?"
+        },
+        {
+          "type": "paragraph",
+          "text": "(Considere como $\\arg(z)$ a determinação que pertence ao intervalo $[0,2\\pi[$.)"
+        }
+      ],
+      "points": 5,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "math",
+              "tex": "|z|\\le2\\ \\wedge\\ \\dfrac{2\\pi}{3}\\le\\arg(z)\\le\\pi"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "math",
+              "tex": "|z|\\le2\\ \\wedge\\ \\dfrac{5\\pi}{6}\\le\\arg(z)\\le\\pi"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "math",
+              "tex": "|z|\\le4\\ \\wedge\\ \\dfrac{2\\pi}{3}\\le\\arg(z)\\le\\pi"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "math",
+              "tex": "|z|\\le4\\ \\wedge\\ \\dfrac{5\\pi}{6}\\le\\arg(z)\\le\\pi"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "quick": {
+        "estimatedSeconds": 50,
+        "explanation": "O ponto $A$ tem módulo $2$ e argumento $\\dfrac{5\\pi}{6}$, enquanto $B$ corresponde ao argumento $\\pi$ e raio $2$, pelo que a região é $|z|\\le2\\wedge\\dfrac{5\\pi}{6}\\le\\arg(z)\\le\\pi$."
+      }
+    },
+    {
+      "id": "q-mc-8",
+      "number": "8.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 4, estão representadas, no plano complexo, as imagens geométricas de seis números complexos $z_1$, $z_2$, $z_3$, $z_4$, $z_5$ e $z_6$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2011-f2-figura-4.webp",
+          "alt": "Plano complexo com os pontos z1 e z5 no eixo real, z3 no eixo imaginário, z4 no semieixo real negativo, z2 no primeiro quadrante e z6 no quarto quadrante.",
+          "caption": "Figura 4",
+          "sourcePage": 9
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o número complexo que pode ser igual a $(z_2+z_4)\\times i$?"
+        }
+      ],
+      "points": 5,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "math",
+              "tex": "z_1"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "math",
+              "tex": "z_3"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "math",
+              "tex": "z_5"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "math",
+              "tex": "z_6"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "A soma $z_2+z_4$ situa-se sobre o eixo imaginário positivo; ao multiplicar por $i$, roda $90^\\circ$ no sentido positivo e obtém-se um ponto do semieixo real negativo, que corresponde a $z_5$."
+      }
+    },
+    {
+      "id": "q1-1",
+      "number": "1.1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere $z_1=1+2i$ e $w=\\dfrac{z_1\\times i^{4n+3}-b}{\\sqrt{2}\\operatorname{cis}\\left(\\dfrac{5\\pi}{4}\\right)}$, com $b\\in\\mathbb{R}$ e $n\\in\\mathbb{N}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine o valor de $b$ para o qual $w$ é um número real."
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "parentNumber": "1.",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Substituindo $z_1=1+2i$ e usando $i^{4n+3}=i^{4n}\\times i^3=-i$, tem-se"
+        },
+        {
+          "type": "math",
+          "tex": "w=\\dfrac{(1+2i)\\times(-i)-b}{\\sqrt{2}\\operatorname{cis}\\left(\\dfrac{5\\pi}{4}\\right)}=\\dfrac{2-b-i}{-1-i}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Multiplicando ambos os termos da fracção pelo conjugado do denominador, $-1+i$, obtém-se"
+        },
+        {
+          "type": "math",
+          "tex": "w=\\dfrac{(2-b-i)(-1+i)}{(-1-i)(-1+i)}=\\dfrac{(b-1)+(3-b)i}{2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $w$ é um número real, a sua parte imaginária tem de ser nula: $3-b=0$, pelo que $b=3$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Substituir $z_1$ por $1+2i$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Concluir que $i^{4n+3}=-i$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\sqrt{2}\\operatorname{cis}\\left(\\dfrac{5\\pi}{4}\\right)$ na forma algébrica",
+          "points": 2,
+          "detail": "$-1-i$.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Obter $\\dfrac{2-b-i}{-1-i}$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Indicar a multiplicação de ambos os termos da fracção pelo conjugado do denominador",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r6",
+          "label": "Efectuar a multiplicação do numerador",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r7",
+          "label": "Efectuar a multiplicação do denominador",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r8",
+          "label": "Referir que $w$ é um número real se $3-b=0$ (ou equivalente)",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r9",
+          "label": "Concluir que $b=3$",
+          "points": 1,
+          "sourcePage": 5
+        }
+      ]
+    },
+    {
+      "id": "q1-2",
+      "number": "1.2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $z$ um número complexo tal que $|z|=1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mostre que $|1+z|^2+|1-z|^2=4$."
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "parentNumber": "1.",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Considerando $z=a+bi$, com $a,b\\in\\mathbb{R}$, tem-se"
+        },
+        {
+          "type": "math",
+          "tex": "|1+z|^2+|1-z|^2=(1+a)^2+b^2+(1-a)^2+b^2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Desenvolvendo os quadrados, vem"
+        },
+        {
+          "type": "math",
+          "tex": "(1+2a+a^2)+b^2+(1-2a+a^2)+b^2=2+2(a^2+b^2)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $|z|=1$, tem-se $a^2+b^2=1$, pelo que"
+        },
+        {
+          "type": "math",
+          "tex": "|1+z|^2+|1-z|^2=2+2\\times1=4"
+        },
+        {
+          "type": "paragraph",
+          "text": "O critério apresenta ainda um 2.º processo, com $z=\\rho\\operatorname{cis}\\theta$, e um 3.º processo, usando $|1+z|^2=(1+z)(1+\\overline z)$ e $|1-z|^2=(1-z)(1-\\overline z)$; em ambos se conclui que a soma é $4$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Substituir $z$ por $a+bi$ na expressão $|1+z|^2+|1-z|^2$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Obter $(1+a)^2+b^2+(1-a)^2+b^2$",
+          "points": 4,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Desenvolver $(1+a)^2$",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Desenvolver $(1-a)^2$",
+          "points": 2,
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Obter $2+2(a^2+b^2)$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r6",
+          "label": "Referir que $a^2+b^2=1$ (ou equivalente)",
+          "points": 3,
+          "sourcePage": 6
+        },
+        {
+          "id": "r7",
+          "label": "Concluir o pretendido",
+          "points": 1,
+          "sourcePage": 6
+        }
+      ]
+    },
+    {
+      "id": "q2-1",
+      "number": "2.1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Dos funcionários da MatFinance, sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$60\\%$ são licenciados;",
+            "dos que são licenciados, $80\\%$ têm idade inferior a $40$ anos;",
+            "dos que não são licenciados, $10\\%$ têm idade inferior a $40$ anos."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine a probabilidade de um desses funcionários, escolhido ao acaso, ser licenciado, sabendo que tem idade não inferior a $40$ anos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado na forma de fracção irredutível."
+        }
+      ],
+      "points": 20,
+      "topics": [
+        "estatistica"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 7,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "parentNumber": "2.",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Sejam $A$ o acontecimento «o funcionário é licenciado» e $B$ o acontecimento «o funcionário tem idade inferior a $40$ anos». Tem-se $P(A)=0{,}6$, $P(B\\mid A)=0{,}8$ e $P(B\\mid\\overline A)=0{,}1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pretende-se $P(A\\mid\\overline B)$. Tem-se"
+        },
+        {
+          "type": "math",
+          "tex": "P(A\\cap\\overline B)=P(\\overline B\\mid A)P(A)=0{,}2\\times0{,}6=0{,}12"
+        },
+        {
+          "type": "paragraph",
+          "text": "e"
+        },
+        {
+          "type": "math",
+          "tex": "P(\\overline B)=P(\\overline B\\mid A)P(A)+P(\\overline B\\mid\\overline A)P(\\overline A)=0{,}2\\times0{,}6+0{,}9\\times0{,}4=0{,}48"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo"
+        },
+        {
+          "type": "math",
+          "tex": "P(A\\mid\\overline B)=\\dfrac{P(A\\cap\\overline B)}{P(\\overline B)}=\\dfrac{0{,}12}{0{,}48}=\\dfrac{1}{4}"
+        },
+        {
+          "type": "paragraph",
+          "text": "O critério apresenta um 2.º processo equivalente e admite a resolução através de uma tabela ou de um diagrama em árvore, com pontuação análoga."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $P(A)=0{,}6$",
+          "points": 1,
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $P(B\\mid A)=0{,}8$",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $P(B\\mid\\overline A)=0{,}1$",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Identificar o pedido com $P(A\\mid\\overline B)$",
+          "points": 2,
+          "sourcePage": 7
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $P(A\\mid\\overline B)=\\dfrac{P(A\\cap\\overline B)}{P(\\overline B)}$ (ou equivalente)",
+          "points": 1,
+          "detail": "Nota 1: se o examinando não escrever a fórmula e obtiver o valor de $P(A\\mid\\overline B)$, esta etapa deve ser considerada como cumprida.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r6",
+          "label": "Calcular $P(\\overline A)$",
+          "points": 1,
+          "detail": "$0{,}4$.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r7",
+          "label": "Calcular $P(A\\cap\\overline B)$",
+          "points": 4,
+          "detail": "Calcular $P(\\overline B\\mid A)$ (2 pontos) e calcular $P(\\overline B\\mid A)\\times P(A)$ (2 pontos).",
+          "sourcePage": 7
+        },
+        {
+          "id": "r8",
+          "label": "Calcular $P(\\overline B)$",
+          "points": 5,
+          "detail": "Calcular $P(\\overline A\\cap\\overline B)$ (4 pontos: $P(\\overline B\\mid\\overline A)$ — 2 pontos — e $P(\\overline B\\mid\\overline A)\\times P(\\overline A)$ — 2 pontos) e obter $P(\\overline B)$ (1 ponto).",
+          "sourcePage": 7
+        },
+        {
+          "id": "r9",
+          "label": "Obter $P(A\\mid\\overline B)$",
+          "points": 2,
+          "detail": "$\\dfrac{1}{4}$. Nota 2: se o examinando obtiver o valor apresentando uma tabela ou um diagrama em árvore, as etapas anteriores devem ser pontuadas segundo procedimentos análogos.",
+          "sourcePage": 7
+        }
+      ]
+    },
+    {
+      "id": "q2-2",
+      "number": "2.2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere o problema seguinte."
+        },
+        {
+          "type": "quote",
+          "text": "«Foi pedido a 15 funcionários da MatFinance que se pronunciassem sobre um novo horário de trabalho.\n\nDesses 15 funcionários, 9 estão a favor do novo horário, 4 estão contra, e os restantes estão indecisos.\n\nEscolhe-se, ao acaso, 3 funcionários de entre os 15 funcionários considerados.\n\nDe quantas maneiras diferentes podem ser escolhidos os 3 funcionários, de forma que pelo menos 2 dos funcionários escolhidos estejam a favor do novo horário de trabalho?»"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresentam-se, em seguida, duas respostas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resposta I: ${}^{15}C_3-{}^{6}C_3$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resposta II: $6\\times{}^{9}C_2+{}^{9}C_3$"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apenas uma das respostas está correcta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Elabore uma composição na qual:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "identifique a resposta correcta;",
+            "explique um raciocínio que conduza à resposta correcta;",
+            "proponha uma alteração na expressão correspondente à resposta incorrecta, de modo a torná-la correcta;",
+            "explique, no contexto do problema, a razão da alteração proposta."
+          ]
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 11,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "parentNumber": "2.",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "A resposta correcta é a Resposta II. O factor $6$ conta a escolha de um dos seis funcionários que não estão a favor, ${}^{9}C_2$ escolhe dois dos nove que estão a favor e ${}^{9}C_3$ conta os casos em que os três escolhidos estão a favor, obtendo-se $6\\times{}^{9}C_2+{}^{9}C_3=300$."
+        },
+        {
+          "type": "paragraph",
+          "text": "A Resposta I, ${}^{15}C_3-{}^{6}C_3$, conta os casos em que pelo menos um funcionário está a favor, incluindo os casos com apenas um a favor. Para a tornar correcta, deve subtrair-se também o número de casos com exactamente um funcionário a favor, ${}^{9}C_1\\times{}^{6}C_2$:"
+        },
+        {
+          "type": "math",
+          "tex": "{}^{15}C_3-{}^{6}C_3-{}^{9}C_1\\times{}^{6}C_2=455-20-135=300"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, a expressão corrigida passa a contar apenas os casos com pelo menos dois funcionários a favor do novo horário."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Classificação da composição segundo os níveis de desempenho no domínio específico da disciplina e na comunicação escrita em língua portuguesa",
+          "points": 15,
+          "detail": "A composição deve contemplar os pontos A) identificação da resposta correcta, B) explicação do raciocínio que conduz à resposta correcta, C) proposta de alteração na expressão da resposta incorrecta e D) explicação, no contexto do problema, da razão da alteração proposta.",
+          "sourcePage": 8,
+          "levels": [
+            {
+              "id": "n5",
+              "label": "Nível 5",
+              "points": 15,
+              "detail": "A composição contempla correctamente os quatro pontos, OU apenas os pontos B, C e D. Pontuação: 13, 14 ou 15 consoante o nível 1, 2 ou 3 da comunicação escrita em língua portuguesa."
+            },
+            {
+              "id": "n4",
+              "label": "Nível 4",
+              "points": 12,
+              "detail": "A composição contempla correctamente apenas os pontos A, B e C, OU apenas os pontos A, C e D, OU apenas os pontos B e C, OU apenas os pontos C e D. Pontuação: 10, 11 ou 12 consoante o nível 1, 2 ou 3 da comunicação escrita em língua portuguesa."
+            },
+            {
+              "id": "n3",
+              "label": "Nível 3",
+              "points": 9,
+              "detail": "A composição contempla correctamente apenas os pontos A e B, OU apenas o ponto B. Pontuação: 7, 8 ou 9 consoante o nível 1, 2 ou 3 da comunicação escrita em língua portuguesa."
+            },
+            {
+              "id": "n2",
+              "label": "Nível 2",
+              "points": 6,
+              "detail": "A composição contempla correctamente apenas os pontos A e C, OU apenas o ponto C. Pontuação: 6 em qualquer dos níveis de comunicação escrita em língua portuguesa."
+            },
+            {
+              "id": "n1",
+              "label": "Nível 1",
+              "points": 3,
+              "detail": "A composição contempla correctamente apenas o ponto A. Pontuação: 3 em qualquer dos níveis de comunicação escrita em língua portuguesa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q3-1",
+      "number": "3.1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Como foi referido, às zero horas do dia 1 de Março de 2010, o lago $A$ recebeu um certo número de nenúfares da espécie Victoria amazonica. Decorridos $7$ dias, esse número aumentou."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine de quanto foi esse aumento."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado com arredondamento às unidades."
+        }
+      ],
+      "points": 10,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 11,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "parentNumber": "3.",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O aumento é dado por $N_A(7)-N_A(0)$."
+        },
+        {
+          "type": "math",
+          "tex": "N_A(0)=\\dfrac{120}{1+7e^0}=\\dfrac{120}{8}=15"
+        },
+        {
+          "type": "math",
+          "tex": "N_A(7)=\\dfrac{120}{1+7e^{-0{,}2\\times7}}=\\dfrac{120}{1+7e^{-1{,}4}}\\approx44{,}02"
+        },
+        {
+          "type": "math",
+          "tex": "N_A(7)-N_A(0)\\approx44{,}02-15=29{,}02"
+        },
+        {
+          "type": "paragraph",
+          "text": "Com arredondamento às unidades, o aumento foi de cerca de $29$ nenúfares."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Identificar que o aumento é dado por $N_A(7)-N_A(0)$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Calcular $N_A(0)$",
+          "points": 3,
+          "detail": "$15$.",
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Calcular $N_A(7)$",
+          "points": 3,
+          "detail": "$\\approx44{,}02$.",
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Calcular $N_A(7)-N_A(0)$",
+          "points": 2,
+          "detail": "$\\approx29{,}02$, ou seja, cerca de $29$ nenúfares.",
+          "sourcePage": 8
+        }
+      ]
+    },
+    {
+      "id": "q3-2",
+      "number": "3.2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine quantos dias foram necessários, após as zero horas do dia 1 de Março de 2010, para que o número de nenúfares existentes no lago $A$ fosse igual ao número de nenúfares existentes no lago $B$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado com arredondamento às unidades."
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 11,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "parentNumber": "3.",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para $N_A(t)=N_B(t)$, tem-se"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{120}{1+7e^{-0{,}2t}}=\\dfrac{150}{1+50e^{-0{,}4t}}"
+        },
+        {
+          "type": "math",
+          "tex": "120(1+50e^{-0{,}4t})=150(1+7e^{-0{,}2t})\\Longleftrightarrow 200e^{-0{,}4t}-35e^{-0{,}2t}-1=0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fazendo $y=e^{-0{,}2t}$, vem"
+        },
+        {
+          "type": "math",
+          "tex": "200y^2-35y-1=0\\Longleftrightarrow y=0{,}2\\ \\lor\\ y=-0{,}025"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $e^{-0{,}2t}>0$, a solução $y=-0{,}025$ é impossível. Assim,"
+        },
+        {
+          "type": "math",
+          "tex": "-0{,}2t=\\ln(0{,}2)\\Longleftrightarrow t=\\dfrac{\\ln(0{,}2)}{-0{,}2}=5\\ln5\\approx8{,}05"
+        },
+        {
+          "type": "paragraph",
+          "text": "Com arredondamento às unidades, foram necessários cerca de $8$ dias."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Equacionar o problema ($N_A(t)=N_B(t)$)",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Obter $200e^{-0{,}4t}-35e^{-0{,}2t}-1=0$ (ou equivalente)",
+          "points": 3,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Concluir que $e^{-0{,}2t}=0{,}2\\ \\lor\\ e^{-0{,}2t}=-0{,}025$ (ou equivalente)",
+          "points": 3,
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Reconhecer que $e^{-0{,}2t}=-0{,}025$ é uma equação impossível",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r5",
+          "label": "Obter $-0{,}2t=\\ln(0{,}2)$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r6",
+          "label": "Obter o valor de $t$",
+          "points": 1,
+          "detail": "$t\\approx8{,}05$.",
+          "sourcePage": 8
+        },
+        {
+          "id": "r7",
+          "label": "Concluir o pretendido",
+          "points": 2,
+          "detail": "Cerca de $8$ dias.",
+          "sourcePage": 8
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "number": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere a função $f$, de domínio $\\left[0,\\dfrac{\\pi}{2}\\right]$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "f(x)=e^{2x}+\\cos x-2x^2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$B$ é um ponto do gráfico de $f$",
+            "a recta de equação $y=8x$ é paralela à recta tangente ao gráfico de $f$ no ponto $B$"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, recorrendo à calculadora gráfica, a abcissa do ponto $B$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta, deve:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "equacionar o problema;",
+            "reproduzir o gráfico da função ou os gráficos das funções que tiver necessidade de visualizar na calculadora, devidamente identificado(s), incluindo o referencial;",
+            "indicar a abcissa do ponto $B$ com arredondamento às centésimas."
+          ]
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 9,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Como a recta tangente ao gráfico de $f$ no ponto $B$ é paralela à recta $y=8x$, o seu declive é $8$, pelo que se tem de resolver a equação $f'(x)=8$."
+        },
+        {
+          "type": "math",
+          "tex": "f'(x)=2e^{2x}-\\operatorname{sen}x-4x"
+        },
+        {
+          "type": "paragraph",
+          "text": "Recorrendo à calculadora gráfica, representam-se os gráficos de $f'$ e da recta $y=8$ e determina-se a abcissa do seu ponto de intersecção em $\\left[0,\\dfrac{\\pi}{2}\\right]$:"
+        },
+        {
+          "type": "math",
+          "tex": "x\\approx0{,}91425"
+        },
+        {
+          "type": "paragraph",
+          "text": "Com arredondamento às centésimas, a abcissa do ponto $B$ é $0{,}91$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Equacionar o problema ($f'(x)=8$)",
+          "points": 5,
+          "detail": "Nota 1: se o examinando apenas identificar $8$ como o declive da recta tangente ao gráfico de $f$ no ponto $B$, a pontuação a atribuir nesta etapa é $3$ pontos.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Reproduzir o gráfico da função ou os gráficos das funções visualizados na calculadora",
+          "points": 6,
+          "detail": "Notas 2, 3, 4 e 5: desvalorizar 1 ponto se não apresentar o referencial, se o gráfico não respeitar o domínio de $f$ ou se resolver graficamente $f(x)=8$ em vez de $f'(x)=8$ (pontuação máxima 3 pontos nesta última situação); se determinar $f'$ analiticamente, distribuir 3 pontos por determinar $f'$ e 3 pontos por apresentar o(s) gráfico(s); se obtiver uma expressão incorrecta da derivada, considerar o gráfico correcto se estiver de acordo com a expressão obtida.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Determinar a abcissa do ponto pedido",
+          "points": 4,
+          "detail": "$x\\approx0{,}91$.",
+          "sourcePage": 9
+        }
+      ]
+    },
+    {
+      "id": "q5-1",
+      "number": "5.1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude $f$ quanto à existência de assimptotas verticais do seu gráfico."
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 9,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "parentNumber": "5.",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Em $x=2$, a função muda de expressão; como $f$ é contínua em $[0,+\\infty[\\setminus\\{2\\}$, as únicas assimptotas verticais possíveis teriam de ocorrer em $x=2$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para $x\\to2^-$:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to2^-}f(x)=\\lim_{x\\to2^-}\\dfrac{e^{2-x}-1}{x-2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Levantando a indeterminação, com $y=2-x$:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to2^-}\\dfrac{e^{2-x}-1}{-(2-x)}=\\lim_{y\\to0}\\dfrac{e^y-1}{-y}=-\\lim_{y\\to0}\\dfrac{e^y-1}{y}=-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Para $x\\to2^+$:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to2^+}f(x)=\\lim_{x\\to2^+}\\dfrac{x+1}{\\ln(x+1)}=\\dfrac{3}{\\ln3}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ambos os limites são finitos e, portanto, o gráfico de $f$ não tem assimptota vertical em $x=2$. Como $f$ é contínua em $[0,+\\infty[\\setminus\\{2\\}$, não existem outras assimptotas verticais."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\lim_{x\\to2^-}\\dfrac{e^{2-x}-1}{x-2}$",
+          "points": 1,
+          "detail": "Nota 1: se o examinando calcular, para além dos limites indicados, $\\lim_{x\\to+\\infty}f(x)$, a classificação deve ser desvalorizada em 2 pontos; se resultar uma classificação negativa, deve ser classificada com zero pontos.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Levantar a indeterminação",
+          "points": 6,
+          "detail": "Escrever $\\lim_{x\\to2^-}\\dfrac{e^{2-x}-1}{-(2-x)}$ (ou equivalente) — 2 pontos; escrever $\\lim_{x\\to2^-}\\dfrac{e^{2-x}-1}{-(2-x)}=\\lim_{y\\to0}\\dfrac{e^y-1}{-y}$ — 3 pontos; referir o limite notável $\\lim_{y\\to0}\\dfrac{e^y-1}{y}=1$ (ou equivalente) — 1 ponto. Nota 2: se o examinando referir que $x\\to2^-$ é equivalente a $2-x\\to0^-$ ou $2-x\\to0^+$, esta etapa deve ser considerada como cumprida.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Obter o valor de $\\lim_{x\\to2^-}f(x)$",
+          "points": 3,
+          "detail": "$-1$.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Calcular $\\lim_{x\\to2^+}f(x)$",
+          "points": 2,
+          "detail": "$\\dfrac{3}{\\ln3}$. Nota 3: se não calcular este limite, mas referir que $f$ é contínua à direita em $x=2$, a pontuação não deve ser desvalorizada.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Concluir que o gráfico de $f$ não tem assimptota vertical em $x=2$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r6",
+          "label": "Concluir que o gráfico de $f$ não admite outras assimptotas verticais por $f$ ser contínua em $[0,+\\infty[\\setminus\\{2\\}$",
+          "points": 2,
+          "sourcePage": 10
+        }
+      ]
+    },
+    {
+      "id": "q5-2",
+      "number": "5.2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Mostre, sem resolver a equação, que $f(x)=-3$ tem, pelo menos, uma solução em $\\left]0,\\dfrac{1}{2}\\right[$."
+        }
+      ],
+      "points": 10,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 10,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "parentNumber": "5.",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "A função $f$ é contínua em $\\left[0,\\dfrac{1}{2}\\right]$, pois é dada por um quociente de funções contínuas com denominador não nulo nesse intervalo. Tem-se"
+        },
+        {
+          "type": "math",
+          "tex": "f(0)=\\dfrac{e^2-1}{-2}=\\dfrac{1-e^2}{2}\\approx-3{,}19"
+        },
+        {
+          "type": "math",
+          "tex": "f\\left(\\dfrac{1}{2}\\right)=\\dfrac{e^{3/2}-1}{-\\frac{3}{2}}=\\dfrac{1-e^{3/2}}{\\frac{3}{2}}\\approx-2{,}32"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo $f(0)<-3<f\\left(\\dfrac{1}{2}\\right)$. Pelo teorema de Bolzano, existe pelo menos um $c\\in\\left]0,\\dfrac{1}{2}\\right[$ tal que $f(c)=-3$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O critério apresenta um 2.º processo equivalento, considerando $g(x)=f(x)+3$ e mostrando que $g(0)\\times g\\left(\\dfrac{1}{2}\\right)<0$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Referir que a função $f$ é contínua em $\\left[0,\\dfrac{1}{2}\\right]$",
+          "points": 2,
+          "detail": "Notas 1 e 2: se não referir a continuidade em $\\left[0,\\dfrac{1}{2}\\right]$ ou a referir noutro intervalo, a pontuação a atribuir nesta etapa é zero pontos.",
+          "sourcePage": 10
+        },
+        {
+          "id": "r2",
+          "label": "Calcular $f(0)$",
+          "points": 2,
+          "detail": "$\\approx-3{,}19$.",
+          "sourcePage": 10
+        },
+        {
+          "id": "r3",
+          "label": "Calcular $f\\left(\\dfrac{1}{2}\\right)$",
+          "points": 2,
+          "detail": "$\\approx-2{,}32$.",
+          "sourcePage": 10
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $f(0)<-3<f\\left(\\dfrac{1}{2}\\right)$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r5",
+          "label": "Concluir o pretendido",
+          "points": 2,
+          "detail": "Nota 3: se não referir que a conclusão resulta do teorema de Bolzano, a pontuação deve ser desvalorizada em 1 ponto.",
+          "sourcePage": 10
+        }
+      ]
+    },
+    {
+      "id": "q5-3",
+      "number": "5.3.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude $f$ quanto à monotonia em $]2,+\\infty[$."
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 11,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "parentNumber": "5.",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para $x>2$, $f(x)=\\dfrac{x+1}{\\ln(x+1)}$. Derivando, tem-se"
+        },
+        {
+          "type": "math",
+          "tex": "f'(x)=\\dfrac{(x+1)'\\ln(x+1)-(x+1)[\\ln(x+1)]'}{[\\ln(x+1)]^2}=\\dfrac{\\ln(x+1)-1}{[\\ln(x+1)]^2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Para $x\\in]2,+\\infty[$, tem-se $x+1>3>e$, pelo que $\\ln(x+1)>1$ e $f'(x)>0$. Além disso, $f'(x)$ não se anula nesse intervalo, pois o seu único zero seria $x=e-1\\approx1{,}72$, que não pertence a $]2,+\\infty[$. Logo, $f$ é crescente em $]2,+\\infty[$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O critério admite também a elaboração de um quadro de sinal, com distribuição de pontos equivalente."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $f'(x)=\\dfrac{(x+1)'\\ln(x+1)-(x+1)[\\ln(x+1)]'}{[\\ln(x+1)]^2}$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r2",
+          "label": "Determinar $[\\ln(x+1)]'$",
+          "points": 2,
+          "detail": "$\\dfrac{1}{x+1}$.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r3",
+          "label": "Obter $f'(x)$ se $x>2$",
+          "points": 2,
+          "detail": "$f'(x)=\\dfrac{\\ln(x+1)-1}{[\\ln(x+1)]^2}$.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r4",
+          "label": "Concluir que $e-1$ não pertence a $]2,+\\infty[$ (ou equivalente)",
+          "points": 3,
+          "sourcePage": 11
+        },
+        {
+          "id": "r5",
+          "label": "Referir que o intervalo considerado é um intervalo aberto",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r6",
+          "label": "Concluir que $f'$ não se anula em $]2,+\\infty[$",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r7",
+          "label": "Concluir que $f$ é crescente em $]2,+\\infty[$",
+          "points": 2,
+          "detail": "Nota: se recorrer a um quadro, distribuir a pontuação equivalente pelas etapas de preenchimento da primeira linha, indicação do sinal, relação com a monotonia e conclusão.",
+          "sourcePage": 11
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "number": "6.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Para $a$, $b$ e $n$, números reais positivos, considere a função $f$, de domínio $\\mathbb{R}$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "f(x)=a\\cos(nx)+b\\operatorname{sen}(nx)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja $f''$ a segunda derivada da função $f$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mostre que $f''(x)+n^2f(x)=0$, para qualquer número real $x$."
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 11,
+        "examDocumentId": "mat-a-635-2011-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2011-f2-criteria"
+      },
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Derivando $f$, obtém-se"
+        },
+        {
+          "type": "math",
+          "tex": "f'(x)=-an\\operatorname{sen}(nx)+bn\\cos(nx)"
+        },
+        {
+          "type": "paragraph",
+          "text": "e, derivando novamente,"
+        },
+        {
+          "type": "math",
+          "tex": "f''(x)=-an^2\\cos(nx)-bn^2\\operatorname{sen}(nx)=-n^2\\left(a\\cos(nx)+b\\operatorname{sen}(nx)\\right)=-n^2f(x)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo"
+        },
+        {
+          "type": "math",
+          "tex": "f''(x)+n^2f(x)=-n^2f(x)+n^2f(x)=0"
+        },
+        {
+          "type": "paragraph",
+          "text": "para qualquer número real $x$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $(a\\cos(nx))'$",
+          "points": 3,
+          "detail": "$-an\\operatorname{sen}(nx)$.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r2",
+          "label": "Determinar $(b\\operatorname{sen}(nx))'$",
+          "points": 3,
+          "detail": "$bn\\cos(nx)$.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $f'$",
+          "points": 1,
+          "detail": "$f'(x)=-an\\operatorname{sen}(nx)+bn\\cos(nx)$.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $f''$",
+          "points": 3,
+          "detail": "$f''(x)=-n^2(a\\cos(nx)+b\\operatorname{sen}(nx))$. Nota: se o examinando escrever $f''(x)=-n^2(a\\cos(nx)+b\\operatorname{sen}(nx))$, a pontuação a atribuir nesta etapa não deve ser desvalorizada.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r5",
+          "label": "Calcular $n^2f(x)$",
+          "points": 3,
+          "detail": "$n^2(a\\cos(nx)+b\\operatorname{sen}(nx))$.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r6",
+          "label": "Concluir o pretendido",
+          "points": 2,
+          "sourcePage": 11
+        }
+      ]
+    }
+  ],
+  "content": {
+    "status": "validated",
+    "revision": 1,
+    "updatedAt": "2026-12-22T00:00:00.000Z"
+  }
+}

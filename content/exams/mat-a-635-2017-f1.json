@@ -1,0 +1,2302 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-a-635-2017-f1",
+  "slug": "mat-a-635-2017-f1",
+  "title": "Matemática A · Prova 635 · 1.ª Fase 2017",
+  "subtitle": "Exame Final Nacional do Ensino Secundário",
+  "subject": {
+    "name": "Matemática A",
+    "code": "635",
+    "shortName": "Matemática A",
+    "slug": "matematica-a"
+  },
+  "examCode": "635",
+  "year": 2017,
+  "phase": "first",
+  "phaseLabel": "1.ª Fase",
+  "version": "1",
+  "durationMinutes": 150,
+  "toleranceMinutes": 30,
+  "totalPoints": 200,
+  "summary": "Prova completa de Matemática A (635), 1.ª fase de 2017: Grupo I com 8 itens de escolha múltipla (40 pontos) e Grupo II com itens de construção (160 pontos), todos obrigatórios.",
+  "topics": [
+    "combinatoria",
+    "funcoes",
+    "geometria",
+    "complexos",
+    "sucessoes",
+    "trigonometria"
+  ],
+  "documents": [
+    {
+      "id": "mat-a-635-2017-f1-exam",
+      "role": "exam",
+      "title": "Exame Final Nacional de Matemática A, Prova 635, 1.ª Fase, 2017 · Enunciado",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2017/Matem%C3%A1tica%20A%20-%20635/1-f/EX-MatA635-F1-2017-V1.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2017/Matem%C3%A1tica%20A%20-%20635/1-f/EX-MatA635-F1-2017-V1.pdf",
+      "fetchedAt": "2026-12-22T15:54:30.874Z",
+      "sha256": "2ad448774cc2c15649b37c25931168256e0dfef876e305c2aa79799e79876fb5",
+      "pageCount": 16,
+      "version": "VD"
+    },
+    {
+      "id": "mat-a-635-2017-f1-criteria",
+      "role": "criteria",
+      "title": "Critérios de Classificação · Matemática A 635, 1.ª Fase, 2017",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2017/Matem%C3%A1tica%20A%20-%20635/1-f/EX-MatA635-F1-2017-CC-VD.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2017/Matem%C3%A1tica%20A%20-%20635/1-f/EX-MatA635-F1-2017-CC-VD.pdf",
+      "fetchedAt": "2026-12-22T15:54:31.151Z",
+      "sha256": "52bc1bfe7966c0fe3d7f9563254eb526d48bd4939f5ab07a503ae44aa1772fdb",
+      "pageCount": 12,
+      "version": "VD"
+    }
+  ],
+  "scoring": {
+    "sections": [
+      {
+        "id": "grupo-i",
+        "label": "Grupo I",
+        "slots": [
+          {
+            "id": "s-mc-1",
+            "label": "1.",
+            "questionIds": [
+              "q-mc-1"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-2",
+            "label": "2.",
+            "questionIds": [
+              "q-mc-2"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-3",
+            "label": "3.",
+            "questionIds": [
+              "q-mc-3"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-4",
+            "label": "4.",
+            "questionIds": [
+              "q-mc-4"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-5",
+            "label": "5.",
+            "questionIds": [
+              "q-mc-5"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-6",
+            "label": "6.",
+            "questionIds": [
+              "q-mc-6"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-7",
+            "label": "7.",
+            "questionIds": [
+              "q-mc-7"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-8",
+            "label": "8.",
+            "questionIds": [
+              "q-mc-8"
+            ],
+            "points": 5
+          }
+        ],
+        "subtotal": 40
+      },
+      {
+        "id": "grupo-ii",
+        "label": "Grupo II",
+        "slots": [
+          {
+            "id": "s-1",
+            "label": "1.",
+            "questionIds": [
+              "q1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-2-1",
+            "label": "2.1.",
+            "questionIds": [
+              "q2-1"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-2-2",
+            "label": "2.2.",
+            "questionIds": [
+              "q2-2"
+            ],
+            "points": 10
+          },
+          {
+            "id": "s-2-3",
+            "label": "2.3.",
+            "questionIds": [
+              "q2-3"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-2-4",
+            "label": "2.4.",
+            "questionIds": [
+              "q2-4"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-3",
+            "label": "3.",
+            "questionIds": [
+              "q3"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-4-1",
+            "label": "4.1.",
+            "questionIds": [
+              "q4-1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-4-2",
+            "label": "4.2.",
+            "questionIds": [
+              "q4-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-5-1",
+            "label": "5.1.",
+            "questionIds": [
+              "q5-1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-5-2",
+            "label": "5.2.",
+            "questionIds": [
+              "q5-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-5-3",
+            "label": "5.3.",
+            "questionIds": [
+              "q5-3"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-6",
+            "label": "6.",
+            "questionIds": [
+              "q6"
+            ],
+            "points": 10
+          }
+        ],
+        "subtotal": 160
+      }
+    ],
+    "totalPoints": 200
+  },
+  "groups": [
+    {
+      "id": "g-mc-1",
+      "label": "Item 1",
+      "context": [],
+      "questionIds": [
+        "q-mc-1"
+      ],
+      "sourcePages": [
+        4
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-mc-2",
+      "label": "Item 2",
+      "context": [],
+      "questionIds": [
+        "q-mc-2"
+      ],
+      "sourcePages": [
+        4
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-mc-3",
+      "label": "Item 3",
+      "context": [],
+      "questionIds": [
+        "q-mc-3"
+      ],
+      "sourcePages": [
+        4
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-mc-4",
+      "label": "Item 4",
+      "context": [],
+      "questionIds": [
+        "q-mc-4"
+      ],
+      "sourcePages": [
+        5
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-mc-5",
+      "label": "Item 5",
+      "context": [],
+      "questionIds": [
+        "q-mc-5"
+      ],
+      "sourcePages": [
+        5
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-mc-6",
+      "label": "Item 6",
+      "context": [],
+      "questionIds": [
+        "q-mc-6"
+      ],
+      "sourcePages": [
+        5
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-mc-7",
+      "label": "Item 7",
+      "context": [],
+      "questionIds": [
+        "q-mc-7"
+      ],
+      "sourcePages": [
+        5
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-mc-8",
+      "label": "Item 8",
+      "context": [],
+      "questionIds": [
+        "q-mc-8"
+      ],
+      "sourcePages": [
+        6
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-1",
+      "label": "Item 1",
+      "context": [],
+      "questionIds": [
+        "q1"
+      ],
+      "sourcePages": [
+        7
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-2",
+      "label": "Item 2",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 2, está representado, num referencial o.n. $Oxyz$, o prisma quadrangular regular $[OPQRSTUV]$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2017-f1-figura-2.webp",
+          "alt": "Prisma quadrangular regular [OPQRSTUV] em referencial o.n. Oxyz, com a face [OPQR] contida no plano xOy, o vértice Q no eixo Oy e o vértice T no eixo Oz.",
+          "caption": "Figura 2",
+          "sourcePage": 7
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "a face $[OPQR]$ está contida no plano $xOy$;",
+            "o vértice $Q$ pertence ao eixo $Oy$ e o vértice $T$ pertence ao eixo $Oz$;",
+            "o plano $STU$ tem equação $z=3$."
+          ]
+        }
+      ],
+      "questionIds": [
+        "q2-1",
+        "q2-2",
+        "q2-3",
+        "q2-4"
+      ],
+      "sourcePages": [
+        7
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-3",
+      "label": "Item 3",
+      "context": [],
+      "questionIds": [
+        "q3"
+      ],
+      "sourcePages": [
+        8
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-4",
+      "label": "Item 4",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 3, está representada uma secção de uma ponte pedonal que liga as duas margens de um rio."
+        },
+        {
+          "type": "paragraph",
+          "text": "A ponte, representada pelo arco $PQ$, está suportada por duas paredes, representadas pelos segmentos de reta $[OP]$ e $[RQ]$. A distância entre as duas paredes é $7$ metros."
+        },
+        {
+          "type": "paragraph",
+          "text": "O segmento de reta $[OR]$ representa a superfície da água do rio."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2017-f1-figura-3.webp",
+          "alt": "Secção de uma ponte pedonal sobre um rio: arco PQ entre as paredes verticais [OP] e [RQ], superfície da água representada por [OR], distância de 7 m entre as paredes e altura f(x) assinalada para uma abcissa x.",
+          "caption": "Figura 3",
+          "sourcePage": 8
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere a reta $OR$ como um eixo orientado da esquerda para a direita, com origem no ponto $O$ e em que uma unidade corresponde a $1$ metro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para cada ponto situado entre $O$ e $R$, de abcissa $x$, a distância na vertical, medida em metros, desse ponto ao arco $PQ$ é dada por"
+        },
+        {
+          "type": "math",
+          "tex": "f(x)=9-2{,}5\\left(e^{1-0{,}2x}+e^{0{,}2x-1}\\right),\\quad x\\in[0,7]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 4.1. e 4.2. recorrendo a métodos analíticos; utilize a calculadora apenas para efetuar eventuais cálculos numéricos."
+        }
+      ],
+      "questionIds": [
+        "q4-1",
+        "q4-2"
+      ],
+      "sourcePages": [
+        8
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-5",
+      "label": "Item 5",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $g$ a função, de domínio $\\mathbb{R}$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "g(x)=\\begin{cases}\\dfrac{1-x^2}{1-e^{x-1}} & \\text{se } x<1,\\\\ 2 & \\text{se } x=1,\\\\ 3+\\dfrac{\\operatorname{sen}(x-1)}{1-x} & \\text{se } x>1.\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 5.1. e 5.2. recorrendo a métodos analíticos, sem utilizar a calculadora."
+        }
+      ],
+      "questionIds": [
+        "q5-1",
+        "q5-2",
+        "q5-3"
+      ],
+      "sourcePages": [
+        9
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    },
+    {
+      "id": "g-6",
+      "label": "Item 6",
+      "context": [],
+      "questionIds": [
+        "q6"
+      ],
+      "sourcePages": [
+        10
+      ],
+      "sourceDocumentIds": [
+        "mat-a-635-2017-f1-exam"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-mc-1",
+      "number": "1.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere todos os números naturais de quatro algarismos que se podem formar com os algarismos de $1$ a $9$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Destes números, quantos são múltiplos de $5$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$729$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1458$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$3645$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$6561$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (A)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "Como não é usado o algarismo $0$, um múltiplo de $5$ formado por quatro algarismos de $1$ a $9$ tem de terminar em $5$; os três primeiros algarismos têm $9$ escolhas cada, logo existem $9^3=729$ números. Opção A."
+      }
+    },
+    {
+      "id": "q-mc-2",
+      "number": "2.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Uma turma é constituída por rapazes e por raparigas, num total de $20$ alunos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$\\dfrac{1}{4}$ dos rapazes tem olhos verdes;",
+            "escolhido, ao acaso, um aluno da turma, a probabilidade de ele ser rapaz e de ter olhos verdes é $\\dfrac{1}{10}$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Quantos rapazes tem a turma?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$4$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$8$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$12$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$16$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "Sendo $r$ o número de rapazes, $\\dfrac14$ deles tem olhos verdes, pelo que $\\dfrac{r/4}{20}=\\dfrac{1}{10}$, ou seja, $\\dfrac{r}{80}=\\dfrac{1}{10}$ e $r=8$. Opção B."
+      }
+    },
+    {
+      "id": "q-mc-3",
+      "number": "3.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 1, está representada, num referencial o.n. $xOy$, parte do gráfico de uma função polinomial $f$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2017-f1-figura-1.webp",
+          "alt": "Gráfico de uma função polinomial f num referencial o.n. xOy, com um máximo no segundo quadrante, um mínimo no primeiro quadrante e o eixo Oy a intersetar a curva entre esses extremos.",
+          "caption": "Figura 1",
+          "sourcePage": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que o único ponto de inflexão do gráfico de $f$ tem abcissa $0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja $f''$ a segunda derivada da função $f$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das afirmações seguintes é verdadeira?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$f''(1)+f''(2)<0$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$f''(-2)+f''(-1)>0$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$f''(-1)\\times f''(-2)<0$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$f''(1)\\times f''(2)>0$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 4,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "Como o único ponto de inflexão tem abcissa $0$, a segunda derivada $f''$ não muda de sinal em $]0,+\\infty[$; logo $f''(1)$ e $f''(2)$ têm o mesmo sinal e $f''(1)\\times f''(2)>0$. Opção D."
+      }
+    },
+    {
+      "id": "q-mc-4",
+      "number": "4.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Sejam $f$ e $g$ duas funções de domínio $\\mathbb{R}^{+}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que a reta de equação $y=-x$ é assíntota oblíqua do gráfico de $f$ e do gráfico de $g$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{f(x)\\times g(x)}{x}$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$+\\infty$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-1$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-\\infty$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (A)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "Se $y=-x$ é assíntota oblíqua de $f$ e de $g$, então $\\dfrac{f(x)}{x}\\to-1$ e $\\dfrac{g(x)}{x}\\to-1$; assim, $\\dfrac{f(x)g(x)}{x}=x\\cdot\\dfrac{f(x)}{x}\\cdot\\dfrac{g(x)}{x}\\to+\\infty$. Opção A."
+      }
+    },
+    {
+      "id": "q-mc-5",
+      "number": "5.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ a função, de domínio $A$ e contradomínio $]-1,+\\infty[$, definida por $f(x)=\\operatorname{tg}x$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual dos conjuntos seguintes pode ser o conjunto $A$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\left]-\\dfrac{\\pi}{4},\\dfrac{\\pi}{4}\\right[$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\left]\\dfrac{3\\pi}{4},\\dfrac{3\\pi}{2}\\right[$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\left]\\dfrac{\\pi}{2},\\dfrac{3\\pi}{4}\\right[$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\left]\\dfrac{5\\pi}{4},\\dfrac{3\\pi}{2}\\right[$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "trigonometria",
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "Em $\\left]\\dfrac{3\\pi}{4},\\dfrac{3\\pi}{2}\\right[$, a função $\\operatorname{tg}x$ é contínua e crescente, com $\\operatorname{tg}\\dfrac{3\\pi}{4}=-1$ e $\\operatorname{tg}x\\to+\\infty$ quando $x\\to\\dfrac{3\\pi}{2}^{-}$; logo o contradomínio é $]-1,+\\infty[$. Opção B."
+      }
+    },
+    {
+      "id": "q-mc-6",
+      "number": "6.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere, num referencial o.n. $xOy$, uma reta $r$ de inclinação $\\alpha$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que $\\cos\\alpha=-\\dfrac{1}{\\sqrt{5}}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual pode ser a equação reduzida da reta $r$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$y=-5x$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$y=4x$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$y=-2x$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$y=3x$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "trigonometria",
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 45,
+        "explanation": "Como $\\alpha\\in[0,\\pi[$ e $\\cos\\alpha=-\\dfrac{1}{\\sqrt{5}}<0$, tem-se $\\operatorname{sen}\\alpha=\\dfrac{2}{\\sqrt{5}}$ e o declive é $\\operatorname{tg}\\alpha=-2$; logo uma equação reduzida possível é $y=-2x$. Opção C."
+      }
+    },
+    {
+      "id": "q-mc-7",
+      "number": "7.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere em $\\mathbb{C}$, conjunto dos números complexos, a condição"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{5\\pi}{4}\\le\\arg(z)\\le\\dfrac{7\\pi}{4}\\ \\land\\ \\operatorname{Im}(z)\\ge-1"
+        },
+        {
+          "type": "paragraph",
+          "text": "No plano complexo, esta condição define uma região."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é a área dessa região?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{\\sqrt{2}}{2}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{2}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\sqrt{2}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$1$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 5,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 50,
+        "explanation": "O sector definido por $\\dfrac{5\\pi}{4}\\le\\arg(z)\\le\\dfrac{7\\pi}{4}$ tem abertura $\\dfrac{\\pi}{2}$ em torno do semieixo imaginário negativo e, juntamente com $\\operatorname{Im}(z)\\ge-1$, forma o triângulo de vértices $(0,0)$, $(-1,-1)$ e $(1,-1)$, de área $\\dfrac{2\\times1}{2}=1$. Opção D."
+      }
+    },
+    {
+      "id": "q-mc-8",
+      "number": "8.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $(u_n)$ a sucessão definida por"
+        },
+        {
+          "type": "math",
+          "tex": "u_n=\\begin{cases}n & \\text{se } n\\le20,\\\\ (-1)^n & \\text{se } n>20.\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das afirmações seguintes é verdadeira?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "A sucessão $(u_n)$ é monótona crescente."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "A sucessão $(u_n)$ é monótona decrescente."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "A sucessão $(u_n)$ é limitada."
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "A sucessão $(u_n)$ é um infinitamente grande."
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 6,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 30,
+        "explanation": "Para $n\\le20$, $u_n=n$ toma valores entre $1$ e $20$; para $n>20$, $u_n=(-1)^n$ só toma os valores $-1$ e $1$. Logo $(u_n)$ é limitada, mas não é monótona nem infinitamente grande. Opção C."
+      }
+    },
+    {
+      "id": "q1",
+      "number": "1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Em $\\mathbb{C}$, conjunto dos números complexos, sejam"
+        },
+        {
+          "type": "math",
+          "tex": "z_1=\\dfrac{1-3i^{19}}{1+i}\\qquad\\text{e}\\qquad z_2=-3k\\operatorname{cis}\\left(\\dfrac{3\\pi}{2}\\right),\\ \\text{com } k\\in\\mathbb{R}^{+}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que, no plano complexo, a distância entre a imagem geométrica de $z_1$ e a imagem geométrica de $z_2$ é igual a $\\sqrt{5}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $k$?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva este item sem recorrer à calculadora."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Como $i^{19}=i^{16+3}=i^3=-i$, tem-se $1-3i^{19}=1+3i$. Assim,"
+        },
+        {
+          "type": "math",
+          "tex": "z_1=\\dfrac{1+3i}{1+i}=\\dfrac{(1+3i)(1-i)}{(1+i)(1-i)}=\\dfrac{4+2i}{2}=2+i"
+        },
+        {
+          "type": "paragraph",
+          "text": "Por outro lado, $\\operatorname{cis}\\left(\\dfrac{3\\pi}{2}\\right)=-i$, pelo que $z_2=-3k(-i)=3ki$."
+        },
+        {
+          "type": "math",
+          "tex": "|z_1-z_2|=\\left|2+i-3ki\\right|=\\sqrt{4+(1-3k)^2}=\\sqrt{5}"
+        },
+        {
+          "type": "math",
+          "tex": "4+(1-3k)^2=5\\iff(1-3k)^2=1\\iff 1-3k=\\pm1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $k\\in\\mathbb{R}^{+}$, conclui-se que $k=\\dfrac{2}{3}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Os critérios oficiais admitem ainda, na escrita de $z_2$ na forma algébrica, o processo alternativo $\\operatorname{cis}\\left(\\dfrac{5\\pi}{2}\\right)$: $-3k\\operatorname{cis}\\left(\\dfrac{3\\pi}{2}\\right)=3k\\operatorname{cis}\\left(\\dfrac{5\\pi}{2}\\right)$ e, portanto, $z_2=3ki$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $1-3i^{19}=1+3i$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\dfrac{1+3i}{1+i}=\\dfrac{(1+3i)(1-i)}{(1+i)(1-i)}$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Obter $z_1$ na forma algébrica",
+          "points": 3,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $\\operatorname{cis}\\left(\\dfrac{3\\pi}{2}\\right)=-i$",
+          "points": 1,
+          "detail": "Processo alternativo: escrever $-3k\\operatorname{cis}\\left(\\dfrac{3\\pi}{2}\\right)=3k\\operatorname{cis}\\left(\\dfrac{5\\pi}{2}\\right)$.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r5",
+          "label": "Obter $z_2=3ki$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r6",
+          "label": "Obter a condição $4+(1-3k)^2=5$ (ou equivalente)",
+          "points": 5,
+          "sourcePage": 5
+        },
+        {
+          "id": "r7",
+          "label": "Obter o valor de $k$ ($\\dfrac{2}{3}$)",
+          "points": 3,
+          "sourcePage": 5
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q2-1",
+      "number": "2.1.",
+      "parentNumber": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $T'$ o simétrico do ponto $T$, relativamente à origem do referencial."
+        },
+        {
+          "type": "paragraph",
+          "text": "Escreva uma equação da superfície esférica de diâmetro $[TT']$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O ponto $T$ pertence ao eixo $Oz$ e ao plano $STU$, de equação $z=3$, pelo que $T=(0,0,3)$. O seu simétrico relativamente à origem é $T'=(0,0,-3)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O centro da superfície esférica de diâmetro $[TT']$ é o ponto médio de $[TT']$, isto é, a origem do referencial, e o raio é $3$."
+        },
+        {
+          "type": "math",
+          "tex": "x^2+y^2+z^2=9"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota oficial: se for apresentada apenas a condição $x^2+y^2+z^2=9$ (ou equivalente), a classificação a atribuir à resposta é $5$ pontos."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Reconhecer que o ponto $T$ tem cota igual a $3$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Concluir que o centro da superfície esférica é a origem do referencial",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Concluir que o raio da superfície esférica é $3$",
+          "points": 1,
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Escrever a equação pedida ($x^2+y^2+z^2=9$ ou equivalente)",
+          "points": 2,
+          "detail": "Nota oficial: se for apresentada apenas a condição $x^2+y^2+z^2=9$ (ou equivalente), a classificação a atribuir à resposta é $5$ pontos.",
+          "sourcePage": 5
+        }
+      ],
+      "points": 5,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q2-2",
+      "number": "2.2.",
+      "parentNumber": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine o valor do produto escalar $\\overrightarrow{UP}\\cdot\\overrightarrow{RS}$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "1.º processo: os segmentos $[UP]$ e $[RS]$ são arestas laterais do prisma, pelo que $\\|\\overrightarrow{UP}\\|=\\|\\overrightarrow{RS}\\|=3$. Além disso, os vetores $\\overrightarrow{UP}$ e $\\overrightarrow{RS}$ têm sentidos opostos, pelo que $\\cos\\left(\\widehat{\\overrightarrow{UP},\\overrightarrow{RS}}\\right)=-1$."
+        },
+        {
+          "type": "math",
+          "tex": "\\overrightarrow{UP}\\cdot\\overrightarrow{RS}=\\|\\overrightarrow{UP}\\|\\,\\|\\overrightarrow{RS}\\|\\cos\\left(\\widehat{\\overrightarrow{UP},\\overrightarrow{RS}}\\right)=3\\times3\\times(-1)=-9"
+        },
+        {
+          "type": "paragraph",
+          "text": "2.º processo: $\\overrightarrow{UP}=(0,0,-3)$ e $\\overrightarrow{RS}=(0,0,3)$, pelo que $\\overrightarrow{UP}\\cdot\\overrightarrow{RS}=0\\times0+0\\times0+(-3)\\times3=-9$. Nota oficial: se a resposta se limitar à escrita de $\\overrightarrow{UP}\\cdot\\overrightarrow{RS}=-3\\times3=-9$, a classificação a atribuir é $10$ pontos."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\|\\overrightarrow{UP}\\|=\\|\\overrightarrow{RS}\\|=3$",
+          "points": 3,
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\cos\\left(\\widehat{\\overrightarrow{UP},\\overrightarrow{RS}}\\right)=-1$",
+          "points": 5,
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Obter o valor de $\\overrightarrow{UP}\\cdot\\overrightarrow{RS}$ ($-9$)",
+          "points": 2,
+          "detail": "Nota oficial: se a resposta se limitar à escrita de $\\overrightarrow{UP}\\cdot\\overrightarrow{RS}=-3\\times3=-9$, a classificação a atribuir é $10$ pontos.",
+          "sourcePage": 6
+        }
+      ],
+      "points": 10,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q2-3",
+      "number": "2.3.",
+      "parentNumber": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Uma equação do plano $PQV$ é $x+y=2$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine uma condição cartesiana que defina a reta $TQ$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O ponto $T$, pertencente ao eixo $Oz$ e ao plano $STU$ de equação $z=3$, tem coordenadas $T=(0,0,3)$. O ponto $Q$ pertence ao eixo $Oy$ e ao plano $PQV$, de equação $x+y=2$, pelo que $Q=(0,2,0)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Um vetor diretor da reta $TQ$ é"
+        },
+        {
+          "type": "math",
+          "tex": "\\overrightarrow{TQ}=Q-T=(0,2,-3)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, uma condição cartesiana da reta $TQ$ é"
+        },
+        {
+          "type": "math",
+          "tex": "x=0\\land\\dfrac{y}{2}=\\dfrac{z-3}{-3}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nota oficial: se uma das duas etapas relativas às equações $x=0$ e $\\dfrac{y}{2}=\\dfrac{z-3}{-3}$ tiver sido pontuada com $0$ pontos, a pontuação a atribuir na escrita da condição cartesiana é $0$ pontos."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever as coordenadas do ponto $T$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Obter as coordenadas do ponto $Q$",
+          "points": 4,
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Determinar as coordenadas de um vetor diretor da reta $TQ$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $x=0$",
+          "points": 3,
+          "sourcePage": 6
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $\\dfrac{y}{2}=\\dfrac{z-3}{-3}$",
+          "points": 3,
+          "sourcePage": 6
+        },
+        {
+          "id": "r6",
+          "label": "Escrever uma condição cartesiana da reta $TQ$ ($x=0\\land\\dfrac{y}{2}=\\dfrac{z-3}{-3}$ ou equivalente)",
+          "points": 1,
+          "detail": "Nota oficial: se uma das duas etapas imediatamente anteriores a esta tiver sido pontuada com $0$ pontos, a pontuação a atribuir nesta etapa é $0$ pontos.",
+          "sourcePage": 6
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q2-4",
+      "number": "2.4.",
+      "parentNumber": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Escolhem-se, ao acaso, três vértices do prisma."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine a probabilidade de o plano definido por esses três vértices ser perpendicular ao plano $xOy$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado na forma de fração irredutível."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "1.º processo: o número de casos possíveis é ${}^{8}C_{3}$. Os casos favoráveis correspondem às escolhas de três vértices contidas num dos $6$ planos verticais que passam por vértices do prisma (os $4$ planos das faces laterais e os $2$ planos definidos por arestas laterais opostas), pelo que são $6\\times{}^{4}C_{3}$."
+        },
+        {
+          "type": "math",
+          "tex": "P=\\dfrac{6\\times{}^{4}C_{3}}{{}^{8}C_{3}}=\\dfrac{6\\times4}{56}=\\dfrac{3}{7}"
+        },
+        {
+          "type": "paragraph",
+          "text": "2.º processo: usar ${}^{8}A_{3}$ como número de casos possíveis e $6\\times{}^{4}A_{3}$ como número de casos favoráveis, obtendo-se igualmente $\\dfrac{3}{7}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Apresentar o número de casos possíveis: ${}^{8}C_{3}$",
+          "points": 6,
+          "detail": "Nota 1: se a expressão apresentada não for equivalente a ${}^{8}C_{3}$ (1.º processo de resolução) ou a ${}^{8}A_{3}$ (2.º processo de resolução), a pontuação a atribuir nesta etapa é $0$ pontos.",
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Apresentar o número de casos favoráveis: $6\\times{}^{4}C_{3}$",
+          "points": 8,
+          "detail": "Nota 2: se a expressão apresentada for ${}^{4}C_{3}$, a pontuação a atribuir nesta etapa é $1$ ponto. Caso a expressão apresentada seja do tipo $k\\,{}^{4}C_{3}$, com $k\\in\\{2,3,4,5\\}$, a pontuação a atribuir nesta etapa é $3$ pontos. Caso a expressão apresentada seja incorreta e diferente das expressões referidas, a pontuação a atribuir nesta etapa é $0$ pontos. Nota 3: no 2.º processo, os mesmos critérios aplicam-se com ${}^{4}A_{3}$.",
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Obter a probabilidade pedida ($\\dfrac{3}{7}$)",
+          "points": 1,
+          "detail": "Nota 4: se as etapas relativas ao número de casos possíveis e ao número de casos favoráveis tiverem sido pontuadas com $0$ pontos, a pontuação a atribuir nesta etapa é $0$ pontos. Caso o valor obtido não pertença ao intervalo $[0,1]$, a pontuação a atribuir nesta etapa também é $0$ pontos.",
+          "sourcePage": 6
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "combinatoria",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q3",
+      "number": "3.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Um saco contém $n$ bolas indistinguíveis ao tato, numeradas de $1$ a $n$ (com $n$ par e superior a $6$)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retira-se, ao acaso, uma bola do saco."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sejam $A$ e $B$ os acontecimentos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$A$: «o número da bola retirada é menor ou igual a $6$»",
+            "$B$: «o número da bola retirada é par»"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Escreva o significado de $P(\\overline{A}\\cup B)$ no contexto da situação descrita e determine uma expressão, em função de $n$, que dê esta probabilidade."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente a expressão na forma de uma fração."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "$P(\\overline{A}\\cup B)$ é a probabilidade de o número da bola retirada ser maior do que $6$ ou ser par."
+        },
+        {
+          "type": "paragraph",
+          "text": "1.º processo: usando o acontecimento complementar,"
+        },
+        {
+          "type": "math",
+          "tex": "P(\\overline{A}\\cup B)=1-P(A\\cap\\overline{B})"
+        },
+        {
+          "type": "paragraph",
+          "text": "O acontecimento $A\\cap\\overline{B}$ corresponde a retirar uma bola com número ímpar menor ou igual a $6$, isto é, $1$, $3$ ou $5$, pelo que $P(A\\cap\\overline{B})=\\dfrac{3}{n}$. Logo"
+        },
+        {
+          "type": "math",
+          "tex": "P(\\overline{A}\\cup B)=1-\\dfrac{3}{n}=\\dfrac{n-3}{n}"
+        },
+        {
+          "type": "paragraph",
+          "text": "2.º processo: $P(\\overline{A})=\\dfrac{n-6}{n}$, $P(B)=\\dfrac{1}{2}$ e $P(\\overline{A}\\cap B)=\\dfrac{n-6}{2n}$, pelo que $P(\\overline{A}\\cup B)=\\dfrac{n-6}{n}+\\dfrac{1}{2}-\\dfrac{n-6}{2n}=\\dfrac{n-3}{n}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "3.º processo: casos possíveis $n$ e casos favoráveis $n-3$, obtendo-se $\\dfrac{n-3}{n}$. Nota oficial: se for apresentada apenas a expressão $n-3$, sem qualquer justificação, a pontuação a atribuir nessa etapa é $5$ pontos."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever o significado de $P(\\overline{A}\\cup B)$ no contexto da situação descrita (É a probabilidade de o número da bola retirada ser maior do que $6$ ou ser par.)",
+          "points": 5,
+          "sourcePage": 7
+        },
+        {
+          "id": "r2",
+          "label": "Referir que $P(\\overline{A}\\cup B)=1-P(A\\cap\\overline{B})$",
+          "points": 4,
+          "detail": "Etapas do 1.º processo indicado nos critérios oficiais.",
+          "sourcePage": 7
+        },
+        {
+          "id": "r3",
+          "label": "Determinar $P(A\\cap\\overline{B})$, em função de $n$ ($\\dfrac{3}{n}$)",
+          "points": 5,
+          "sourcePage": 7
+        },
+        {
+          "id": "r4",
+          "label": "Obter $P(\\overline{A}\\cup B)=\\dfrac{n-3}{n}$",
+          "points": 1,
+          "detail": "A expressão pedida pode ser obtida por, pelo menos, três processos; os critérios oficiais aceitam processos equivalentes.",
+          "sourcePage": 7
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 7,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q4-1",
+      "number": "4.1.",
+      "parentNumber": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $S$ o ponto pertencente ao segmento de reta $[OR]$ cuja abcissa $x$ verifica a equação"
+        },
+        {
+          "type": "math",
+          "tex": "\\sqrt{(f(0))^2+x^2}=2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva esta equação, apresentando a solução arredondada às décimas, e interprete essa solução no contexto da situação descrita."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se, em cálculos intermédios, proceder a arredondamentos, conserve, no mínimo, duas casas decimais."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Elevando ambos os membros ao quadrado,"
+        },
+        {
+          "type": "math",
+          "tex": "\\sqrt{(f(0))^2+x^2}=2\\iff(f(0))^2+x^2=4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tem-se $f(0)=9-2{,}5\\left(e^{1}+e^{-1}\\right)\\approx1{,}28$ (conservando, no mínimo, duas casas decimais nos cálculos intermédios). Assim,"
+        },
+        {
+          "type": "math",
+          "tex": "x^2=4-(f(0))^2\\approx4-1{,}65=2{,}35,\\quad x\\approx1{,}5"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na secção representada, $1{,}5$ é a abcissa do ponto da superfície da água do rio que dista dois metros do ponto $P$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\sqrt{(f(0))^2+x^2}=2\\Leftrightarrow(f(0))^2+x^2=4$",
+          "points": 3,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Determinar $f(0)$",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Obter a solução da equação, arredondada às décimas ($1{,}5$)",
+          "points": 5,
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Interpretar a solução no contexto da situação descrita (Na secção representada, $1{,}5$ é a abcissa do ponto da superfície da água do rio que dista dois metros do ponto $P$.)",
+          "points": 5,
+          "sourcePage": 8
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q4-2",
+      "number": "4.2.",
+      "parentNumber": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "O clube náutico de uma povoação situada numa das margens do rio possui um barco à vela. Admita que, sempre que esse barco navega no rio, a distância do ponto mais alto do mastro à superfície da água é $6$ metros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Será que esse barco, navegando no rio, pode passar por baixo da ponte?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Justifique a sua resposta."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "1.º processo: derivando $f$, obtém-se"
+        },
+        {
+          "type": "math",
+          "tex": "f'(x)=-2{,}5\\left(-0{,}2e^{1-0{,}2x}+0{,}2e^{0{,}2x-1}\\right)=\\dfrac{e^{1-0{,}2x}-e^{0{,}2x-1}}{2}=\\sinh(1-0{,}2x)"
+        },
+        {
+          "type": "math",
+          "tex": "f'(x)=0\\iff1-0{,}2x=0\\iff x=5"
+        },
+        {
+          "type": "paragraph",
+          "text": "Para $x<5$, $f'(x)>0$ e $f$ é crescente; para $x>5$, $f'(x)<0$ e $f$ é decrescente. Logo $f$ atinge um máximo em $x=5$."
+        },
+        {
+          "type": "math",
+          "tex": "f(5)=9-2{,}5\\left(e^{0}+e^{0}\\right)=9-5=4"
+        },
+        {
+          "type": "paragraph",
+          "text": "A distância máxima entre o arco da ponte e a superfície da água é $4$ metros, inferior a $6$ metros. Logo, não, o barco não pode passar por baixo da ponte."
+        },
+        {
+          "type": "paragraph",
+          "text": "Processos alternativos previstos nos critérios: resolver a inequação $f(x)\\ge6$ (que é impossível, pois após a substituição $y=e^{1-0{,}2x}$ se obtém $y+\\dfrac{1}{y}\\le1{,}2$ e $y^2-1{,}2y+1\\le0$, sem soluções reais) ou resolver a equação $f(x)=6$ (impossível), referindo que $6>f(0)$ e invocando a continuidade de $f$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $f'(x)$",
+          "points": 4,
+          "detail": "Nota oficial: se for evidente a intenção de determinar a derivada da função, a pontuação mínima a atribuir nesta etapa é $1$ ponto.",
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $f'(x)=0$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Obter o zero de $f'$ ($5$)",
+          "points": 3,
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar um quadro de sinal de $f'$ e de monotonia de $f$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r5",
+          "label": "Concluir que a função tem um máximo para $x=5$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r6",
+          "label": "Determinar $f(5)$ ($4$)",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r7",
+          "label": "Responder à questão (Não, o barco não pode passar por baixo da ponte.)",
+          "points": 2,
+          "sourcePage": 8
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q5-1",
+      "number": "5.1.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude a função $g$ quanto à continuidade no ponto $1$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Cálculo de $\\displaystyle\\lim_{x\\to1^{-}}g(x)$:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to1^{-}}g(x)=\\lim_{x\\to1^{-}}\\dfrac{1-x^2}{1-e^{x-1}}=\\lim_{x\\to1^{-}}\\dfrac{(1+x)(1-x)}{1-e^{x-1}}"
+        },
+        {
+          "type": "math",
+          "tex": "=\\lim_{x\\to1^{-}}(1+x)\\times\\lim_{x\\to1^{-}}\\dfrac{1-x}{1-e^{x-1}}=2\\times\\lim_{x\\to1^{-}}\\dfrac{x-1}{e^{x-1}-1}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fazendo $y=x-1$, com $y\\to0^{-}$:"
+        },
+        {
+          "type": "math",
+          "tex": "2\\times\\lim_{x\\to1^{-}}\\dfrac{x-1}{e^{x-1}-1}=2\\times\\lim_{y\\to0^{-}}\\dfrac{y}{e^y-1}=2\\times\\lim_{y\\to0^{-}}\\dfrac{1}{\\dfrac{e^y-1}{y}}=2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cálculo de $\\displaystyle\\lim_{x\\to1^{+}}g(x)$:"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to1^{+}}g(x)=\\lim_{x\\to1^{+}}\\left(3+\\dfrac{\\operatorname{sen}(x-1)}{1-x}\\right)=3-\\lim_{x\\to1^{+}}\\dfrac{\\operatorname{sen}(x-1)}{x-1}=3-1=2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $g(1)=2$, tem-se $\\displaystyle\\lim_{x\\to1^{-}}g(x)=\\lim_{x\\to1^{+}}g(x)=g(1)=2$, pelo que a função $g$ é contínua no ponto $1$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\lim_{x\\to1^{-}}g(x)=\\lim_{x\\to1^{-}}\\dfrac{1-x^2}{1-e^{x-1}}$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\lim_{x\\to1^{-}}\\dfrac{1-x^2}{1-e^{x-1}}=\\lim_{x\\to1^{-}}\\dfrac{(1+x)(1-x)}{1-e^{x-1}}$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\lim_{x\\to1^{-}}\\dfrac{(1+x)(1-x)}{1-e^{x-1}}=\\lim_{x\\to1^{-}}(1+x)\\times\\lim_{x\\to1^{-}}\\dfrac{1-x}{1-e^{x-1}}$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $\\lim_{x\\to1^{-}}(1+x)\\times\\lim_{x\\to1^{-}}\\dfrac{1-x}{1-e^{x-1}}=2\\times\\lim_{x\\to1^{-}}\\dfrac{1-x}{1-e^{x-1}}$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $2\\times\\lim_{x\\to1^{-}}\\dfrac{1-x}{1-e^{x-1}}=2\\times\\lim_{x\\to1^{-}}\\dfrac{x-1}{e^{x-1}-1}$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Escrever $2\\times\\lim_{x\\to1^{-}}\\dfrac{x-1}{e^{x-1}-1}=2\\times\\lim_{y\\to0^{-}}\\dfrac{y}{e^y-1}$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r7",
+          "label": "Escrever $2\\times\\lim_{y\\to0^{-}}\\dfrac{y}{e^y-1}=2\\times\\lim_{y\\to0^{-}}\\dfrac{1}{\\dfrac{e^y-1}{y}}$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r8",
+          "label": "Obter $\\lim_{x\\to1^{-}}g(x)=2$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r9",
+          "label": "Escrever $\\lim_{x\\to1^{+}}g(x)=\\lim_{x\\to1^{+}}\\left(3+\\dfrac{\\operatorname{sen}(x-1)}{1-x}\\right)$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r10",
+          "label": "Escrever $\\lim_{x\\to1^{+}}\\left(3+\\dfrac{\\operatorname{sen}(x-1)}{1-x}\\right)=3-\\lim_{x\\to1^{+}}\\dfrac{\\operatorname{sen}(x-1)}{x-1}$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r11",
+          "label": "Escrever $3-\\lim_{x\\to1^{+}}\\dfrac{\\operatorname{sen}(x-1)}{x-1}=3-\\lim_{y\\to0^{+}}\\dfrac{\\operatorname{sen}y}{y}$",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r12",
+          "label": "Obter $\\lim_{x\\to1^{+}}g(x)=2$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r13",
+          "label": "Referir que $g(1)=2$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r14",
+          "label": "Concluir que a função $g$ é contínua no ponto $1$",
+          "points": 1,
+          "sourcePage": 10
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 9,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q5-2",
+      "number": "5.2.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Resolva, no intervalo $]4,5[$, a equação $g(x)=3$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para $x\\in]4,5[$, tem-se $x>1$, pelo que"
+        },
+        {
+          "type": "math",
+          "tex": "g(x)=3\\iff3+\\dfrac{\\operatorname{sen}(x-1)}{1-x}=3\\iff\\operatorname{sen}(x-1)=0"
+        },
+        {
+          "type": "math",
+          "tex": "\\operatorname{sen}(x-1)=0\\iff x-1=k\\pi,\\ k\\in\\mathbb{Z}\\iff x=1+k\\pi,\\ k\\in\\mathbb{Z}"
+        },
+        {
+          "type": "paragraph",
+          "text": "A única solução pertencente ao intervalo $]4,5[$ obtém-se para $k=1$: $x=1+\\pi$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $g(x)=3\\Leftrightarrow3+\\dfrac{\\operatorname{sen}(x-1)}{1-x}=3$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $3+\\dfrac{\\operatorname{sen}(x-1)}{1-x}=3\\Leftrightarrow\\operatorname{sen}(x-1)=0$",
+          "points": 4,
+          "sourcePage": 10
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\operatorname{sen}(x-1)=0\\Leftrightarrow x-1=k\\pi,\\ k\\in\\mathbb{Z}$",
+          "points": 4,
+          "sourcePage": 10
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $x-1=k\\pi,\\ k\\in\\mathbb{Z}\\Leftrightarrow x=1+k\\pi,\\ k\\in\\mathbb{Z}$",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r5",
+          "label": "Obter a solução da equação pertencente ao intervalo $]4,5[$ ($1+\\pi$)",
+          "points": 4,
+          "sourcePage": 10
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 10,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q5-3",
+      "number": "5.3.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 4, estão representados, num referencial o.n. $xOy$, parte do gráfico da função $g$ e um triângulo $[OAP]$."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2017-f1-figura-4.webp",
+          "alt": "Gráfico de parte da função g num referencial o.n. xOy e triângulo [OAP], com A na parte negativa do eixo Ox, O na origem e P no gráfico de g, de abcissa e ordenada negativas.",
+          "caption": "Figura 4",
+          "sourcePage": 9
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "o ponto $A$ é o ponto de abcissa negativa que é a intersecção do gráfico da função $g$ com o eixo das abcissas;",
+            "o ponto $P$ é um ponto do gráfico da função $g$, de abcissa e ordenada negativas;",
+            "a área do triângulo $[OAP]$ é igual a $5$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine, recorrendo à calculadora gráfica, a abcissa do ponto $P$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o valor obtido arredondado às décimas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "determine analiticamente a abcissa do ponto $A$;",
+            "equacione o problema;",
+            "reproduza, num referencial, o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora que lhe permite(m) resolver a equação."
+          ]
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "O ponto $A$ tem abcissa negativa e pertence ao gráfico de $g$ e ao eixo das abcissas. Para $x<1$,"
+        },
+        {
+          "type": "math",
+          "tex": "g(x)=0\\iff\\dfrac{1-x^2}{1-e^{x-1}}=0\\iff1-x^2=0\\iff x=\\pm1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como a abcissa de $A$ é negativa, $A=(-1,0)$, pelo que $\\overline{OA}=1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sendo $P=(x,g(x))$ com $x<-1$ e $g(x)<0$, a área do triângulo $[OAP]$ é"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{1\\times(-g(x))}{2}=\\dfrac{1\\times\\dfrac{x^2-1}{1-e^{x-1}}}{2}=5"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reproduzindo na calculadora os gráficos das funções definidas pelos dois membros da equação e determinando o ponto relevante, obtém-se a abcissa do ponto $P$, arredondada às décimas: $-3{,}3$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar a abcissa do ponto $A$",
+          "points": 4,
+          "sourcePage": 10
+        },
+        {
+          "id": "r2",
+          "label": "Equacionar o problema ($\\dfrac{1\\times\\dfrac{x^2-1}{1-e^{x-1}}}{2}=5$ ou equivalente)",
+          "points": 5,
+          "detail": "Nota 1: se a equação apresentada for $\\dfrac{1\\times\\dfrac{1-x^2}{1-e^{x-1}}}{2}=5$ (ou equivalente), a pontuação a atribuir nesta etapa é $3$ pontos.",
+          "sourcePage": 10
+        },
+        {
+          "id": "r3",
+          "label": "Reproduzir o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora que permite(m) resolver a equação",
+          "points": 3,
+          "detail": "Nota 2: se não for apresentado o referencial, a pontuação a atribuir nesta etapa é desvalorizada em $1$ ponto.",
+          "sourcePage": 10
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar a abcissa do ponto $P$ ($-3{,}3$)",
+          "points": 3,
+          "sourcePage": 10
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes",
+        "geometria"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 10,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    },
+    {
+      "id": "q6",
+      "number": "6.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f:\\mathbb{R}^{+}\\to\\mathbb{R}^{+}$ uma função tal que $f'(x)<0$, para qualquer número real positivo $x$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere, num referencial o.n. $xOy$,"
+        },
+        {
+          "type": "list",
+          "items": [
+            "um ponto $P$, de abcissa $a$, pertencente ao gráfico de $f$;",
+            "a reta $r$, tangente ao gráfico de $f$ no ponto $P$;",
+            "o ponto $Q$, ponto de intersecção da reta $r$ com o eixo $Ox$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que $\\overline{OP}=\\overline{PQ}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine o valor de $f'(a)+\\dfrac{f(a)}{a}$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "1.º processo: o ponto $P$ tem coordenadas $(a,f(a))$. A reta tangente ao gráfico de $f$ em $P$ tem equação"
+        },
+        {
+          "type": "math",
+          "tex": "y=f'(a)(x-a)+f(a)=f'(a)x+f(a)-af'(a)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fazendo $y=0$, obtém-se o ponto de intersecção com o eixo $Ox$:"
+        },
+        {
+          "type": "math",
+          "tex": "Q=\\left(a-\\dfrac{f(a)}{f'(a)},0\\right)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim,"
+        },
+        {
+          "type": "math",
+          "tex": "\\overline{OP}=\\sqrt{a^2+(f(a))^2}\\qquad\\text{e}\\qquad\\overline{PQ}=\\sqrt{\\left(\\dfrac{f(a)}{f'(a)}\\right)^2+(f(a))^2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "De $\\overline{OP}=\\overline{PQ}$ resulta $a^2=\\left(\\dfrac{f(a)}{f'(a)}\\right)^2$. Como $a>0$, $f(a)>0$ e $f'(a)<0$, tem-se $\\dfrac{f(a)}{f'(a)}=-a$, ou seja, $f'(a)=-\\dfrac{f(a)}{a}$. Logo"
+        },
+        {
+          "type": "math",
+          "tex": "f'(a)+\\dfrac{f(a)}{a}=0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Os critérios oficiais apresentam ainda processos alternativos (usando $a-\\dfrac{f(a)}{f'(a)}=2a$, ou argumentos trigonométricos com a inclinação da reta tangente), que conduzem ao mesmo valor $0$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Identificar as coordenadas do ponto $P$ ($a,f(a)$)",
+          "points": 1,
+          "sourcePage": 11
+        },
+        {
+          "id": "r2",
+          "label": "Escrever uma equação da reta tangente ao gráfico de $f$ no ponto de abcissa $a$ ($y=f'(a)x+f(a)-af'(a)$)",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r3",
+          "label": "Determinar as coordenadas do ponto $Q$ ($a-\\dfrac{f(a)}{f'(a)},0$)",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $\\overline{OP}=\\sqrt{a^2+(f(a))^2}$",
+          "points": 1,
+          "sourcePage": 11
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $\\overline{PQ}=\\sqrt{\\left(\\dfrac{f(a)}{f'(a)}\\right)^2+(f(a))^2}$",
+          "points": 1,
+          "sourcePage": 11
+        },
+        {
+          "id": "r6",
+          "label": "Obter o valor pedido ($0$)",
+          "points": 3,
+          "sourcePage": 11
+        }
+      ],
+      "points": 10,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 10,
+        "criteriaPage": 11,
+        "examDocumentId": "mat-a-635-2017-f1-exam",
+        "criteriaDocumentId": "mat-a-635-2017-f1-criteria"
+      }
+    }
+  ],
+  "content": {
+    "status": "validated",
+    "revision": 1,
+    "updatedAt": "2026-12-22T00:00:00.000Z"
+  }
+}

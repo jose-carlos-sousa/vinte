@@ -1,0 +1,2239 @@
+{
+  "schemaVersion": 1,
+  "id": "mat-a-635-2016-f2",
+  "slug": "mat-a-635-2016-f2",
+  "title": "Matemática A · Prova 635 · 2.ª Fase 2016",
+  "subtitle": "Exame Final Nacional do Ensino Secundário",
+  "subject": {
+    "name": "Matemática A",
+    "code": "635",
+    "shortName": "Matemática A",
+    "slug": "matematica-a"
+  },
+  "examCode": "635",
+  "year": 2016,
+  "phase": "second",
+  "phaseLabel": "2.ª Fase",
+  "version": "1",
+  "durationMinutes": 150,
+  "toleranceMinutes": 30,
+  "totalPoints": 200,
+  "summary": "Prova completa de Matemática A (635), 2.ª fase de 2016: Grupo I com 8 itens de escolha múltipla (40 pontos) e Grupo II com itens de construção (160 pontos), todos obrigatórios.",
+  "topics": [
+    "combinatoria",
+    "funcoes",
+    "complexos",
+    "geometria",
+    "sucessoes",
+    "trigonometria"
+  ],
+  "documents": [
+    {
+      "id": "mat-a-635-2016-f2-exam",
+      "role": "exam",
+      "title": "Exame Final Nacional de Matemática A, Prova 635, 2.ª Fase, 2016 · Enunciado",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2016/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2016-V1-net.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2016/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2016-V1-net.pdf",
+      "fetchedAt": "2026-12-22T15:54:30.268Z",
+      "sha256": "1b22d3dd3659006eefac79bfcf6e4bd9bc6c85f685e446b4436c4ada755735e8",
+      "pageCount": 16,
+      "version": "VD"
+    },
+    {
+      "id": "mat-a-635-2016-f2-criteria",
+      "role": "criteria",
+      "title": "Critérios de Classificação · Matemática A 635, 2.ª Fase, 2016",
+      "url": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2016/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2016-CC-VD.pdf",
+      "archiveUrl": "https://arquivo-provas.s3.eu-west-1.amazonaws.com/Secund%C3%A1rio/2016/Matem%C3%A1tica%20A%20-%20635/2-f/EX-MatA635-F2-2016-CC-VD.pdf",
+      "fetchedAt": "2026-12-22T15:54:30.515Z",
+      "sha256": "8322b723b10ea14954e3dfa4f51f15efea28126359218f42b372e8593b0867b6",
+      "pageCount": 14,
+      "version": "VD"
+    }
+  ],
+  "scoring": {
+    "sections": [
+      {
+        "id": "grupo-i",
+        "label": "Grupo I",
+        "slots": [
+          {
+            "id": "s-mc-1",
+            "label": "1.",
+            "questionIds": [
+              "q-mc-1"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-2",
+            "label": "2.",
+            "questionIds": [
+              "q-mc-2"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-3",
+            "label": "3.",
+            "questionIds": [
+              "q-mc-3"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-4",
+            "label": "4.",
+            "questionIds": [
+              "q-mc-4"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-5",
+            "label": "5.",
+            "questionIds": [
+              "q-mc-5"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-6",
+            "label": "6.",
+            "questionIds": [
+              "q-mc-6"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-7",
+            "label": "7.",
+            "questionIds": [
+              "q-mc-7"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-mc-8",
+            "label": "8.",
+            "questionIds": [
+              "q-mc-8"
+            ],
+            "points": 5
+          }
+        ],
+        "subtotal": 40
+      },
+      {
+        "id": "grupo-ii",
+        "label": "Grupo II",
+        "slots": [
+          {
+            "id": "s-1-1",
+            "label": "1.1.",
+            "questionIds": [
+              "q1-1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-1-2",
+            "label": "1.2.",
+            "questionIds": [
+              "q1-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-2",
+            "label": "2.",
+            "questionIds": [
+              "q2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-3-1",
+            "label": "3.1.",
+            "questionIds": [
+              "q3-1"
+            ],
+            "points": 5
+          },
+          {
+            "id": "s-3-2",
+            "label": "3.2.",
+            "questionIds": [
+              "q3-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-3-3",
+            "label": "3.3.",
+            "questionIds": [
+              "q3-3"
+            ],
+            "points": 10
+          },
+          {
+            "id": "s-4-1",
+            "label": "4.1.",
+            "questionIds": [
+              "q4-1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-4-2",
+            "label": "4.2.",
+            "questionIds": [
+              "q4-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-4-3",
+            "label": "4.3.",
+            "questionIds": [
+              "q4-3"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-5-1",
+            "label": "5.1.",
+            "questionIds": [
+              "q5-1"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-5-2",
+            "label": "5.2.",
+            "questionIds": [
+              "q5-2"
+            ],
+            "points": 15
+          },
+          {
+            "id": "s-6",
+            "label": "6.",
+            "questionIds": [
+              "q6"
+            ],
+            "points": 10
+          }
+        ],
+        "subtotal": 160
+      }
+    ],
+    "totalPoints": 200
+  },
+  "groups": [
+    {
+      "id": "g-i-1",
+      "label": "Item 1",
+      "context": [],
+      "questionIds": [
+        "q-mc-1"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-i-2",
+      "label": "Item 2",
+      "context": [],
+      "questionIds": [
+        "q-mc-2"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-i-3",
+      "label": "Item 3",
+      "context": [],
+      "questionIds": [
+        "q-mc-3"
+      ],
+      "sourcePages": [
+        7
+      ]
+    },
+    {
+      "id": "g-i-4",
+      "label": "Item 4",
+      "context": [],
+      "questionIds": [
+        "q-mc-4"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "id": "g-i-5",
+      "label": "Item 5",
+      "context": [],
+      "questionIds": [
+        "q-mc-5"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "id": "g-i-6",
+      "label": "Item 6",
+      "context": [],
+      "questionIds": [
+        "q-mc-6"
+      ],
+      "sourcePages": [
+        8
+      ]
+    },
+    {
+      "id": "g-i-7",
+      "label": "Item 7",
+      "context": [],
+      "questionIds": [
+        "q-mc-7"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "g-i-8",
+      "label": "Item 8",
+      "context": [],
+      "questionIds": [
+        "q-mc-8"
+      ],
+      "sourcePages": [
+        9
+      ]
+    },
+    {
+      "id": "g-ii-1",
+      "label": "Item 1",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Considere nove fichas, indistinguíveis ao tato, numeradas de $1$ a $9$."
+        }
+      ],
+      "questionIds": [
+        "q1-1",
+        "q1-2"
+      ],
+      "sourcePages": [
+        11
+      ]
+    },
+    {
+      "id": "g-ii-2",
+      "label": "Item 2",
+      "context": [],
+      "questionIds": [
+        "q2"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "id": "g-ii-3",
+      "label": "Item 3",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Considere, num referencial o.n. $Oxyz$, o plano $\\alpha$ definido pela equação $3x+2y+4z-12=0$."
+        }
+      ],
+      "questionIds": [
+        "q3-1",
+        "q3-2",
+        "q3-3"
+      ],
+      "sourcePages": [
+        12
+      ]
+    },
+    {
+      "id": "g-ii-4",
+      "label": "Item 4",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "Seja $f$ a função, de domínio $\\left]-\\dfrac{\\pi}{2},+\\infty\\right[$, definida por"
+        },
+        {
+          "type": "math",
+          "tex": "f(x)=\\begin{cases}\\dfrac{2+\\operatorname{sen}x}{\\cos x} & \\text{se } -\\dfrac{\\pi}{2} < x\\le0,\\\\ x-\\ln x & \\text{se } x>0.\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 4.1. e 4.2. recorrendo a métodos analíticos, sem utilizar a calculadora."
+        }
+      ],
+      "questionIds": [
+        "q4-1",
+        "q4-2",
+        "q4-3"
+      ],
+      "sourcePages": [
+        12,
+        13
+      ]
+    },
+    {
+      "id": "g-ii-5",
+      "label": "Item 5",
+      "context": [
+        {
+          "type": "paragraph",
+          "text": "O José e o António são estudantes de Economia. O José pediu emprestados $600$ euros ao António para comprar um computador, tendo-se comprometido a pagar o empréstimo em prestações mensais sujeitas a um certo juro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para encontrarem as condições de pagamento do empréstimo, os dois colegas adaptaram uma fórmula que tinham estudado e estabeleceram um contrato."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nesse contrato, a prestação mensal $p$, em euros, que o José tem de pagar ao António é dada por"
+        },
+        {
+          "type": "math",
+          "tex": "p=\\dfrac{600x}{1-e^{-nx}}\\quad(x>0)"
+        },
+        {
+          "type": "paragraph",
+          "text": "em que $n$ é o número de meses em que o empréstimo será pago e $x$ é a taxa de juro mensal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolva os itens 5.1. e 5.2. recorrendo a métodos analíticos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na resolução do item 5.1., pode utilizar a calculadora para efetuar eventuais cálculos numéricos."
+        }
+      ],
+      "questionIds": [
+        "q5-1",
+        "q5-2"
+      ],
+      "sourcePages": [
+        13
+      ]
+    },
+    {
+      "id": "g-ii-6",
+      "label": "Item 6",
+      "context": [],
+      "questionIds": [
+        "q6"
+      ],
+      "sourcePages": [
+        13
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-mc-1",
+      "number": "1.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $\\Omega$, conjunto finito, o espaço de resultados associado a uma certa experiência aleatória."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sejam $A$ e $B$ dois acontecimentos ($A\\subset\\Omega$ e $B\\subset\\Omega$)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "$P(A)=0{,}2$",
+            "$P(B)=0{,}3$",
+            "$P(\\overline{A}\\cap\\overline{B})=0{,}6$"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $P(A\\mid B)$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{3}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{2}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{2}{3}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{5}{6}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (A)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "Como $P(A\\cup B)=1-0{,}6=0{,}4$, tem-se $P(A\\cap B)=0{,}2+0{,}3-0{,}4=0{,}1$, pelo que $P(A\\mid B)=\\dfrac{0{,}1}{0{,}3}=\\dfrac{1}{3}$. Opção A."
+      }
+    },
+    {
+      "id": "q-mc-2",
+      "number": "2.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "O Carlos joga basquetebol na equipa da sua escola."
+        },
+        {
+          "type": "paragraph",
+          "text": "Admita que, em cada lance livre, a probabilidade de o Carlos encestar é $0{,}4$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Num treino, o Carlos vai executar uma série de cinco lances livres."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é a probabilidade de o Carlos encestar exatamente quatro vezes?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0{,}01536$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0{,}05184$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0{,}0768$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0{,}2592$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "A probabilidade é dada por ${}^{5}C_4\\times0{,}4^4\\times0{,}6=5\\times0{,}0256\\times0{,}6=0{,}0768$. Opção C."
+      }
+    },
+    {
+      "id": "q-mc-3",
+      "number": "3.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Para certos valores de $a$ e de $b$ ($a>1$ e $b>1$), tem-se $\\log_a(ab^3)=5$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é, para esses valores de $a$ e de $b$, o valor de $\\log_b a$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{5}{3}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{3}{4}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{3}{5}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{1}{3}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 7,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "De $\\log_a(ab^3)=1+3\\log_a b=5$ vem $\\log_a b=\\dfrac{4}{3}$, pelo que $\\log_b a=\\dfrac{3}{4}$. Opção B."
+      }
+    },
+    {
+      "id": "q-mc-4",
+      "number": "4.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere a função $f$, de domínio $\\mathbb{R}^+$, definida por $f(x)=\\ln x$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere a sucessão de termo geral $u_n=\\dfrac{n}{e^n}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o valor de $\\lim f(u_n)$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$-\\infty$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$0$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$e$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$+\\infty$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "A",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (A)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "sucessoes",
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "Como $\\ln u_n=\\ln\\left(\\dfrac{n}{e^n}\\right)=\\ln n-n\\to-\\infty$, tem-se $\\lim f(u_n)=-\\infty$. Opção A."
+      }
+    },
+    {
+      "id": "q-mc-5",
+      "number": "5.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 1, está representada uma circunferência de centro no ponto $O$ e raio $1$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "os diâmetros $[AC]$ e $[BD]$ são perpendiculares;",
+            "o ponto $P$ pertence ao arco $AB$;",
+            "$[PQ]$ é um diâmetro da circunferência;",
+            "o ponto $R$ pertence a $[OD]$ e é tal que $[QR]$ é paralelo a $[AC]$."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja $\\alpha$ a amplitude, em radianos, do ângulo $AOP$ ($\\alpha\\in\\left]0,\\dfrac{\\pi}{2}\\right[$)."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2016-f2-figura-1.webp",
+          "alt": "Circunferência de centro O e raio 1, com os diâmetros perpendiculares AC e BD, o ponto P no arco AB, o diâmetro PQ, o ponto R em OD e o triângulo PQR sombreado, com o ângulo AOP assinalado por alfa.",
+          "caption": "Figura 1",
+          "sourcePage": 8
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das seguintes expressões dá a área do triângulo $[PQR]$, representado a sombreado, em função de $\\alpha$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{\\cos(2\\alpha)}{4}$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{\\operatorname{sen}(2\\alpha)}{4}$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{\\cos(2\\alpha)}{2}$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$\\dfrac{\\operatorname{sen}(2\\alpha)}{2}$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "D",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (D)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "geometria",
+        "trigonometria"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 50,
+        "explanation": "Com $P=(\\cos\\alpha,\\operatorname{sen}\\alpha)$ e $Q=(-\\cos\\alpha,-\\operatorname{sen}\\alpha)$, o ponto $R$ tem coordenadas $(0,-\\operatorname{sen}\\alpha)$. A base $[QR]$ mede $\\cos\\alpha$ e a altura é $2\\operatorname{sen}\\alpha$, pelo que a área é $\\dfrac{\\cos\\alpha\\cdot2\\operatorname{sen}\\alpha}{2}=\\dfrac{\\operatorname{sen}(2\\alpha)}{2}$. Opção D."
+      }
+    },
+    {
+      "id": "q-mc-6",
+      "number": "6.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Em $\\mathbb{C}$, conjunto dos números complexos, seja $z=3+4i$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que $z$ é uma das raízes de índice $6$ de um certo número complexo $w$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Considere, no plano complexo, o polígono cujos vértices são as imagens geométricas das raízes de índice $6$ desse número complexo $w$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o perímetro do polígono?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$42$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$36$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$30$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$24$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 8,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 40,
+        "explanation": "As seis raízes de índice $6$ de $w$ são os vértices de um hexágono regular inscrito numa circunferência de raio $|z|=\\sqrt{3^2+4^2}=5$. O lado do hexágono é $5$, pelo que o perímetro é $6\\times5=30$. Opção C."
+      }
+    },
+    {
+      "id": "q-mc-7",
+      "number": "7.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere, num referencial o.n. $xOy$, o quadrado definido pela condição"
+        },
+        {
+          "type": "math",
+          "tex": "0\\le x\\le4\\land1\\le y\\le5"
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual das condições seguintes define a circunferência inscrita neste quadrado?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x-4)^2+(y-5)^2=16$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x-4)^2+(y-5)^2=4$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x-2)^2+(y-3)^2=4$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$(x-2)^2+(y-3)^2=16$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "C",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (C)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "O quadrado tem centro $(2,3)$ e lado $4$, pelo que a circunferência inscrita tem centro $(2,3)$ e raio $2$, isto é, $(x-2)^2+(y-3)^2=4$. Opção C."
+      }
+    },
+    {
+      "id": "q-mc-8",
+      "number": "8.",
+      "kind": "multiple-choice",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "De uma progressão geométrica $(u_n)$, monótona crescente, sabe-se que $u_4=32$ e que $u_8=8192$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Qual é o quinto termo da sucessão $(u_n)$?"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$64$"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$128$"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$256$"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "$512$"
+            }
+          ]
+        }
+      ],
+      "correctOptionId": "B",
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critério oficial: opção (B)."
+        }
+      ],
+      "rubric": [],
+      "points": 5,
+      "topics": [
+        "sucessoes"
+      ],
+      "source": {
+        "examPage": 9,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      },
+      "quick": {
+        "estimatedSeconds": 35,
+        "explanation": "Sendo $r$ a razão, $r^4=\\dfrac{u_8}{u_4}=\\dfrac{8192}{32}=256$, pelo que $r=4$ (a sucessão é crescente). Assim, $u_5=u_4\\cdot r=32\\times4=128$. Opção B."
+      }
+    },
+    {
+      "id": "q1-1",
+      "number": "1.1.",
+      "parentNumber": "1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Considere duas caixas, $U$ e $V$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Colocam-se as fichas numeradas de $1$ a $5$ na caixa $U$ e as fichas numeradas de $6$ a $9$ na caixa $V$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Realiza-se a seguinte experiência."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retira-se, ao acaso, uma ficha da caixa $U$ e retira-se, também ao acaso, uma ficha da caixa $V$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sejam $A$ e $B$ os acontecimentos:"
+        },
+        {
+          "type": "paragraph",
+          "text": "$A$: «A soma dos números das fichas retiradas é igual a $10$»"
+        },
+        {
+          "type": "paragraph",
+          "text": "$B$: «O produto dos números das fichas retiradas é ímpar»"
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine o valor de $P(B\\mid A)$, sem aplicar a fórmula da probabilidade condicionada."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "explique o significado de $P(B\\mid A)$ no contexto da situação descrita;",
+            "indique os casos possíveis, apresentando cada um deles na forma $(u,v)$, em que $u$ designa o número da ficha retirada da caixa $U$ e $v$ designa o número da ficha retirada da caixa $V$;",
+            "indique os casos favoráveis;",
+            "apresente o valor pedido na forma de fração irredutível."
+          ]
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "$P(B\\mid A)$ é a probabilidade de o produto dos números das fichas retiradas ser ímpar, sabendo que a sua soma é igual a $10$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Os casos possíveis, na forma pedida, são $(1,9)$, $(2,8)$, $(3,7)$ e $(4,6)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Os casos favoráveis são $(1,9)$ e $(3,7)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $P(B\\mid A)=\\dfrac{2}{4}=\\dfrac{1}{2}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Explicar o significado de $P(B\\mid A)$ no contexto da situação descrita ($P(B\\mid A)$ é a probabilidade de o produto dos números das fichas retiradas ser ímpar, sabendo que a sua soma é igual a $10$)",
+          "points": 5,
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Indicar os casos possíveis, na forma pedida ($(1,9)$, $(2,8)$, $(3,7)$ e $(4,6)$)",
+          "points": 4,
+          "detail": "Nota oficial: se os casos possíveis não forem apresentados na forma pedida, a pontuação máxima a atribuir nesta etapa é $2$ pontos.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r3",
+          "label": "Indicar os casos favoráveis ($(1,9)$ e $(3,7)$)",
+          "points": 4,
+          "detail": "Nota oficial: se os casos favoráveis não forem apresentados na forma pedida, a pontuação a atribuir nesta etapa não é desvalorizada.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar o valor pedido ($\\dfrac{1}{2}$)",
+          "points": 2,
+          "detail": "Nota oficial: se as etapas relativas ao número de casos possíveis e ao número de casos favoráveis tiverem sido pontuadas com $0$ pontos, a pontuação a atribuir nesta etapa é $0$ pontos. Caso o valor obtido não pertença ao intervalo $[0,1]$, a pontuação a atribuir nesta etapa também é $0$ pontos.",
+          "sourcePage": 5
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 11,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q1-2",
+      "number": "1.2.",
+      "parentNumber": "1.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Na Figura 2, está representado um tabuleiro com 16 casas, dispostas em quatro filas horizontais ($A$, $B$, $C$ e $D$) e em quatro filas verticais ($1$, $2$, $3$ e $4$)."
+        },
+        {
+          "type": "image",
+          "assetId": "mat-a-635-2016-f2-figura-2.webp",
+          "alt": "Tabuleiro quadrado com quatro filas horizontais designadas por A, B, C e D e quatro filas verticais numeradas de 1 a 4, perfazendo 16 casas.",
+          "caption": "Figura 2",
+          "sourcePage": 11
+        },
+        {
+          "type": "paragraph",
+          "text": "Pretende-se dispor as nove fichas (numeradas de $1$ a $9$) no tabuleiro, de modo que cada ficha ocupe uma única casa e que cada casa não seja ocupada por mais do que uma ficha."
+        },
+        {
+          "type": "paragraph",
+          "text": "De quantas maneiras diferentes é possível dispor as nove fichas, de tal forma que as que têm número par ocupem uma única fila horizontal?"
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "As fichas com número par são quatro ($2$, $4$, $6$ e $8$) e têm de ocupar uma única fila horizontal. Escolhe-se a fila horizontal ($4$ possibilidades), arrumam-se as quatro fichas pares nas quatro casas dessa fila ($4!$ possibilidades) e colocam-se as cinco fichas ímpares nas $12$ casas restantes ($^{12}A_5$ possibilidades)."
+        },
+        {
+          "type": "math",
+          "tex": "4\\times4!\\times{}^{12}A_5=9\\,123\\,840"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Apresentar a expressão $4\\times4!\\times{}^{12}A_5$ (ou outra expressão equivalente, que utilize a simbologia da combinatória)",
+          "points": 14,
+          "detail": "Notas oficiais: a expressão $4\\times4!\\times{}^{12}A_5$ é o produto das expressões $4$, $4!$ e $^{12}A_5$. Por cada expressão conceptualmente incorreta ou não apresentada, são descontados $7$ pontos. Também são descontados $7$ pontos caso seja considerada, uma ou mais vezes, uma operação diferente da multiplicação. Se, por aplicação deste critério, o valor obtido for negativo, esta etapa é pontuada com $0$ pontos.",
+          "sourcePage": 5
+        },
+        {
+          "id": "r2",
+          "label": "Obter o valor pedido ($9\\,123\\,840$)",
+          "points": 1,
+          "detail": "Nota oficial: a pontuação relativa a esta etapa só é atribuída se à etapa anterior não tiverem sido atribuídos $0$ pontos.",
+          "sourcePage": 5
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "combinatoria"
+      ],
+      "source": {
+        "examPage": 11,
+        "criteriaPage": 5,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q2",
+      "number": "2.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $\\rho$ um número real positivo, e seja $\\theta$ um número real pertencente ao intervalo $]0,\\pi[$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Em $\\mathbb{C}$, conjunto dos números complexos, considere"
+        },
+        {
+          "type": "math",
+          "tex": "z=\\dfrac{-1+i}{(\\rho\\operatorname{cis}\\theta)^2}\\quad\\text{e}\\quad w=-\\sqrt{2}\\,i"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabe-se que $z=w$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine o valor de $\\rho$ e o valor de $\\theta$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critérios oficiais: este item pode ser resolvido por, pelo menos, cinco processos. No 1.º processo, tem-se:"
+        },
+        {
+          "type": "math",
+          "tex": "-1+i=\\sqrt{2}\\operatorname{cis}\\left(\\dfrac{3\\pi}{4}\\right),\\qquad (\\rho\\operatorname{cis}\\theta)^2=\\rho^2\\operatorname{cis}(2\\theta)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Logo, $z$ tem módulo $\\dfrac{\\sqrt{2}}{\\rho^2}$ e um argumento $\\dfrac{3\\pi}{4}-2\\theta$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por outro lado,"
+        },
+        {
+          "type": "math",
+          "tex": "-\\sqrt{2}\\,i=\\sqrt{2}\\operatorname{cis}\\left(\\dfrac{3\\pi}{2}\\right)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $z=w$, conclui-se que"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{\\sqrt{2}}{\\rho^2}=\\sqrt{2}\\land\\dfrac{3\\pi}{4}-2\\theta=\\dfrac{3\\pi}{2}+2k\\pi,\\ k\\in\\mathbb{Z}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Da primeira condição obtém-se $\\rho=1$ (pois $\\rho>0$). Resolvendo a segunda condição em ordem a $\\theta$, vem $\\theta=-\\dfrac{3\\pi}{8}-k\\pi$. O valor pertencente ao intervalo $]0,\\pi[$ obtém-se para $k=-1$, pelo que $\\rho=1$ e $\\theta=\\dfrac{5\\pi}{8}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $-1+i$ na forma trigonométrica",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $(\\rho\\operatorname{cis}\\theta)^2=\\rho^2\\operatorname{cis}(2\\theta)$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r3",
+          "label": "Indicar o módulo de $z$, em função de $\\rho$",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r4",
+          "label": "Escrever um argumento de $z$, em função de $\\theta$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $-\\sqrt{2}\\,i$ na forma trigonométrica",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r6",
+          "label": "Concluir que $\\dfrac{\\sqrt{2}}{\\rho^2}=\\sqrt{2}\\land\\dfrac{3\\pi}{4}-2\\theta=\\dfrac{3\\pi}{2}+2k\\pi,\\ k\\in\\mathbb{Z}$ (ou equivalente)",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r7",
+          "label": "Obter o valor de $\\rho$ ($1$)",
+          "points": 1,
+          "sourcePage": 6
+        },
+        {
+          "id": "r8",
+          "label": "Resolver a condição $\\dfrac{3\\pi}{4}-2\\theta=\\dfrac{3\\pi}{2}+2k\\pi,\\ k\\in\\mathbb{Z}$ (ou uma condição equivalente), em ordem a $\\theta$",
+          "points": 2,
+          "sourcePage": 6
+        },
+        {
+          "id": "r9",
+          "label": "Obter o valor de $\\theta$ pertencente ao intervalo $]0,\\pi[$ ($\\dfrac{5\\pi}{8}$)",
+          "points": 3,
+          "sourcePage": 6
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "complexos"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 6,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q3-1",
+      "number": "3.1.",
+      "parentNumber": "3.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $C$ o ponto de coordenadas $(2,1,4)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Escreva uma equação vetorial da reta perpendicular ao plano $\\alpha$ que passa no ponto $C$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Um vetor normal ao plano $\\alpha$ é $\\vec{n}=(3,2,4)$, pelo que este é um vetor diretor da reta pedida."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, uma equação vetorial da reta é"
+        },
+        {
+          "type": "math",
+          "tex": "(x,y,z)=(2,1,4)+k(3,2,4),\\ k\\in\\mathbb{R}"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever as coordenadas de um vetor diretor da reta pedida",
+          "points": 2,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Escrever uma equação vetorial da reta pedida ($(x,y,z)=(2,1,4)+k(3,2,4),\\ k\\in\\mathbb{R}$ ou outra equação vetorial equivalente)",
+          "points": 3,
+          "detail": "Nota oficial: se for apresentada apenas a equação $(x,y,z)=(2,1,4)+k(3,2,4),\\ k\\in\\mathbb{R}$ (ou outra equação vetorial equivalente), a pontuação a atribuir à resposta é $5$ pontos.",
+          "sourcePage": 8
+        }
+      ],
+      "points": 5,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q3-2",
+      "number": "3.2.",
+      "parentNumber": "3.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $D$ o ponto de coordenadas $(4,2,2)$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine as coordenadas do ponto de intersecção da reta $OD$ com o plano $\\alpha$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critérios oficiais: este item pode ser resolvido por, pelo menos, dois processos. No 1.º processo, tem-se $\\overrightarrow{OD}=(4,2,2)$, pelo que uma condição cartesiana da reta $OD$ é, por exemplo,"
+        },
+        {
+          "type": "math",
+          "tex": "\\dfrac{x}{4}=\\dfrac{y}{2}=\\dfrac{z}{2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Intersectando esta reta com o plano $\\alpha$, obtém-se o sistema"
+        },
+        {
+          "type": "math",
+          "tex": "\\begin{cases}3x+2y+4z-12=0\\\\ \\dfrac{x}{4}=\\dfrac{y}{2}=\\dfrac{z}{2}\\end{cases}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Da condição da reta resulta $x=4k$, $y=2k$ e $z=2k$. Substituindo na equação do plano, vem $12k+4k+8k-12=0$, isto é, $24k=12$, pelo que $k=\\dfrac{1}{2}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "O ponto de intersecção é $(2,1,1)$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\overrightarrow{OD}=(4,2,2)$",
+          "points": 1,
+          "sourcePage": 8
+        },
+        {
+          "id": "r2",
+          "label": "Escrever uma condição cartesiana da reta $OD$ (por exemplo, $\\dfrac{x}{4}=\\dfrac{y}{2}=\\dfrac{z}{2}$)",
+          "points": 5,
+          "sourcePage": 8
+        },
+        {
+          "id": "r3",
+          "label": "Escrever o sistema $\\begin{cases}3x+2y+4z-12=0\\\\ \\dfrac{x}{4}=\\dfrac{y}{2}=\\dfrac{z}{2}\\end{cases}$ (ou equivalente)",
+          "points": 3,
+          "sourcePage": 8
+        },
+        {
+          "id": "r4",
+          "label": "Resolver o sistema",
+          "points": 5,
+          "sourcePage": 8
+        },
+        {
+          "id": "r5",
+          "label": "Indicar as coordenadas do ponto de intersecção ($(2,1,1)$)",
+          "points": 1,
+          "sourcePage": 8
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 8,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q3-3",
+      "number": "3.3.",
+      "parentNumber": "3.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Sejam $A$ e $B$ os pontos pertencentes ao plano $\\alpha$, tais que $A$ pertence ao semieixo positivo $Ox$ e $B$ pertence ao semieixo positivo $Oy$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Seja $P$ um ponto com cota diferente de zero e que pertence ao eixo $Oz$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Justifique, recorrendo ao produto escalar de vetores, que o ângulo $APB$ é agudo."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Seja $z$ a cota do ponto $P$. Então $P=(0,0,z)$, com $z\\ne0$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $A$ pertence ao plano $\\alpha$ e ao semieixo positivo $Ox$, tem-se $A=(4,0,0)$, pois $3x-12=0$. Do mesmo modo, $B=(0,6,0)$, pois $2y-12=0$."
+        },
+        {
+          "type": "math",
+          "tex": "\\overrightarrow{PA}=(4,0,-z),\\qquad \\overrightarrow{PB}=(0,6,-z)"
+        },
+        {
+          "type": "math",
+          "tex": "\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=4\\times0+0\\times6+(-z)(-z)=z^2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $z\\ne0$, tem-se $z^2>0$. O produto escalar dos vetores $\\overrightarrow{PA}$ e $\\overrightarrow{PB}$ é positivo, pelo que o cosseno do ângulo $APB$ é positivo e, consequentemente, o ângulo $APB$ é agudo."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $P(0,0,z)$",
+          "points": 2,
+          "detail": "Nota oficial: se for apresentada uma concretização para a cota do ponto $P$, a pontuação a atribuir nesta etapa é $0$ pontos.",
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Determinar as coordenadas do ponto $A$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Determinar as coordenadas do ponto $B$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Determinar as coordenadas do vetor $\\overrightarrow{PA}$, em função de $z$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Determinar as coordenadas do vetor $\\overrightarrow{PB}$, em função de $z$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Calcular $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}$ ($z^2$)",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r7",
+          "label": "Concluir o pretendido (referir que a conclusão resulta do facto de o produto escalar ser positivo)",
+          "points": 3,
+          "sourcePage": 9
+        }
+      ],
+      "points": 10,
+      "topics": [
+        "geometria"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 9,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q4-1",
+      "number": "4.1.",
+      "parentNumber": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude a função $f$ quanto à existência de assíntota oblíqua do seu gráfico."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para $x\\to+\\infty$, tem-se $f(x)=x-\\ln x$. Comece-se por calcular"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to+\\infty}\\dfrac{f(x)}{x}=\\lim_{x\\to+\\infty}\\dfrac{x-\\ln x}{x}=\\lim_{x\\to+\\infty}\\left(1-\\dfrac{\\ln x}{x}\\right)=1-0=1"
+        },
+        {
+          "type": "paragraph",
+          "text": "Calcule-se agora"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to+\\infty}(f(x)-x)=\\lim_{x\\to+\\infty}(x-\\ln x-x)=\\lim_{x\\to+\\infty}(-\\ln x)=-\\infty"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como este limite não é finito, o gráfico da função $f$ não tem assíntota oblíqua."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\lim_{x\\to+\\infty}\\dfrac{f(x)}{x}=\\lim_{x\\to+\\infty}\\dfrac{x-\\ln x}{x}$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\lim_{x\\to+\\infty}\\dfrac{x-\\ln x}{x}=\\lim_{x\\to+\\infty}\\left(1-\\dfrac{\\ln x}{x}\\right)$",
+          "points": 3,
+          "sourcePage": 9
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\lim_{x\\to+\\infty}\\left(1-\\dfrac{\\ln x}{x}\\right)=1-\\lim_{x\\to+\\infty}\\dfrac{\\ln x}{x}$",
+          "points": 2,
+          "sourcePage": 9
+        },
+        {
+          "id": "r4",
+          "label": "Reconhecer que $\\lim_{x\\to+\\infty}\\dfrac{\\ln x}{x}=0$",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r5",
+          "label": "Obter o valor de $\\lim_{x\\to+\\infty}\\dfrac{f(x)}{x}$ ($1$)",
+          "points": 1,
+          "sourcePage": 9
+        },
+        {
+          "id": "r6",
+          "label": "Escrever $\\lim_{x\\to+\\infty}(f(x)-x)=\\lim_{x\\to+\\infty}(x-\\ln x-x)$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r7",
+          "label": "Escrever $\\lim_{x\\to+\\infty}(x-\\ln x-x)=\\lim_{x\\to+\\infty}(-\\ln x)$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r8",
+          "label": "Obter o valor de $\\lim_{x\\to+\\infty}(f(x)-x)$ ($-\\infty$)",
+          "points": 2,
+          "sourcePage": 10
+        },
+        {
+          "id": "r9",
+          "label": "Concluir que o gráfico da função $f$ não tem assíntota oblíqua",
+          "points": 3,
+          "sourcePage": 10
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 9,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q4-2",
+      "number": "4.2.",
+      "parentNumber": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Estude a função $f$ quanto à monotonia e quanto à existência de extremos relativos, no intervalo $\\left]-\\dfrac{\\pi}{2},0\\right[$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "No intervalo $\\left]-\\dfrac{\\pi}{2},0\\right[$, tem-se $f(x)=\\dfrac{2+\\operatorname{sen}x}{\\cos x}$. Derivando,"
+        },
+        {
+          "type": "math",
+          "tex": "f'(x)=\\dfrac{\\cos x\\cdot\\cos x-(2+\\operatorname{sen}x)(-\\operatorname{sen}x)}{\\cos^2x}=\\dfrac{\\cos^2x+2\\operatorname{sen}x+\\operatorname{sen}^2x}{\\cos^2x}=\\dfrac{1+2\\operatorname{sen}x}{\\cos^2x}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fazendo $f'(x)=0$, obtém-se $1+2\\operatorname{sen}x=0$, isto é, $\\operatorname{sen}x=-\\dfrac{1}{2}$. No intervalo $\\left]-\\dfrac{\\pi}{2},0\\right[$, a única solução é $x=-\\dfrac{\\pi}{6}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $\\cos^2x>0$, o sinal de $f'(x)$ é o sinal de $1+2\\operatorname{sen}x$: é negativo em $\\left]-\\dfrac{\\pi}{2},-\\dfrac{\\pi}{6}\\right[$ e positivo em $\\left]-\\dfrac{\\pi}{6},0\\right[$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $f$ é decrescente em $\\left]-\\dfrac{\\pi}{2},-\\dfrac{\\pi}{6}\\right]$ e crescente em $\\left[-\\dfrac{\\pi}{6},0\\right[$. A função tem um mínimo relativo para $x=-\\dfrac{\\pi}{6}$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $f'(x)$ em $\\left]-\\dfrac{\\pi}{2},0\\right[$",
+          "points": 4,
+          "detail": "Nota oficial: se for evidente a intenção de determinar a expressão da derivada da função, a pontuação mínima a atribuir nesta etapa é $1$ ponto. Nota oficial: se for utilizada a expressão $x-\\ln x$, a pontuação máxima a atribuir à resposta é $2$ pontos ($1$ ponto pela intenção de calcular $f'(x)$ e $1$ ponto pela intenção de resolver a equação $f'(x)=0$).",
+          "sourcePage": 10
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $f'(x)=0$",
+          "points": 1,
+          "sourcePage": 10
+        },
+        {
+          "id": "r3",
+          "label": "Obter o zero de $f'$ em $\\left]-\\dfrac{\\pi}{2},0\\right[$ ($x=-\\dfrac{\\pi}{6}$)",
+          "points": 4,
+          "sourcePage": 10
+        },
+        {
+          "id": "r4",
+          "label": "Apresentar um quadro de sinal de $f'$ e de monotonia de $f$ (ou equivalente)",
+          "points": 5,
+          "detail": "Notas oficiais: se, na primeira linha do quadro, a resposta apresentar $-\\infty$ em vez de $-\\dfrac{\\pi}{2}$, a pontuação a atribuir nesta etapa é desvalorizada em $1$ ponto; se apresentar $+\\infty$ em vez de $0$, a pontuação a atribuir nesta etapa é desvalorizada em $2$ pontos.",
+          "sourcePage": 10
+        },
+        {
+          "id": "r5",
+          "label": "Concluir que a função tem um mínimo para $x=-\\dfrac{\\pi}{6}$",
+          "points": 1,
+          "sourcePage": 10
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 12,
+        "criteriaPage": 10,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q4-3",
+      "number": "4.3.",
+      "parentNumber": "4.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $r$ a reta tangente ao gráfico da função $f$ no ponto de abcissa $\\dfrac{1}{2}$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Além do ponto de tangência, a reta $r$ intersecta o gráfico de $f$ em mais dois pontos, $A$ e $B$, cujas abcissas pertencem ao intervalo $\\left]-\\dfrac{\\pi}{2},0\\right[$ (considere que o ponto $A$ é o de menor abcissa)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Determine analiticamente a equação reduzida da reta $r$ e, utilizando a calculadora gráfica, obtenha as abcissas dos pontos $A$ e $B$."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente essas abcissas arredondadas às centésimas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na sua resposta, reproduza, num referencial, o gráfico da função ou os gráficos das funções que visualizar na calculadora e que lhe permite(m) resolver o problema."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Para $x>0$, $f(x)=x-\\ln x$, pelo que $f'(x)=1-\\dfrac{1}{x}$."
+        },
+        {
+          "type": "math",
+          "tex": "f'\\left(\\dfrac{1}{2}\\right)=1-2=-1,\\qquad f\\left(\\dfrac{1}{2}\\right)=\\dfrac{1}{2}-\\ln\\dfrac{1}{2}=\\dfrac{1}{2}+\\ln2"
+        },
+        {
+          "type": "paragraph",
+          "text": "A equação reduzida da reta tangente é"
+        },
+        {
+          "type": "math",
+          "tex": "y-\\left(\\dfrac{1}{2}+\\ln2\\right)=-1\\left(x-\\dfrac{1}{2}\\right)\\iff y=-x+1+\\ln2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reproduzindo na calculadora os gráficos de $f$ e da reta $r$ e determinando os pontos de intersecção no intervalo $\\left]-\\dfrac{\\pi}{2},0\\right[$, obtêm-se as abcissas dos pontos $A$ e $B$, arredondadas às centésimas:"
+        },
+        {
+          "type": "math",
+          "tex": "x_A\\approx-1{,}19,\\qquad x_B\\approx-0{,}17"
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Determinar $f'(x)$ em $]0,+\\infty[$",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r2",
+          "label": "Obter $f'\\left(\\dfrac{1}{2}\\right)$ ($-1$)",
+          "points": 1,
+          "sourcePage": 11
+        },
+        {
+          "id": "r3",
+          "label": "Obter $f\\left(\\dfrac{1}{2}\\right)$ ($\\dfrac{1}{2}+\\ln2$)",
+          "points": 1,
+          "sourcePage": 11
+        },
+        {
+          "id": "r4",
+          "label": "Escrever a equação reduzida da reta $r$ ($y=-x+1+\\ln2$)",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r5",
+          "label": "Reproduzir o(s) gráfico(s) da(s) função(ões) visualizado(s) na calculadora que permite(m) resolver o problema",
+          "points": 5,
+          "detail": "Nota oficial: se não for apresentado o referencial, a pontuação a atribuir nesta etapa é desvalorizada em 1 ponto.",
+          "sourcePage": 11
+        },
+        {
+          "id": "r6",
+          "label": "Apresentar a abcissa do ponto $A$ ($-1{,}19$)",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r7",
+          "label": "Apresentar a abcissa do ponto $B$ ($-0{,}17$)",
+          "points": 2,
+          "sourcePage": 11
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 13,
+        "criteriaPage": 11,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q5-1",
+      "number": "5.1.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "O José e o António acordaram que a taxa de juro mensal seria $0{,}3\\%$ ($x=0{,}003$)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Em quantos meses será pago o empréstimo, sabendo-se que o José irá pagar uma prestação mensal de $24$ euros?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apresente o resultado arredondado às unidades."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se, em cálculos intermédios, proceder a arredondamentos, conserve, no mínimo, cinco casas decimais."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Equacionando o problema com $p=24$ e $x=0{,}003$,"
+        },
+        {
+          "type": "math",
+          "tex": "24=\\dfrac{600\\times0{,}003}{1-e^{-0{,}003n}}"
+        },
+        {
+          "type": "math",
+          "tex": "24(1-e^{-0{,}003n})=1{,}8\\iff1-e^{-0{,}003n}=\\dfrac{1{,}8}{24}\\iff1-e^{-0{,}003n}=\\dfrac{3}{40}"
+        },
+        {
+          "type": "math",
+          "tex": "e^{-0{,}003n}=\\dfrac{37}{40}\\iff-0{,}003n=\\ln\\left(\\dfrac{37}{40}\\right)\\iff n=\\dfrac{\\ln\\left(\\dfrac{37}{40}\\right)}{-0{,}003}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Obtém-se $n\\approx25{,}99$, pelo que o empréstimo será pago em $26$ meses."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Equacionar o problema",
+          "points": 3,
+          "sourcePage": 11
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $24=\\dfrac{600\\times0{,}003}{1-e^{-0{,}003n}}\\Leftrightarrow24(1-e^{-0{,}003n})=1{,}8$",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $24(1-e^{-0{,}003n})=1{,}8\\Leftrightarrow1-e^{-0{,}003n}=\\dfrac{1{,}8}{24}$",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $1-e^{-0{,}003n}=\\dfrac{1{,}8}{24}\\Leftrightarrow e^{-0{,}003n}=\\dfrac{37}{40}$",
+          "points": 2,
+          "sourcePage": 11
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $e^{-0{,}003n}=\\dfrac{37}{40}\\Leftrightarrow-0{,}003n=\\ln\\left(\\dfrac{37}{40}\\right)$",
+          "points": 3,
+          "sourcePage": 11
+        },
+        {
+          "id": "r6",
+          "label": "Escrever $-0{,}003n=\\ln\\left(\\dfrac{37}{40}\\right)\\Leftrightarrow n=\\dfrac{\\ln\\left(\\dfrac{37}{40}\\right)}{-0{,}003}$",
+          "points": 1,
+          "sourcePage": 11
+        },
+        {
+          "id": "r7",
+          "label": "Responder ao problema ($26$ meses)",
+          "points": 2,
+          "detail": "Nota oficial: se a resposta for $n\\approx26$, esta etapa é considerada como cumprida.",
+          "sourcePage": 11
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 13,
+        "criteriaPage": 11,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q5-2",
+      "number": "5.2.",
+      "parentNumber": "5.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Determine $\\displaystyle\\lim_{x\\to0}\\dfrac{600x}{1-e^{-nx}}$, em função de $n$, e interprete o resultado no contexto da situação descrita."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Critérios oficiais: este limite pode ser determinado por, pelo menos, três processos. No 1.º processo, fazendo $y=-nx$ (com $x\\to0$ tem-se $y\\to0$):"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to0}\\dfrac{600x}{1-e^{-nx}}=\\lim_{y\\to0}\\dfrac{600\\left(-\\dfrac{y}{n}\\right)}{1-e^y}=\\lim_{y\\to0}\\dfrac{-600y}{n(1-e^y)}=\\dfrac{600}{n}\\lim_{y\\to0}\\dfrac{y}{e^y-1}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como $\\displaystyle\\lim_{y\\to0}\\dfrac{e^y-1}{y}=1$, obtém-se"
+        },
+        {
+          "type": "math",
+          "tex": "\\lim_{x\\to0}\\dfrac{600x}{1-e^{-nx}}=\\dfrac{600}{n}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Interpretação: quando a taxa de juro tende para zero, a prestação mensal tende para o quociente entre o valor do empréstimo e o número de prestações mensais."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Escrever $\\lim_{x\\to0}\\dfrac{600x}{1-e^{-nx}}=\\lim_{y\\to0}\\dfrac{600\\left(-\\dfrac{y}{n}\\right)}{1-e^y}$, com $y=-nx$",
+          "points": 2,
+          "sourcePage": 12
+        },
+        {
+          "id": "r2",
+          "label": "Escrever $\\lim_{y\\to0}\\dfrac{600\\left(-\\dfrac{y}{n}\\right)}{1-e^y}=\\lim_{y\\to0}\\dfrac{-600y}{n(1-e^y)}$",
+          "points": 1,
+          "sourcePage": 12
+        },
+        {
+          "id": "r3",
+          "label": "Escrever $\\lim_{y\\to0}\\dfrac{-600y}{n(1-e^y)}=\\dfrac{600}{n}\\lim_{y\\to0}\\dfrac{-y}{1-e^y}$",
+          "points": 1,
+          "sourcePage": 12
+        },
+        {
+          "id": "r4",
+          "label": "Escrever $\\dfrac{600}{n}\\lim_{y\\to0}\\dfrac{-y}{1-e^y}=\\dfrac{600}{n}\\lim_{y\\to0}\\dfrac{y}{e^y-1}$",
+          "points": 2,
+          "sourcePage": 12
+        },
+        {
+          "id": "r5",
+          "label": "Escrever $\\dfrac{600}{n}\\lim_{y\\to0}\\dfrac{y}{e^y-1}=\\dfrac{600}{n}\\lim_{y\\to0}\\dfrac{1}{\\dfrac{e^y-1}{y}}$",
+          "points": 2,
+          "sourcePage": 12
+        },
+        {
+          "id": "r6",
+          "label": "Reconhecer o limite notável $\\lim_{x\\to0}\\dfrac{e^x-1}{x}=1$",
+          "points": 1,
+          "sourcePage": 12
+        },
+        {
+          "id": "r7",
+          "label": "Obter o valor de $\\lim_{x\\to0}\\dfrac{600x}{1-e^{-nx}}$ ($\\dfrac{600}{n}$)",
+          "points": 1,
+          "sourcePage": 12
+        },
+        {
+          "id": "r8",
+          "label": "Interpretar o resultado no contexto da situação descrita (quando a taxa de juro tende para zero, a prestação mensal tende para o quociente entre o valor do empréstimo e o número de prestações mensais)",
+          "points": 5,
+          "sourcePage": 13
+        }
+      ],
+      "points": 15,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 13,
+        "criteriaPage": 12,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    },
+    {
+      "id": "q6",
+      "number": "6.",
+      "kind": "constructed",
+      "statement": [
+        {
+          "type": "paragraph",
+          "text": "Seja $g$ uma função contínua, de domínio $\\mathbb{R}$, tal que:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "para todo o número real $x$, $(g\\circ g)(x)=x$",
+            "para um certo número real $a$, tem-se $g(a)>a+1$"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mostre que a equação $g(x)=x+1$ é possível no intervalo $\\left]a,g(a)\\right[$."
+        }
+      ],
+      "officialSolution": [
+        {
+          "type": "paragraph",
+          "text": "Seja $h$ a função definida em $\\left[a,g(a)\\right]$ por $h(x)=g(x)-x-1$. Como $g$ é contínua, $h$ é contínua em $\\left[a,g(a)\\right]$."
+        },
+        {
+          "type": "math",
+          "tex": "h(a)=g(a)-a-1>0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Por outro lado, como $g(g(a))=a$,"
+        },
+        {
+          "type": "math",
+          "tex": "h(g(a))=g(g(a))-g(a)-1=a-g(a)-1=-\\bigl(g(a)-a+1\\bigr)<0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assim, $h$ é contínua em $\\left[a,g(a)\\right]$, $h(a)>0$ e $h(g(a))<0$. Pelo teorema de Bolzano, existe pelo menos um $c\\in\\left]a,g(a)\\right[$ tal que $h(c)=0$, isto é, $g(c)=c+1$. Logo, a equação $g(x)=x+1$ é possível no intervalo $\\left]a,g(a)\\right[$."
+        }
+      ],
+      "rubric": [
+        {
+          "id": "r1",
+          "label": "Referir que, em $\\left[a,g(a)\\right]$, a função $h$, definida por $h(x)=g(x)-x-1$, é contínua",
+          "points": 1,
+          "detail": "Notas oficiais: se apenas for referido que a função $h$ é contínua, esta etapa é considerada como cumprida; se for referido que a função $h$ é contínua em $\\left]a,g(a)\\right[$, a pontuação a atribuir nesta etapa é $0$ pontos.",
+          "sourcePage": 13
+        },
+        {
+          "id": "r2",
+          "label": "Determinar $h(a)$",
+          "points": 1,
+          "sourcePage": 13
+        },
+        {
+          "id": "r3",
+          "label": "Determinar $h(g(a))$",
+          "points": 2,
+          "sourcePage": 13
+        },
+        {
+          "id": "r4",
+          "label": "Referir que $h(a)>0$",
+          "points": 1,
+          "sourcePage": 13
+        },
+        {
+          "id": "r5",
+          "label": "Justificar que $h(g(a))<0$",
+          "points": 3,
+          "detail": "Nota oficial: se apenas for referido que $h(g(a))<0$, sem qualquer justificação, a pontuação a atribuir nesta etapa é $0$ pontos.",
+          "sourcePage": 13
+        },
+        {
+          "id": "r6",
+          "label": "Evocar o teorema de Bolzano para concluir que a função $h$ tem pelo menos um zero em $\\left]a,g(a)\\right[$",
+          "points": 1,
+          "sourcePage": 13
+        },
+        {
+          "id": "r7",
+          "label": "Concluir o pretendido",
+          "points": 1,
+          "sourcePage": 13
+        }
+      ],
+      "points": 10,
+      "topics": [
+        "funcoes"
+      ],
+      "source": {
+        "examPage": 13,
+        "criteriaPage": 13,
+        "examDocumentId": "mat-a-635-2016-f2-exam",
+        "criteriaDocumentId": "mat-a-635-2016-f2-criteria"
+      }
+    }
+  ],
+  "content": {
+    "status": "validated",
+    "revision": 1,
+    "updatedAt": "2026-12-22T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.wrangler/
+coverage/
+playwright-report/
+test-results/
+.env
+.env.*
+content/cache/
+content/raw/
+*.log
+.DS_Store
+
+.dev.vars
+
+content/generated/
+*.tsbuildinfo
