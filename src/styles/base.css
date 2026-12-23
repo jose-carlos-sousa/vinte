@@ -1,31 +1,3 @@
-:root {
-  --paper: #f4f6fc;
-  --surface: #ffffff;
-  --surface-soft: #f1f4ff;
-  --ink: #0e1733;
-  --ink-soft: #3f4b68;
-  --muted: #5f6c8a;
-  --line: #dfe5f3;
-  --line-strong: #b7c3df;
-  --green: #2e4bff;
-  --green-strong: #1f38d1;
-  --green-deep: #111c44;
-  --green-pale: #e9edff;
-  --coral: #ff8a4c;
-  --coral-strong: #c45118;
-  --coral-pale: #fff0e6;
-  --gold-pale: #fff8e5;
-  --lime: #d8f36b;
-  --lime-strong: #b9dd2f;
-  --navy: #111c44;
-  --font-display: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-sans: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --shadow-card: 0 1px 2px rgba(14, 23, 51, 0.04), 0 14px 34px rgba(14, 23, 51, 0.07);
-  --shadow-hover: 0 2px 4px rgba(14, 23, 51, 0.05), 0 20px 44px rgba(14, 23, 51, 0.11);
-  --radius-card: 22px;
-  color-scheme: light;
-}
-
 *,
 *::before,
 *::after {
@@ -42,7 +14,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   background-color: var(--paper);
-  background-image: linear-gradient(180deg, #f8f9fe 0%, var(--paper) 360px);
+  background-image: linear-gradient(180deg, var(--surface) 0%, var(--paper) 360px);
   background-attachment: fixed;
   color: var(--ink);
   font-family: var(--font-sans);
@@ -97,7 +69,7 @@ button {
 }
 
 a {
-  color: var(--green);
+  color: var(--blue-soft);
 }
 
 img,
@@ -106,8 +78,8 @@ svg {
 }
 
 ::selection {
-  background: #d8f36b;
-  color: var(--ink);
+  background: var(--lime);
+  color: var(--on-lime);
 }
 
 :focus-visible {
@@ -122,8 +94,8 @@ svg {
   z-index: 300;
   padding: 10px 14px;
   border-radius: 10px;
-  background: var(--ink);
-  color: #ffffff;
+  background: var(--surface-soft);
+  color: var(--ink);
   font-weight: 700;
   text-decoration: none;
 }
@@ -166,7 +138,7 @@ svg {
 }
 
 .eyebrow-light {
-  color: #d8f36b;
+  color: var(--lime);
 }
 
 .page-lead {
@@ -185,10 +157,10 @@ svg {
   justify-content: center;
   width: 78px;
   height: 78px;
-  border: 1.5px solid var(--ink);
+  border: 1.5px solid var(--line-strong);
   border-radius: 50%;
   background: var(--surface);
-  box-shadow: 3px 3px 0 var(--ink);
+  box-shadow: none;
 }
 
 .header-count strong {
@@ -224,7 +196,7 @@ svg {
 }
 
 .back-link:hover {
-  color: var(--green);
+  color: var(--blue-soft);
 }
 
 .page-notice {
@@ -233,10 +205,10 @@ svg {
   gap: 8px;
   margin: 0;
   padding: 10px 13px;
-  border: 1px solid #bfe0cd;
+  border: 1px solid color-mix(in srgb, var(--good) 45%, transparent);
   border-radius: 14px;
-  background: #ecf7f1;
-  color: #1c5742;
+  background: var(--surface-soft);
+  color: var(--good);
   font-size: 0.83rem;
   line-height: 1.45;
 }
@@ -253,10 +225,10 @@ svg {
   gap: 7px;
   margin: 0;
   padding: 9px 12px;
-  border: 1px solid #f0d192;
+  border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent);
   border-radius: 13px;
   background: var(--gold-pale);
-  color: #6d4f11;
+  color: var(--warn);
   font-size: 0.81rem;
   line-height: 1.45;
 }
@@ -268,7 +240,7 @@ svg {
   padding: 0;
   border: 0;
   background: none;
-  color: var(--green);
+  color: var(--blue-soft);
   font-family: inherit;
   font-size: 0.8rem;
   font-weight: 700;
@@ -307,10 +279,10 @@ svg {
 }
 
 .btn-primary {
-  border-color: var(--ink);
+  border-color: var(--line-strong);
   background: var(--green);
-  color: #ffffff;
-  box-shadow: 3px 3px 0 var(--ink);
+  color: var(--ink);
+  box-shadow: none;
 }
 
 .btn-primary:hover:not(:disabled) {
@@ -318,18 +290,18 @@ svg {
 }
 
 .btn-primary:active:not(:disabled) {
-  box-shadow: 1px 1px 0 var(--ink);
+  box-shadow: none;
 }
 
 .btn-accent {
-  border-color: var(--ink);
+  border-color: var(--line-strong);
   background: var(--coral);
-  color: #fff;
-  box-shadow: 3px 3px 0 var(--ink);
+  color: var(--ink);
+  box-shadow: none;
 }
 
 .btn-accent:hover:not(:disabled) {
-  background: #e27338;
+  background: var(--warn);
 }
 
 .btn-secondary {
@@ -339,8 +311,8 @@ svg {
 }
 
 .btn-secondary:hover:not(:disabled) {
-  border-color: var(--ink);
-  background: #fff;
+  border-color: var(--line-strong);
+  background: var(--surface);
 }
 
 .btn-ghost {
@@ -350,30 +322,30 @@ svg {
 }
 
 .btn-ghost:hover:not(:disabled) {
-  background: rgba(14, 23, 51, 0.06);
+  background: color-mix(in srgb, var(--shade) 6%, transparent);
   color: var(--ink);
 }
 
 .btn-cream {
-  border-color: #ffffff;
-  background: #ffffff;
-  color: var(--green-strong);
-  box-shadow: 3px 3px 0 var(--coral);
+  border-color: var(--line);
+  background: var(--surface);
+  color: var(--blue-soft);
+  box-shadow: none;
 }
 
 .btn-cream:hover:not(:disabled) {
-  background: #fff;
+  background: var(--surface);
 }
 
 .btn-outline-light {
-  border-color: rgba(255, 255, 255, 0.45);
-  background: rgba(255, 255, 255, 0.06);
-  color: #ffffff;
+  border-color: color-mix(in srgb, var(--line-strong) 45%, transparent);
+  background: color-mix(in srgb, var(--surface-soft) 6%, transparent);
+  color: var(--ink);
 }
 
 .btn-outline-light:hover:not(:disabled) {
-  border-color: #ffffff;
-  background: rgba(255, 255, 255, 0.14);
+  border-color: var(--line);
+  background: color-mix(in srgb, var(--surface-soft) 14%, transparent);
 }
 
 .btn-sm {
@@ -414,26 +386,26 @@ svg {
 }
 
 .icon-btn:hover {
-  border-color: var(--ink);
+  border-color: var(--line-strong);
   color: var(--ink);
 }
 
 .icon-btn-light {
   width: 36px;
   height: 36px;
-  border-color: rgba(255, 255, 255, 0.24);
-  background: rgba(255, 255, 255, 0.1);
-  color: #ffffff;
+  border-color: color-mix(in srgb, var(--line-strong) 24%, transparent);
+  background: color-mix(in srgb, var(--surface-soft) 10%, transparent);
+  color: var(--ink);
 }
 
 .icon-btn-light:hover {
-  border-color: #ffffff;
-  color: #ffffff;
+  border-color: var(--line);
+  color: var(--ink);
 }
 
 .save-btn.is-saved {
-  border-color: #b9c7ff;
-  background: #eef2ff;
+  border-color: color-mix(in srgb, var(--blue) 45%, transparent);
+  background: var(--surface);
   color: var(--coral-strong);
 }
 
@@ -442,9 +414,9 @@ svg {
   align-items: center;
   gap: 4px;
   padding: 3px 8px;
-  border: 1px solid #dfe5f3;
+  border: 1px solid var(--line);
   border-radius: 999px;
-  background: #eef2fb;
+  background: var(--surface-soft);
   color: var(--ink-soft);
   font-size: 0.69rem;
   font-weight: 750;
@@ -454,34 +426,34 @@ svg {
 }
 
 .tag-points {
-  border-color: #c7d2ff;
+  border-color: color-mix(in srgb, var(--blue) 45%, transparent);
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
 }
 
 .tag-quick {
-  border-color: #ffc9ad;
+  border-color: color-mix(in srgb, var(--warn) 45%, transparent);
   background: var(--coral-pale);
   color: var(--coral-strong);
 }
 
 .tag-optional {
-  border-color: #f3d18c;
+  border-color: color-mix(in srgb, var(--warn) 45%, transparent);
   background: var(--gold-pale);
-  color: #7a4e0a;
+  color: var(--warn);
 }
 
 .tag-curriculum {
-  border-color: #cdd2ef;
-  background: #f0f2ff;
-  color: #3f4a86;
+  border-color: color-mix(in srgb, var(--blue) 45%, transparent);
+  background: var(--surface);
+  color: var(--blue-soft);
   cursor: help;
 }
 
 .tag-mandatory {
-  border-color: #bfe3cd;
-  background: #e9f7ef;
-  color: var(--green);
+  border-color: color-mix(in srgb, var(--good) 45%, transparent);
+  background: var(--surface-soft);
+  color: var(--blue-soft);
 }
 
 .question-tags {
@@ -521,8 +493,8 @@ svg {
 }
 
 .topic-pill-light {
-  border-color: rgba(255, 255, 255, 0.24);
-  color: rgba(255, 255, 255, 0.82);
+  border-color: color-mix(in srgb, var(--line-strong) 24%, transparent);
+  color: color-mix(in srgb, var(--ink) 82%, transparent);
 }
 
 .section-head {
@@ -565,8 +537,8 @@ svg {
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: #ecf0ff;
-  color: var(--green);
+  background: var(--surface);
+  color: var(--blue-soft);
   transition:
     background 0.15s ease,
     color 0.15s ease,
@@ -601,7 +573,7 @@ svg {
   margin-bottom: 4px;
   border-radius: 20px;
   background: var(--green-pale);
-  color: var(--green);
+  color: var(--blue-soft);
 }
 
 .empty-actions {
@@ -625,7 +597,7 @@ svg {
 .skeleton-line,
 .skeleton-option {
   border-radius: 999px;
-  background: linear-gradient(90deg, #e9edf7 25%, #f2f4fb 42%, #e9edf7 60%);
+  background: linear-gradient(90deg, var(--surface-soft) 25%, var(--surface) 42%, var(--surface-soft) 60%);
   background-size: 300% 100%;
   animation: skeleton-shimmer 1.6s ease infinite;
 }
@@ -652,7 +624,7 @@ svg {
 .skeleton-hero {
   min-height: 250px;
   border-radius: 30px;
-  background: linear-gradient(90deg, #dde3f0 25%, #eef1fa 42%, #dde3f0 60%);
+  background: linear-gradient(90deg, var(--surface-soft) 25%, var(--surface-soft) 42%, var(--surface-soft) 60%);
   background-size: 300% 100%;
   animation: skeleton-shimmer 1.6s ease infinite;
 }

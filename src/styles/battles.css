@@ -1,7 +1,7 @@
 .battle-error {
-  border-color: #f2c0c4;
+  border-color: color-mix(in srgb, var(--bad) 45%, transparent);
   background: var(--coral-pale);
-  color: #8b2530;
+  color: var(--bad);
 }
 
 .spin {
@@ -18,11 +18,11 @@
   0%,
   100% {
     transform: scale(1);
-    box-shadow: 0 0 0 0 rgba(255, 138, 76, 0.3);
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--shade) 30%, transparent);
   }
   50% {
     transform: scale(1.04);
-    box-shadow: 0 0 0 12px rgba(255, 138, 76, 0);
+    box-shadow: 0 0 0 12px color-mix(in srgb, var(--shade) 0%, transparent);
   }
 }
 
@@ -32,15 +32,15 @@
   gap: 24px;
   align-items: center;
   padding: 28px;
-  border-color: var(--green-deep);
-  background-color: var(--green-deep);
-  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  border-color: var(--line-strong);
+  background-color: var(--surface-soft);
+  background-image: radial-gradient(color-mix(in srgb, var(--surface-soft) 8%, transparent) 1px, transparent 1px);
   background-size: 20px 20px;
-  color: #ffffff;
+  color: var(--ink);
 }
 
 .battle-hero .eyebrow {
-  color: #d8f36b;
+  color: var(--lime);
 }
 
 .battle-rating-block {
@@ -69,10 +69,10 @@
   align-items: center;
   min-height: 26px;
   padding: 3px 10px;
-  border: 1px solid rgba(216, 243, 107, 0.6);
+  border: 1px solid color-mix(in srgb, var(--lime) 60%, transparent);
   border-radius: 999px;
-  background: rgba(216, 243, 107, 0.16);
-  color: #d8f36b;
+  background: color-mix(in srgb, var(--lime) 16%, transparent);
+  color: var(--lime);
   font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.06em;
@@ -82,7 +82,7 @@
 
 .battle-rating-note {
   max-width: 460px;
-  color: rgba(255, 255, 255, 0.78);
+  color: color-mix(in srgb, var(--ink) 78%, transparent);
   font-size: 0.86rem;
   line-height: 1.5;
 }
@@ -92,7 +92,7 @@
   flex-wrap: wrap;
   gap: 8px 16px;
   margin-top: 6px;
-  color: rgba(255, 255, 255, 0.72);
+  color: color-mix(in srgb, var(--ink) 72%, transparent);
   font-size: 0.78rem;
   font-weight: 650;
 }
@@ -110,19 +110,19 @@
 }
 
 .battle-cta-note {
-  color: rgba(255, 255, 255, 0.66);
+  color: color-mix(in srgb, var(--ink) 66%, transparent);
   font-size: 0.74rem;
   line-height: 1.45;
   text-align: center;
 }
 
 .battle-cta .btn-ghost {
-  color: #d8f36b;
+  color: var(--lime);
 }
 
 .battle-cta .btn-ghost:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.1);
-  color: #ffffff;
+  background: color-mix(in srgb, var(--surface-soft) 10%, transparent);
+  color: var(--ink);
 }
 
 .battle-info-grid {
@@ -197,19 +197,19 @@
 .battle-history-outcome.is-win,
 .battle-reveal-badge.is-win {
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
 }
 
 .battle-history-outcome.is-loss,
 .battle-reveal-badge.is-loss {
   background: var(--coral-pale);
-  color: #8b2530;
+  color: var(--bad);
 }
 
 .battle-history-outcome.is-draw,
 .battle-reveal-badge.is-draw {
   background: var(--gold-pale);
-  color: #7a5716;
+  color: var(--warn);
 }
 
 .battle-history-copy {
@@ -245,12 +245,12 @@
 
 .battle-history-delta.is-positive,
 .battle-delta.is-positive {
-  color: #17804f;
+  color: var(--good);
 }
 
 .battle-history-delta.is-negative,
 .battle-delta.is-negative {
-  color: #c45118;
+  color: var(--warn);
 }
 
 .battle-empty-copy {
@@ -289,7 +289,7 @@
   height: 66px;
   border-radius: 50%;
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
   animation: battle-pulse 1.6s ease-in-out infinite;
 }
 
@@ -342,7 +342,7 @@
   padding: 7px 10px;
   border-radius: 10px;
   background: var(--coral-pale);
-  color: #8b2530;
+  color: var(--bad);
   font-size: 0.8rem;
   font-weight: 650;
   line-height: 1.4;
@@ -369,12 +369,12 @@
 
 .battle-side.is-own {
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
 }
 
 .battle-side.is-opponent {
   background: var(--coral-pale);
-  color: #8b2530;
+  color: var(--bad);
 }
 
 .battle-side span {
@@ -436,9 +436,9 @@
 }
 
 .battle-banner-warn {
-  border: 1px solid #ecd29b;
+  border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent);
   background: var(--gold-pale);
-  color: #6b4a12;
+  color: var(--warn);
 }
 
 .battle-question-card {
@@ -470,16 +470,16 @@
 }
 
 .battle-timer.is-low {
-  border-color: #f2c0c4;
+  border-color: color-mix(in srgb, var(--bad) 45%, transparent);
   background: var(--coral-pale);
-  color: #8b2530;
+  color: var(--bad);
 }
 
 .battle-timer-track {
   height: 8px;
   overflow: hidden;
   border-radius: 999px;
-  background: rgba(14, 23, 51, 0.09);
+  background: color-mix(in srgb, var(--shade) 9%, transparent);
 }
 
 .battle-timer-track span {
@@ -578,18 +578,18 @@
 }
 
 .battle-result-hero.is-win {
-  border-color: #a8dcc0;
-  background: linear-gradient(135deg, #effaf4, var(--surface));
+  border-color: color-mix(in srgb, var(--good) 45%, transparent);
+  background: linear-gradient(135deg, var(--surface-soft), var(--surface));
 }
 
 .battle-result-hero.is-loss {
-  border-color: #f2c0c4;
-  background: linear-gradient(135deg, #fff1f2, var(--surface));
+  border-color: color-mix(in srgb, var(--bad) 45%, transparent);
+  background: linear-gradient(135deg, var(--surface), var(--surface));
 }
 
 .battle-result-hero.is-draw {
-  border-color: #f1d9a0;
-  background: linear-gradient(135deg, #fff8e5, var(--surface));
+  border-color: color-mix(in srgb, var(--warn) 45%, transparent);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--warn) 18%, var(--surface)), var(--surface));
 }
 
 .battle-result-headline h2 {
@@ -644,7 +644,7 @@
   padding: 12px 14px;
   border: 1px solid var(--line);
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.75);
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
 }
 
 .battle-result-rating-label {
@@ -851,9 +851,9 @@
 }
 
 .battle-provisional-light {
-  border-color: #e5c684;
+  border-color: color-mix(in srgb, var(--warn) 45%, transparent);
   background: var(--gold-pale);
-  color: #7a5716;
+  color: var(--warn);
 }
 
 .battle-progress-meta,
@@ -887,7 +887,7 @@
   height: 68px;
   border-radius: 50%;
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
 }
 
 .battle-gate h2 {
@@ -912,20 +912,20 @@
 }
 
 .battle-banner-success {
-  border: 1px solid #bfe0cd;
-  background: #ecf7f1;
-  color: #1c5742;
+  border: 1px solid color-mix(in srgb, var(--good) 45%, transparent);
+  background: var(--surface-soft);
+  color: var(--good);
 }
 
 .battle-banner-info {
-  border: 1px solid #c9d4ff;
-  background: #eef2ff;
-  color: #33427a;
+  border: 1px solid color-mix(in srgb, var(--blue) 45%, transparent);
+  background: var(--surface);
+  color: var(--blue-soft);
 }
 
 .battle-side.is-offline {
   background: var(--gold-pale);
-  color: #6b4a12;
+  color: var(--warn);
 }
 
 .battle-review-submissions {
@@ -937,11 +937,11 @@
 }
 
 .battle-review-submissions .is-right {
-  color: #17804f;
+  color: var(--good);
 }
 
 .battle-review-submissions .is-wrong {
-  color: #c45118;
+  color: var(--warn);
 }
 
 @media (max-width: 560px) {
@@ -953,10 +953,10 @@
 .battle-gate-invite {
   margin: 0;
   padding: 8px 12px;
-  border: 1px solid #c9d4ff;
+  border: 1px solid color-mix(in srgb, var(--blue) 45%, transparent);
   border-radius: 12px;
-  background: #eef2ff;
-  color: #33427a;
+  background: var(--surface);
+  color: var(--blue-soft);
   font-size: 0.8rem;
   font-weight: 650;
 }
@@ -989,7 +989,7 @@
   border: 1.5px dashed var(--line-strong);
   border-radius: 14px;
   background: var(--surface-soft);
-  color: var(--green-strong);
+  color: var(--blue-soft);
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: clamp(1.7rem, 7vw, 2.35rem);
   font-weight: 850;

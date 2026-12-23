@@ -1,0 +1,38 @@
+/* The only file with colour values. Every screen reads from here. */
+:root {
+  --paper: #0b1130;
+  --surface: #151d45;
+  --surface-soft: #1d2757;
+  --ink: #ffffff;
+  --ink-soft: #d3d9f2;
+  --muted: #9fa9d0;
+  --line: rgba(255, 255, 255, 0.11);
+  --line-strong: rgba(255, 255, 255, 0.24);
+  --blue: #3b55ff;
+  --blue-soft: #9aabff;
+  --lime: #d8f36b;
+  --on-lime: #0e1733;
+  --good: #34d794;
+  --bad: #ff6b7a;
+  --warn: #ffab57;
+  --shade: #030615;
+
+  /* names the older stylesheets use */
+  --green: var(--blue);
+  --green-strong: #2e44d9;
+  --green-deep: var(--surface);
+  --green-pale: #222c66;
+  --navy: var(--surface);
+  --coral: var(--warn);
+  --coral-strong: var(--warn);
+  --coral-pale: #3a2a33;
+  --gold-pale: #342f30;
+  --lime-strong: #b9dd2f;
+
+  --font-display: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-display);
+  --shadow-card: none;
+  --shadow-hover: 0 12px 30px color-mix(in srgb, var(--shade) 40%, transparent);
+  --radius-card: 20px;
+  color-scheme: dark;
+}

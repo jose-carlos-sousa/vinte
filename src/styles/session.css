@@ -120,7 +120,7 @@
   height: 7px;
   overflow: hidden;
   border-radius: 999px;
-  background: #e6ebf6;
+  background: var(--surface-soft);
 }
 
 .progress-track > span {
@@ -205,21 +205,21 @@
 }
 
 .map-btn.is-done {
-  border-color: #aab9ec;
+  border-color: color-mix(in srgb, var(--blue) 45%, transparent);
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
 }
 
 .map-btn.is-active {
-  border-color: var(--ink);
+  border-color: var(--line-strong);
   background: var(--green);
-  color: #ffffff;
+  color: var(--ink);
   box-shadow: 1.5px 1.5px 0 var(--ink);
 }
 
 .map-btn.is-active.is-done {
   background: var(--coral);
-  color: #fff;
+  color: var(--ink);
 }
 
 .session-main {
@@ -275,13 +275,13 @@
   align-items: center;
   gap: 19px;
   padding: 25px 29px;
-  border: 1.5px solid var(--ink);
+  border: 1.5px solid var(--line-strong);
   border-radius: 27px;
-  background-color: var(--green-deep);
-  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-color: var(--surface-soft);
+  background-image: radial-gradient(color-mix(in srgb, var(--surface-soft) 9%, transparent) 1px, transparent 1px);
   background-size: 22px 22px;
-  box-shadow: 5px 5px 0 var(--coral);
-  color: #ffffff;
+  box-shadow: none;
+  color: var(--ink);
 }
 
 .results-hero h1 {
@@ -291,14 +291,14 @@
 }
 
 .results-hero h1 span {
-  color: rgba(255, 255, 255, 0.55);
+  color: color-mix(in srgb, var(--ink) 55%, transparent);
   font-size: 0.48em;
   font-weight: 500;
 }
 
 .results-lead {
   margin: 0 0 12px;
-  color: rgba(255, 255, 255, 0.78);
+  color: color-mix(in srgb, var(--ink) 78%, transparent);
   font-size: 0.82rem;
   font-weight: 600;
   line-height: 1.5;
@@ -310,7 +310,7 @@
   height: 9px;
   overflow: hidden;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.16);
+  background: color-mix(in srgb, var(--surface-soft) 16%, transparent);
 }
 
 .results-bar span {
@@ -326,7 +326,7 @@
   gap: 6px;
   max-width: 650px;
   margin: 12px 0 0;
-  color: rgba(255, 255, 255, 0.65);
+  color: color-mix(in srgb, var(--ink) 65%, transparent);
   font-size: 0.7rem;
   line-height: 1.5;
 }
@@ -344,10 +344,10 @@
   justify-content: center;
   width: 108px;
   height: 108px;
-  border: 2px solid #ffffff;
+  border: 2px solid var(--line);
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.09);
-  box-shadow: 3px 3px 0 var(--coral);
+  background: color-mix(in srgb, var(--surface-soft) 9%, transparent);
+  box-shadow: none;
   text-align: center;
 }
 
@@ -359,7 +359,7 @@
 
 .results-score-badge span {
   margin-top: 3px;
-  color: rgba(255, 255, 255, 0.72);
+  color: color-mix(in srgb, var(--ink) 72%, transparent);
   font-size: 0.63rem;
   font-weight: 700;
 }
@@ -415,7 +415,7 @@
   padding: 4px 9px;
   border-radius: 999px;
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
   font-family: var(--font-display);
   font-size: 1.06rem;
   line-height: 1.3;
@@ -460,7 +460,7 @@
   height: 5px;
   overflow: hidden;
   border-radius: 999px;
-  background: #e9edf7;
+  background: var(--surface-soft);
 }
 
 .result-slot-track span {
@@ -480,14 +480,14 @@
   padding: 1px 5px;
   border-radius: 999px;
   background: var(--gold-pale);
-  color: #775413;
+  color: var(--warn);
   font-size: 0.57rem;
   font-weight: 800;
   white-space: nowrap;
 }
 
 .result-slot.is-dropped .result-slot-tag {
-  background: #e9edf7;
+  background: var(--surface-soft);
   color: var(--muted);
 }
 
@@ -556,7 +556,7 @@
   flex: none;
   padding: 3px 8px;
   border-radius: 999px;
-  background: #e9edf7;
+  background: var(--surface-soft);
   color: var(--muted);
   font-size: 0.67rem;
   font-weight: 800;
@@ -566,7 +566,7 @@
 
 .result-question-score.has-score {
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
 }
 
 .result-question-row > svg {
@@ -658,7 +658,7 @@
     grid-template-columns: 1fr;
     padding: 21px 18px;
     border-radius: 22px;
-    box-shadow: 4px 4px 0 var(--coral);
+    box-shadow: none;
   }
 
   .results-score-badge {
@@ -668,7 +668,7 @@
     height: auto;
     padding: 7px 14px;
     border-radius: 999px;
-    box-shadow: 2px 2px 0 var(--coral);
+    box-shadow: none;
   }
 
   .results-score-badge strong {

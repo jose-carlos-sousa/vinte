@@ -100,7 +100,7 @@
   padding: 19px 20px 16px;
   color: var(--ink);
   text-decoration: none;
-  box-shadow: 3px 3px 0 rgba(14, 23, 51, 0.11);
+  box-shadow: 3px 3px 0 color-mix(in srgb, var(--shade) 22%, transparent);
   transition:
     transform 0.16s ease,
     box-shadow 0.16s ease,
@@ -108,14 +108,14 @@
 }
 
 .exam-card:hover {
-  border-color: var(--ink);
+  border-color: var(--line-strong);
   transform: translate(-2px, -2px);
-  box-shadow: 5px 5px 0 var(--ink);
+  box-shadow: none;
 }
 
 .exam-card:active {
   transform: translate(1px, 1px);
-  box-shadow: 2px 2px 0 var(--ink);
+  box-shadow: none;
 }
 
 .exam-card-top {
@@ -135,8 +135,8 @@
 .year-badge {
   padding: 3px 8px;
   border-radius: 999px;
-  background: var(--ink);
-  color: #ffffff;
+  background: var(--surface-soft);
+  color: var(--ink);
   font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.025em;
@@ -158,7 +158,7 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: var(--green);
+  color: var(--blue-soft);
   font-size: 0.65rem;
   font-weight: 800;
   line-height: 1.3;
@@ -211,21 +211,21 @@
   gap: 10px;
   margin-top: auto;
   padding-top: 9px;
-  color: var(--green-strong);
+  color: var(--blue-soft);
   font-size: 0.75rem;
   font-weight: 800;
 }
 
 .exam-card:hover .round-arrow {
   background: var(--coral);
-  color: #fff;
+  color: var(--ink);
   transform: translateX(2px);
 }
 
 /* Exam detail */
 
 .eyebrow-light {
-  color: #d8f36b;
+  color: var(--lime);
 }
 
 .detail-hero {
@@ -234,13 +234,13 @@
   align-items: center;
   gap: 24px;
   padding: 29px 32px;
-  border: 1.5px solid var(--ink);
+  border: 1.5px solid var(--line-strong);
   border-radius: 28px;
-  background-color: var(--green-deep);
-  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-color: var(--surface-soft);
+  background-image: radial-gradient(color-mix(in srgb, var(--surface-soft) 9%, transparent) 1px, transparent 1px);
   background-size: 22px 22px;
-  box-shadow: 5px 5px 0 var(--coral);
-  color: #ffffff;
+  box-shadow: none;
+  color: var(--ink);
 }
 
 .detail-hero-copy {
@@ -255,7 +255,7 @@
 
 .detail-subtitle {
   margin: 0;
-  color: rgba(255, 255, 255, 0.76);
+  color: color-mix(in srgb, var(--ink) 76%, transparent);
   font-size: 0.86rem;
   font-weight: 650;
   line-height: 1.5;
@@ -264,7 +264,7 @@
 .detail-summary {
   max-width: 650px;
   margin: 11px 0 0;
-  color: rgba(255, 255, 255, 0.9);
+  color: color-mix(in srgb, var(--ink) 90%, transparent);
   font-size: 0.91rem;
   line-height: 1.58;
 }
@@ -287,10 +287,10 @@
   gap: 5px;
   min-height: 36px;
   padding: 6px 11px;
-  border: 1px solid rgba(216, 243, 107, 0.38);
+  border: 1px solid color-mix(in srgb, var(--lime) 38%, transparent);
   border-radius: 999px;
-  background: rgba(216, 243, 107, 0.16);
-  color: #d8f36b;
+  background: color-mix(in srgb, var(--lime) 16%, transparent);
+  color: var(--lime);
   font-size: 0.78rem;
   font-weight: 750;
 }
@@ -306,7 +306,7 @@
   align-items: flex-start;
   gap: 6px;
   margin: 12px 0 0;
-  color: #f4f7ff;
+  color: var(--ink);
   font-size: 0.76rem;
   line-height: 1.45;
 }
@@ -330,15 +330,15 @@
   gap: 2px;
   min-width: 82px;
   padding: 12px 9px;
-  border: 1px solid rgba(255, 255, 255, 0.19);
+  border: 1px solid color-mix(in srgb, var(--line-strong) 19%, transparent);
   border-radius: 17px;
-  background: rgba(255, 255, 255, 0.07);
+  background: color-mix(in srgb, var(--surface-soft) 7%, transparent);
   text-align: center;
 }
 
 .hero-stat svg {
   margin-bottom: 3px;
-  color: #d8f36b;
+  color: var(--lime);
 }
 
 .hero-stat strong {
@@ -348,7 +348,7 @@
 }
 
 .hero-stat span {
-  color: rgba(255, 255, 255, 0.68);
+  color: color-mix(in srgb, var(--ink) 68%, transparent);
   font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.03em;
@@ -422,7 +422,7 @@
 .question-row:hover .question-row-number {
   border-color: var(--green);
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
 }
 
 .question-row-body {
@@ -453,7 +453,7 @@
 
 .question-row:hover .round-arrow {
   background: var(--coral);
-  color: #fff;
+  color: var(--ink);
   transform: translateX(2px);
 }
 
@@ -461,8 +461,8 @@
   flex: none;
   padding: 4px 9px;
   border-radius: 999px;
-  background: var(--ink);
-  color: #ffffff;
+  background: var(--surface-soft);
+  color: var(--ink);
   font-size: 0.7rem;
   font-weight: 800;
   line-height: 1.35;
@@ -492,7 +492,7 @@
 }
 
 .scoring-section-head > span {
-  color: var(--green-strong);
+  color: var(--blue-soft);
   font-size: 0.76rem;
   font-weight: 800;
   white-space: nowrap;
@@ -508,10 +508,10 @@
 .scoring-section > .pick-note {
   margin-top: 6px;
   padding: 6px 8px;
-  border: 1px solid #f1d9a8;
+  border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent);
   border-radius: 9px;
   background: var(--gold-pale);
-  color: #674a15;
+  color: var(--warn);
   font-size: 0.72rem;
 }
 
@@ -545,7 +545,7 @@
 
 .slot-chip strong {
   flex: none;
-  color: var(--green-strong);
+  color: var(--blue-soft);
   font-size: 0.69rem;
 }
 
@@ -637,7 +637,7 @@
 .validated-note svg {
   flex: none;
   margin-top: 2px;
-  color: var(--green);
+  color: var(--blue-soft);
 }
 
 @media (max-width: 1100px) {
@@ -694,7 +694,7 @@
     gap: 18px;
     padding: 21px 18px;
     border-radius: 23px;
-    box-shadow: 4px 4px 0 var(--coral);
+    box-shadow: none;
   }
 
   .detail-hero h1 {

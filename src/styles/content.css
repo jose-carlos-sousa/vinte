@@ -93,7 +93,7 @@
 }
 
 .rich-list li::marker {
-  color: var(--green);
+  color: var(--blue-soft);
   font-weight: 700;
 }
 
@@ -210,7 +210,7 @@ pre.math-fallback {
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 15px;
-  background: #fff;
+  background: var(--surface);
   cursor: zoom-in;
 }
 
@@ -232,8 +232,8 @@ pre.math-fallback {
   gap: 5px;
   padding: 5px 9px;
   border-radius: 999px;
-  background: rgba(14, 23, 51, 0.82);
-  color: #ffffff;
+  background: color-mix(in srgb, var(--shade) 82%, transparent);
+  color: var(--ink);
   font-size: 0.68rem;
   font-weight: 750;
   line-height: 1.2;
@@ -255,8 +255,8 @@ pre.math-fallback {
   flex-direction: column;
   gap: 10px;
   padding: 14px;
-  background: rgba(9, 15, 36, 0.95);
-  color: #ffffff;
+  background: color-mix(in srgb, var(--shade) 95%, transparent);
+  color: var(--ink);
 }
 
 .figure-modal-bar {
@@ -302,8 +302,8 @@ pre.math-fallback {
   overflow: hidden;
   border-radius: 16px;
   background:
-    radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
-    rgba(255, 255, 255, 0.04);
+    radial-gradient(color-mix(in srgb, var(--surface-soft) 7%, transparent) 1px, transparent 1px),
+    color-mix(in srgb, var(--surface-soft) 4%, transparent);
   background-size: 20px 20px;
   cursor: grab;
   touch-action: none;
@@ -320,8 +320,8 @@ pre.math-fallback {
   max-height: 92%;
   transform-origin: center center;
   border-radius: 8px;
-  background: #fff;
-  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.4);
+  background: var(--surface);
+  box-shadow: 0 18px 60px color-mix(in srgb, var(--shade) 40%, transparent);
   pointer-events: none;
   user-select: none;
   will-change: transform;
@@ -329,7 +329,7 @@ pre.math-fallback {
 
 .figure-modal-tip {
   margin: 0;
-  color: rgba(255, 255, 255, 0.68);
+  color: color-mix(in srgb, var(--ink) 68%, transparent);
   font-size: 0.72rem;
   line-height: 1.4;
   text-align: center;

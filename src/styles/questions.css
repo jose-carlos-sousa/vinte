@@ -8,7 +8,7 @@
 .question-card {
   padding: 25px 28px 21px;
   border-radius: 26px;
-  box-shadow: 4px 4px 0 rgba(14, 23, 51, 0.14);
+  box-shadow: 4px 4px 0 color-mix(in srgb, var(--shade) 28%, transparent);
 }
 
 .question-topline {
@@ -51,7 +51,7 @@
 
 .option-btn:hover:not(:disabled) {
   border-color: var(--green);
-  background: #f7f9ff;
+  background: var(--surface);
 }
 
 .option-btn.is-selected {
@@ -61,15 +61,15 @@
 }
 
 .option-btn.is-correct {
-  border-color: #15855b;
-  background: #e7f6ee;
-  box-shadow: inset 0 0 0 1px #15855b;
+  border-color: color-mix(in srgb, var(--good) 45%, transparent);
+  background: var(--surface-soft);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--shade) 100%, transparent);
 }
 
 .option-btn.is-wrong {
-  border-color: #d6434d;
-  background: #fdecec;
-  box-shadow: inset 0 0 0 1px #d6434d;
+  border-color: color-mix(in srgb, var(--bad) 45%, transparent);
+  background: var(--surface-soft);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--shade) 100%, transparent);
 }
 
 .option-btn:disabled {
@@ -101,19 +101,19 @@
 .option-btn.is-selected .option-letter {
   border-color: var(--green);
   background: var(--green);
-  color: #ffffff;
+  color: var(--ink);
 }
 
 .option-btn.is-correct .option-letter {
-  border-color: #15855b;
-  background: #15855b;
-  color: #fff;
+  border-color: color-mix(in srgb, var(--good) 45%, transparent);
+  background: var(--good);
+  color: var(--on-lime);
 }
 
 .option-btn.is-wrong .option-letter {
-  border-color: #d6434d;
-  background: #d6434d;
-  color: #fff;
+  border-color: color-mix(in srgb, var(--bad) 45%, transparent);
+  background: var(--bad);
+  color: var(--ink);
 }
 
 .option-content {
@@ -142,18 +142,18 @@
 }
 
 .option-mark-correct {
-  background: #15855b;
-  color: #fff;
+  background: var(--good);
+  color: var(--on-lime);
 }
 
 .option-mark-wrong {
-  background: #d6434d;
-  color: #fff;
+  background: var(--bad);
+  color: var(--ink);
 }
 
 .option-mark-selected {
   border: 5px solid var(--green);
-  background: #ffffff;
+  background: var(--surface);
 }
 
 .selection-parts {
@@ -213,13 +213,13 @@
 }
 
 .selection-chip.is-correct {
-  border-color: #15855b;
-  background: #e7f6ee;
+  border-color: color-mix(in srgb, var(--good) 45%, transparent);
+  background: var(--surface-soft);
 }
 
 .selection-chip.is-wrong {
-  border-color: #d6434d;
-  background: #fdecec;
+  border-color: color-mix(in srgb, var(--bad) 45%, transparent);
+  background: var(--surface-soft);
 }
 
 .selection-chip:disabled {
@@ -247,13 +247,13 @@
 .selection-chip.is-correct .selection-id {
   border-color: var(--green);
   background: var(--green);
-  color: #ffffff;
+  color: var(--ink);
 }
 
 .selection-chip.is-wrong .selection-id {
-  border-color: #d6434d;
-  background: #d6434d;
-  color: #fff;
+  border-color: color-mix(in srgb, var(--bad) 45%, transparent);
+  background: var(--bad);
+  color: var(--ink);
 }
 
 .selection-text {
@@ -334,7 +334,7 @@
 
 .text-input::placeholder,
 .textarea-input::placeholder {
-  color: #8b94ad;
+  color: var(--blue-soft);
   opacity: 1;
 }
 
@@ -343,12 +343,12 @@
 .field-group select:focus {
   border-color: var(--green);
   outline: none;
-  box-shadow: 0 0 0 3px rgba(46, 75, 255, 0.14);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--shade) 28%, transparent);
 }
 
 .text-input:disabled,
 .textarea-input:disabled {
-  background: #f1f4fb;
+  background: var(--surface);
   color: var(--ink-soft);
   cursor: default;
   opacity: 0.82;
@@ -372,10 +372,10 @@
   gap: 7px;
   margin: 0;
   padding: 9px 12px;
-  border: 1px solid #e7c67c;
+  border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent);
   border-radius: 12px;
   background: var(--gold-pale);
-  color: #6a4b0e;
+  color: var(--warn);
   font-size: 0.8rem;
   line-height: 1.45;
 }
@@ -420,21 +420,21 @@
 }
 
 .feedback-success {
-  border-color: #a8dcc0;
-  background: #e7f6ee;
-  color: #126342;
+  border-color: color-mix(in srgb, var(--good) 45%, transparent);
+  background: var(--surface-soft);
+  color: var(--good);
 }
 
 .feedback-partial {
-  border-color: #e5c57d;
+  border-color: color-mix(in srgb, var(--warn) 45%, transparent);
   background: var(--gold-pale);
-  color: #65470d;
+  color: var(--warn);
 }
 
 .feedback-error {
-  border-color: #f2c0c4;
+  border-color: color-mix(in srgb, var(--bad) 45%, transparent);
   background: var(--coral-pale);
-  color: #8b2530;
+  color: var(--bad);
 }
 
 .feedback-icon {
@@ -445,7 +445,7 @@
   width: 37px;
   height: 37px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.65);
+  background: color-mix(in srgb, var(--surface) 65%, transparent);
 }
 
 .feedback-copy {
@@ -512,7 +512,7 @@
 }
 
 .section-kicker svg {
-  color: var(--green);
+  color: var(--blue-soft);
 }
 
 .official-answer-list {
@@ -581,7 +581,7 @@
   padding: 2px 7px;
   border-radius: 999px;
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
   font-size: 0.68rem;
   font-weight: 800;
 }
@@ -620,7 +620,7 @@
 }
 
 .criteria-list li > strong {
-  color: var(--green-strong);
+  color: var(--blue-soft);
   font-size: 0.78rem;
   white-space: nowrap;
 }
@@ -659,11 +659,11 @@
   flex-direction: column;
   align-items: flex-end;
   padding: 7px 12px;
-  border: 1.5px solid var(--ink);
+  border: 1.5px solid var(--line-strong);
   border-radius: 13px;
   background: var(--green);
-  color: #ffffff;
-  box-shadow: 2px 2px 0 var(--ink);
+  color: var(--ink);
+  box-shadow: none;
   line-height: 1.15;
 }
 
@@ -708,8 +708,8 @@
 }
 
 .rubric-check.is-checked {
-  border-color: #1e8f63;
-  background: #e7f6ee;
+  border-color: color-mix(in srgb, var(--good) 45%, transparent);
+  background: var(--surface-soft);
 }
 
 .rubric-box {
@@ -723,15 +723,15 @@
   border: 1.5px solid var(--line-strong);
   border-radius: 6px;
   background: var(--surface);
-  color: #fff;
+  color: var(--ink);
   transition:
     border-color 0.14s ease,
     background 0.14s ease;
 }
 
 .rubric-check.is-checked .rubric-box {
-  border-color: #15855b;
-  background: #15855b;
+  border-color: color-mix(in srgb, var(--good) 45%, transparent);
+  background: var(--good);
 }
 
 .rubric-copy {
@@ -755,7 +755,7 @@
 
 .rubric-points {
   flex: none;
-  color: var(--green-strong);
+  color: var(--blue-soft);
   font-size: 0.72rem;
   font-weight: 800;
   white-space: nowrap;
@@ -786,7 +786,7 @@
   padding: 1px 6px;
   border-radius: 999px;
   background: var(--green-pale);
-  color: var(--green-strong);
+  color: var(--blue-soft);
   font-size: 0.65rem;
   font-weight: 800;
 }
@@ -824,8 +824,8 @@
 }
 
 .level-option.is-checked {
-  border-color: #1e8f63;
-  background: #e7f6ee;
+  border-color: color-mix(in srgb, var(--good) 45%, transparent);
+  background: var(--surface-soft);
 }
 
 .level-option input {
@@ -858,14 +858,14 @@
 }
 
 .level-option.is-checked .level-radio {
-  border-color: #15855b;
+  border-color: color-mix(in srgb, var(--good) 45%, transparent);
 }
 
 .level-option.is-checked .level-radio::after {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: #15855b;
+  background: var(--good);
   content: '';
 }
 
@@ -930,7 +930,7 @@
 }
 
 .question-score-live strong {
-  color: var(--green-strong);
+  color: var(--blue-soft);
   font-family: var(--font-display);
   font-size: 1.05rem;
 }
@@ -995,7 +995,7 @@
   .question-card {
     padding: 18px 15px 16px;
     border-radius: 21px;
-    box-shadow: 3px 3px 0 rgba(14, 23, 51, 0.14);
+    box-shadow: 3px 3px 0 color-mix(in srgb, var(--shade) 28%, transparent);
   }
 
   .option-btn {
