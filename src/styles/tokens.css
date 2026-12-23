@@ -1,32 +1,34 @@
 /* The only file with colour values. Every screen reads from here. */
 :root {
-  --paper: #0b1130;
-  --surface: #151d45;
-  --surface-soft: #1d2757;
+  --paper: #07070b;
+  --surface: #191922;
+  --surface-soft: #252531;
   --ink: #ffffff;
-  --ink-soft: #d3d9f2;
-  --muted: #9fa9d0;
-  --line: rgba(255, 255, 255, 0.11);
+  --ink-soft: #dcdce6;
+  --muted: #a6a6b8;
+  --line: rgba(255, 255, 255, 0.14);
   --line-strong: rgba(255, 255, 255, 0.24);
-  --blue: #3b55ff;
-  --blue-soft: #9aabff;
+  --blue: #6c4dff;
+  --blue-soft: #b4a1ff;
   --lime: #d8f36b;
   --on-lime: #0e1733;
-  --good: #34d794;
-  --bad: #ff6b7a;
+  --good: #14d9a0;
+  --bad: #ff5468;
   --warn: #ffab57;
-  --shade: #030615;
+  /* rewards only: XP, streaks, confetti */
+  --hot: #ff3d94;
+  --shade: #000000;
 
   /* names the older stylesheets use */
   --green: var(--blue);
-  --green-strong: #2e44d9;
+  --green-strong: #5a3be0;
   --green-deep: var(--surface);
-  --green-pale: #222c66;
+  --green-pale: #2a2350;
   --navy: var(--surface);
   --coral: var(--warn);
   --coral-strong: var(--warn);
-  --coral-pale: #3a2a33;
-  --gold-pale: #342f30;
+  --coral-pale: #33222a;
+  --gold-pale: #302b24;
   --lime-strong: #b9dd2f;
 
   --font-display: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;

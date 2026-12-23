@@ -402,3 +402,64 @@ body.quick-immersive .bottom-link.is-active {
 .quick-feed-page .quick-slide-content .quick-result-actions .btn-secondary {
   background: var(--surface);
 }
+
+/* Right and wrong fill the whole option. */
+.quick-feed-page .quick-slide-content .option-btn.is-correct,
+.quick-feed-page .quick-slide-content .option-btn.is-wrong {
+  color: var(--on-lime);
+  opacity: 1;
+}
+
+.quick-feed-page .quick-slide-content .option-btn.is-correct {
+  border-color: var(--good);
+  background: var(--good);
+}
+
+.quick-feed-page .quick-slide-content .option-btn.is-wrong {
+  border-color: var(--bad);
+  background: var(--bad);
+}
+
+.quick-feed-page .quick-slide-content .option-btn.is-correct .option-letter,
+.quick-feed-page .quick-slide-content .option-btn.is-wrong .option-letter,
+.quick-feed-page .quick-slide-content .option-btn .option-mark {
+  border-color: var(--on-lime);
+  background: var(--on-lime);
+  color: var(--ink);
+}
+
+/* Hot pink belongs to rewards. */
+.reward-pop,
+.quick-stat-pill svg.lucide-flame,
+.mobile-streak {
+  color: var(--hot);
+}
+
+.confetti i,
+.confetti i:nth-child(3n + 1) {
+  background: var(--hot);
+}
+
+.confetti i:nth-child(3n) {
+  background: var(--lime);
+}
+
+.confetti i:nth-child(4n) {
+  background: var(--blue-soft);
+}
+
+.quick-xp-fill {
+  background: color-mix(in srgb, var(--hot) 70%, transparent);
+}
+
+/* White exam figures, dimmed so they do not glare. */
+.rich-content img {
+  filter: brightness(0.9);
+}
+
+/* Near-black feed with a violet glow at the top. */
+.quick-feed-page .quick-feed {
+  background:
+    radial-gradient(circle at 18% 0%, color-mix(in srgb, var(--blue) 42%, transparent), transparent 40%),
+    var(--paper);
+}
