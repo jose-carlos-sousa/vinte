@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { useState, type FormEvent } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { GitHubMark } from '../components/GitHubMark';
 import { useAuth } from '../lib/auth';
 import { useOnline } from '../lib/use-online';
 
@@ -298,6 +299,17 @@ export function AccountPage() {
           </form>
         </section>
       )}
+
+      <p className="account-github">
+        <GitHubMark size={15} /> Código aberto em{' '}
+        <a
+          href="https://github.com/jose-carlos-sousa/vinte"
+          target="_blank"
+          rel="noreferrer"
+        >
+          github.com/jose-carlos-sousa/vinte
+        </a>
+      </p>
     </div>
   );
 }

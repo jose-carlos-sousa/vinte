@@ -10,6 +10,7 @@ import {
   ExternalLink,
   Flame,
   Info,
+  ListPlus,
   RotateCcw,
   Sparkles,
   Swords,
@@ -18,7 +19,7 @@ import {
   X,
   Zap,
 } from 'lucide-react';
-import { useEffect, useMemo, useRef, useState, type FormEvent, type TouchEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { gradeObjectiveQuestion } from '../../shared/scoring';
 import { TOPICS, topicLabel, type QuickItem } from '../../shared/types';
@@ -34,20 +35,19 @@ import {
   type QuestionMeta,
 } from '../lib/progress-model';
 import { useProgress } from '../lib/progress';
+import { useMockTest } from '../lib/mock-test';
 import { useOnline } from '../lib/use-online';
 import { formatPoints, officialAnswerSummary } from '../lib/question-state';
 import { InlineText, RichContent } from '../components/RichContent';
 
 interface QuickCardProps {
   item: QuickItem;
-  saved: boolean;
-  onToggleSaved: () => void;
   onGraded: (correct: boolean) => void;
   onNext: () => void;
   isLast: boolean;
 }
 
-function QuickCard({ item, saved, onToggleSaved, onGraded, onNext, isLast }: QuickCardProps) {
+function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
   const [selectedOptionId, setSelectedOptionId] = useState<string | undefined>();
   const [text, setText] = useState('');
   const [result, setResult] = useState<ReturnType<typeof gradeObjectiveQuestion> | null>(null);
@@ -75,7 +75,9 @@ function QuickCard({ item, saved, onToggleSaved, onGraded, onNext, isLast }: Qui
   const tone = result ? (result.correct ? 'success' : result.score > 0 ? 'partial' : 'error') : 'success';
 
   return (
-    <article className="quick-card">
+    <article className="quick-slide-content quick-card">
+      <div className="quick-card-scroll">
+        <div className="quick-card-inner">
       <div className="quick-card-top">
         <div>
           <p className="quick-exam-name">{item.examTitle}</p>
@@ -87,15 +89,6 @@ function QuickCard({ item, saved, onToggleSaved, onGraded, onNext, isLast }: Qui
             </span>
           </div>
         </div>
-        <button
-          type="button"
-          className={`icon-btn save-btn ${saved ? 'is-saved' : ''}`}
-          onClick={onToggleSaved}
-          aria-pressed={saved}
-          aria-label={saved ? 'Remover dos itens guardados' : 'Guardar esta pergunta'}
-        >
-          {saved ? <BookmarkCheck size={20} /> : <Bookmark size={20} />}
-        </button>
       </div>
 
       <div className="topic-row">
@@ -292,13 +285,56 @@ function QuickCard({ item, saved, onToggleSaved, onGraded, onNext, isLast }: Qui
         </div>
       )}
 
-      <p className="swipe-hint">Desliza para cima no cartão para avançar. Os botões fazem o mesmo.</p>
+      <p className="swipe-hint">Desliza para cima para avançar. Os botões fazem o mesmo.</p>
+        </div>
+      </div>
+    </article>
+  );
+}
+
+function QuickCardGhost({ item }: { item: QuickItem }) {
+  return (
+    <article className="quick-slide-content quick-card-ghost" aria-hidden="true">
+      <div className="quick-card-scroll">
+        <div className="quick-card-inner">
+          <div className="quick-card-top">
+            <div>
+              <p className="quick-exam-name">{item.examTitle}</p>
+              <div className="question-tags">
+                <span className="question-number">Item {item.number}</span>
+                <span className="tag tag-points">{formatPoints(item.points)} pts</span>
+              </div>
+            </div>
+          </div>
+          <div className="topic-row">
+            {item.topics.map((topic) => (
+              <span key={topic} className="topic-pill">
+                {topicLabel(topic)}
+              </span>
+            ))}
+          </div>
+          <RichContent blocks={item.statement} className="question-statement" />
+          {item.kind === 'multiple-choice' ? (
+            <div className="options-list">
+              {(item.options ?? []).map((option) => (
+                <div key={option.id} className="option-btn">
+                  <span className="option-letter">{option.id}</span>
+                  <span className="option-content">
+                    <RichContent blocks={option.content} zoomable={false} />
+                  </span>
+                </div>
+              ))}
+            </div>
+          ) : null}
+        </div>
+      </div>
     </article>
   );
 }
 
 export function QuickPage() {
   const { state, ready, recordAttempt, toggleSaved } = useProgress();
+  const { has: inTest, toggle: toggleTest } = useMockTest();
   const online = useOnline();
   const [searchParams, setSearchParams] = useSearchParams();
   const topicParam = searchParams.get('tema') ?? 'all';
@@ -313,8 +349,7 @@ export function QuickPage() {
   const [downloading, setDownloading] = useState(false);
   const [downloadMessage, setDownloadMessage] = useState('');
   const [refreshToken, setRefreshToken] = useState(0);
-  const scrollRef = useRef<HTMLDivElement>(null);
-  const touchStart = useRef<{ x: number; y: number; atBottom: boolean } | null>(null);
+  const feedRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     let active = true;
@@ -330,6 +365,16 @@ export function QuickPage() {
       active = false;
     };
   }, [online, refreshToken]);
+
+  useEffect(() => {
+    document.body.classList.add('quick-immersive');
+    return () => document.body.classList.remove('quick-immersive');
+  }, []);
+
+  useEffect(() => {
+    const feed = feedRef.current;
+    if (feed) feed.scrollTop = 0;
+  }, [queue]);
 
   const topicCounts = useMemo(() => {
     const counts = new Map<string, number>();
@@ -371,7 +416,23 @@ export function QuickPage() {
     items === null ||
     (filteredItems !== null && filteredItems.length > 0 && queue.length === 0);
 
-  const goNext = () => setIndex((value) => value + 1);
+  const goToSlide = (nextIndex: number) => {
+    const feed = feedRef.current;
+    if (!feed || queue.length === 0) return;
+    const clamped = Math.max(0, Math.min(queue.length, nextIndex));
+    feed.scrollTo({ top: clamped * feed.clientHeight, behavior: 'smooth' });
+  };
+
+  const handleFeedScroll = () => {
+    const feed = feedRef.current;
+    if (!feed || queue.length === 0) return;
+    const height = feed.clientHeight || 1;
+    const nextIndex = Math.max(0, Math.min(queue.length, Math.round(feed.scrollTop / height)));
+    setIndex((currentIndex) => (currentIndex === nextIndex ? currentIndex : nextIndex));
+  };
+
+  const currentSaved = current ? Boolean(state.questions[metaFromQuick(current).key]?.saved) : false;
+  const currentInTest = current ? inTest(current.examId, current.questionId) : false;
 
   const handleGraded = (meta: QuestionMeta, correct: boolean) => {
     const earned = recordAttempt(meta, correct, true);
@@ -387,7 +448,6 @@ export function QuickPage() {
     setSessionXp(0);
     setSessionCorrect(0);
     setSessionAnswered(0);
-    scrollRef.current?.scrollTo({ top: 0 });
   };
 
   const handleDownloadQuick = async () => {
@@ -412,249 +472,300 @@ export function QuickPage() {
     }
   };
 
-  const swipeHandlers = useMemo(
-    () => ({
-      onTouchStart: (event: TouchEvent<HTMLDivElement>) => {
-        if (event.touches.length !== 1) {
-          touchStart.current = null;
-          return;
-        }
-        const el = scrollRef.current;
-        if (!el || el.scrollHeight <= el.clientHeight + 8) return;
-        const atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 16;
-        touchStart.current = {
-          x: event.touches[0].clientX,
-          y: event.touches[0].clientY,
-          atBottom,
-        };
-      },
-      onTouchEnd: (event: TouchEvent<HTMLDivElement>) => {
-        const start = touchStart.current;
-        touchStart.current = null;
-        const el = scrollRef.current;
-        if (!start || !start.atBottom || !el || el.scrollHeight <= el.clientHeight + 8) return;
-        const touch = event.changedTouches[0];
-        const dx = touch.clientX - start.x;
-        const dy = touch.clientY - start.y;
-        const target = event.target as HTMLElement | null;
-        if (target?.closest('button, a, input, textarea, select, summary')) return;
-        if (dy < -70 && Math.abs(dx) < 60) goNext();
-      },
-    }),
-    [],
-  );
-
   return (
-    <div className="page quick-page">
-      <header className="page-header quick-page-header">
-        <div>
-          <p className="eyebrow">Sessão de hoje</p>
-          <h1>Quick</h1>
-          <p className="page-lead">
-            Perguntas oficiais, uma de cada vez.
-          </p>
-        </div>
-        <div className="quick-header-side">
-          <div className="stat-chips">
-            <span className="stat-chip">
-              <Flame size={16} aria-hidden="true" /> {state.streak.count}{' '}
-              {state.streak.count === 1 ? 'dia' : 'dias'}
-            </span>
-            <span className="stat-chip">
-              <Zap size={16} aria-hidden="true" /> {todayXp}/{state.dailyGoal} XP hoje
-            </span>
+    <div className="quick-page quick-feed-page">
+      <header className="quick-topbar">
+        <div className="quick-topbar-row">
+          <div className="quick-heading">
+            <span className="quick-top-title">Quick</span>
+            <span className="quick-top-sub">Perguntas oficiais</span>
           </div>
-          <div className="quick-header-actions">
-            <Link to="/battles" className="btn btn-accent btn-sm">
-              <Swords size={16} aria-hidden="true" /> Jogar 1v1
-            </Link>
+          <div className="quick-top-actions">
+            <span
+              className="quick-stat-pill"
+              aria-label={`${state.streak.count} ${state.streak.count === 1 ? 'dia' : 'dias'} de sequência`}
+            >
+              <Flame size={15} aria-hidden="true" />
+              <strong>{state.streak.count}</strong>
+            </span>
+            <span className="quick-stat-pill">
+              <Zap size={15} aria-hidden="true" />
+              {todayXp}/{state.dailyGoal} XP
+            </span>
             <button
               type="button"
-              className={`btn btn-secondary btn-sm ${quickSaved ? 'is-saved-btn' : ''}`}
+              className={`quick-top-icon ${quickSaved ? 'is-saved' : ''}`}
               onClick={handleDownloadQuick}
               disabled={downloading || !online}
+              aria-label={
+                downloading ? 'A guardar Quick…' : quickSaved ? 'Quick offline' : 'Guardar Quick'
+              }
               title={!online ? 'Liga-te à Internet para descarregar' : undefined}
             >
-              {quickSaved ? <CheckCircle2 size={16} aria-hidden="true" /> : <Download size={16} aria-hidden="true" />}
-              {downloading ? 'A guardar…' : quickSaved ? 'Quick offline' : 'Guardar Quick'}
+              {quickSaved ? (
+                <CheckCircle2 size={18} aria-hidden="true" />
+              ) : (
+                <Download size={18} aria-hidden="true" />
+              )}
             </button>
-          </div>
-        </div>
-      </header>
-
-      <div className="quick-topic-filter" role="group" aria-label="Filtrar perguntas Quick por tema">
-        <div className="quick-topic-filter-head">
-          <span className="quick-topic-filter-label">Praticar por tema</span>
-          {activeTopic !== 'all' ? (
-            <span className="quick-topic-summary">
-              {topicLabel(activeTopic)} · {filteredItems?.length ?? 0}{' '}
-              {(filteredItems?.length ?? 0) === 1 ? 'pergunta' : 'perguntas'}
-            </span>
-          ) : null}
-        </div>
-        <div className="quick-topic-chips">
-          <button
-            type="button"
-            className={`quick-topic-chip ${activeTopic === 'all' ? 'is-active' : ''}`}
-            aria-pressed={activeTopic === 'all'}
-            onClick={() => selectTopic('all')}
-          >
-            Todos <span className="quick-topic-count">{items?.length ?? 0}</span>
-          </button>
-          {TOPICS.filter((topic) => (topicCounts.get(topic.id) ?? 0) > 0).map((topic) => {
-            const count = topicCounts.get(topic.id) ?? 0;
-            const active = activeTopic === topic.id;
-            return (
-              <button
-                key={topic.id}
-                type="button"
-                className={`quick-topic-chip ${active ? 'is-active' : ''}`}
-                aria-pressed={active}
-                onClick={() => selectTopic(topic.id)}
-              >
-                {topic.label} <span className="quick-topic-count">{count}</span>
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      {downloadMessage ? (
-        <p className="page-notice" role="status">
-          <Info size={16} aria-hidden="true" /> {downloadMessage}
-        </p>
-      ) : null}
-
-      {!online ? (
-        <p className="offline-inline" role="status">
-          <WifiOff size={16} aria-hidden="true" /> Sem ligação: a mostrar apenas conteúdo guardado.
-        </p>
-      ) : null}
-
-      {loading ? (
-        <div className="quick-skeleton card" aria-label="A carregar perguntas">
-          <div className="skeleton-line skeleton-short" />
-          <div className="skeleton-line" />
-          <div className="skeleton-line skeleton-mid" />
-          <div className="skeleton-option" />
-          <div className="skeleton-option" />
-          <div className="skeleton-option" />
-        </div>
-      ) : null}
-
-      {!loading && items && items.length === 0 ? (
-        <section className="empty-state card">
-          <div className="empty-icon" aria-hidden="true">
-            <BookOpen size={30} />
-          </div>
-          <h2>Sem perguntas Quick disponíveis</h2>
-          <p>
-            {online
-              ? 'Não foi possível carregar o feed agora. Tenta novamente daqui a pouco ou estuda por um exame completo.'
-              : 'Ainda não guardaste o feed Quick neste dispositivo. Liga-te à Internet e escolhe «Guardar Quick».'}
-          </p>
-          <div className="empty-actions">
-            <button
-              type="button"
-              className="btn btn-secondary"
-              onClick={() => setRefreshToken((value) => value + 1)}
-            >
-              <RotateCcw size={16} aria-hidden="true" /> Tentar novamente
-            </button>
-            <Link to="/exams" className="btn btn-primary">
-              Ver exames
+            <Link to="/battles" className="quick-top-icon" aria-label="Jogar 1v1" title="Jogar 1v1">
+              <Swords size={18} aria-hidden="true" />
             </Link>
           </div>
-        </section>
-      ) : null}
+        </div>
 
-      {!loading && items && items.length > 0 && filteredItems && filteredItems.length === 0 ? (
-        <section className="empty-state card">
-          <div className="empty-icon" aria-hidden="true">
-            <BookOpen size={30} />
-          </div>
-          <h2>Ainda sem perguntas neste tema</h2>
-          <p>
-            Não há perguntas Quick de {topicLabel(activeTopic)} no conteúdo disponível neste
-            dispositivo.
-          </p>
-          <div className="empty-actions">
-            <button type="button" className="btn btn-secondary" onClick={() => selectTopic('all')}>
-              <RotateCcw size={16} aria-hidden="true" /> Ver todos os temas
+        <div
+          className="quick-topic-filter"
+          role="group"
+          aria-label="Filtrar perguntas Quick por tema"
+        >
+          {activeTopic !== 'all' ? (
+            <div className="quick-topic-filter-head">
+              <span className="quick-topic-summary">
+                {topicLabel(activeTopic)} · {filteredItems?.length ?? 0}{' '}
+                {(filteredItems?.length ?? 0) === 1 ? 'pergunta' : 'perguntas'}
+              </span>
+            </div>
+          ) : null}
+          <div className="quick-topic-chips">
+            <button
+              type="button"
+              className={`quick-topic-chip ${activeTopic === 'all' ? 'is-active' : ''}`}
+              aria-pressed={activeTopic === 'all'}
+              onClick={() => selectTopic('all')}
+            >
+              Todos <span className="quick-topic-count">{items?.length ?? 0}</span>
             </button>
+            {TOPICS.filter((topic) => (topicCounts.get(topic.id) ?? 0) > 0).map((topic) => {
+              const count = topicCounts.get(topic.id) ?? 0;
+              const active = activeTopic === topic.id;
+              return (
+                <button
+                  key={topic.id}
+                  type="button"
+                  className={`quick-topic-chip ${active ? 'is-active' : ''}`}
+                  aria-pressed={active}
+                  onClick={() => selectTopic(topic.id)}
+                >
+                  {topic.label} <span className="quick-topic-count">{count}</span>
+                </button>
+              );
+            })}
           </div>
-        </section>
-      ) : null}
+        </div>
 
-      {!loading && current ? (
-        <>
+        {queue.length > 0 ? (
           <div className="quick-progress-row">
             <span>
-              Pergunta <strong>{index + 1}</strong> de {queue.length}
+              Pergunta <strong>{Math.min(index + 1, queue.length)}</strong> de {queue.length}
             </span>
             <div
               className="quick-progress-track"
               role="progressbar"
-              aria-label={`Pergunta ${index + 1} de ${queue.length}`}
+              aria-label={`Pergunta ${Math.min(index + 1, queue.length)} de ${queue.length}`}
               aria-valuemin={1}
               aria-valuemax={queue.length}
-              aria-valuenow={index + 1}
+              aria-valuenow={Math.min(index + 1, queue.length)}
             >
-              <span style={{ width: `${((index + 1) / queue.length) * 100}%` }} />
+              <span
+                style={{
+                  width: `${(Math.min(index + 1, queue.length) / queue.length) * 100}%`,
+                }}
+              />
             </div>
           </div>
-          <div className="quick-viewport" ref={scrollRef} {...swipeHandlers}>
-            <QuickCard
-              key={current.id}
-              item={current}
-              saved={Boolean(state.questions[metaFromQuick(current).key]?.saved)}
-              onToggleSaved={() => toggleSaved(metaFromQuick(current))}
-              onGraded={(correct) => handleGraded(metaFromQuick(current), correct)}
-              onNext={goNext}
-              isLast={index === queue.length - 1}
-            />
-          </div>
-        </>
+        ) : null}
+      </header>
+
+      {downloadMessage || !online ? (
+        <div className="quick-toasts">
+          {downloadMessage ? (
+            <p className="page-notice quick-toast" role="status">
+              <Info size={15} aria-hidden="true" /> {downloadMessage}
+            </p>
+          ) : null}
+          {!online ? (
+            <p className="offline-inline quick-toast" role="status">
+              <WifiOff size={15} aria-hidden="true" /> Sem ligação: a mostrar apenas conteúdo
+              guardado.
+            </p>
+          ) : null}
+        </div>
       ) : null}
 
-      {!loading &&
-      filteredItems &&
-      filteredItems.length > 0 &&
-      queue.length > 0 &&
-      !current ? (
-        <section className="quick-recap card">
-          <div className="recap-badge" aria-hidden="true">
-            <Trophy size={30} />
+      {current ? (
+        <div className="quick-rail" aria-label="Ações da pergunta atual">
+          <button
+            type="button"
+            className={`quick-rail-btn ${currentSaved ? 'is-active' : ''}`}
+            onClick={() => toggleSaved(metaFromQuick(current))}
+            aria-pressed={currentSaved}
+            aria-label={currentSaved ? 'Remover dos itens guardados' : 'Guardar esta pergunta'}
+          >
+            <span className="quick-rail-circle">
+              {currentSaved ? (
+                <BookmarkCheck size={21} aria-hidden="true" />
+              ) : (
+                <Bookmark size={21} aria-hidden="true" />
+              )}
+            </span>
+            <span>{currentSaved ? 'Guardada' : 'Guardar'}</span>
+          </button>
+          <button
+            type="button"
+            className={`quick-rail-btn ${currentInTest ? 'is-active' : ''}`}
+            onClick={() => toggleTest(current.examId, current.questionId)}
+            aria-pressed={currentInTest}
+            aria-label={currentInTest ? 'Remover do meu teste' : 'Adicionar ao meu teste'}
+          >
+            <span className="quick-rail-circle">
+              <ListPlus size={21} aria-hidden="true" />
+            </span>
+            <span>{currentInTest ? 'No teste' : 'Teste'}</span>
+          </button>
+          <Link
+            to={`/exams/${current.examId}/q/${current.questionId}`}
+            className="quick-rail-btn"
+            aria-label="Abrir item no exame completo"
+          >
+            <span className="quick-rail-circle">
+              <BookOpen size={21} aria-hidden="true" />
+            </span>
+            <span>Item</span>
+          </Link>
+        </div>
+      ) : null}
+
+      {loading ? (
+        <div className="quick-state-layer">
+          <div className="quick-skeleton card" aria-label="A carregar perguntas">
+            <div className="skeleton-line skeleton-short" />
+            <div className="skeleton-line" />
+            <div className="skeleton-line skeleton-mid" />
+            <div className="skeleton-option" />
+            <div className="skeleton-option" />
+            <div className="skeleton-option" />
           </div>
-          <p className="eyebrow">Ronda concluída</p>
-          <h2>Boa sessão.</h2>
-          <p className="recap-lead">
-            Respondeste a {sessionAnswered} de {queue.length}{' '}
-            {queue.length === 1 ? 'pergunta' : 'perguntas'} nesta ronda.
-          </p>
-          <div className="recap-stats">
-            <div>
-              <span>Certas</span>
-              <strong>{sessionCorrect}</strong>
+        </div>
+      ) : null}
+
+      {!loading && items && items.length === 0 ? (
+        <div className="quick-state-layer">
+          <section className="empty-state card">
+            <div className="empty-icon" aria-hidden="true">
+              <BookOpen size={30} />
             </div>
-            <div>
-              <span>XP ganho</span>
-              <strong>+{sessionXp}</strong>
+            <h2>Sem perguntas Quick disponíveis</h2>
+            <p>
+              {online
+                ? 'Não foi possível carregar o feed agora. Tenta novamente daqui a pouco ou estuda por um exame completo.'
+                : 'Ainda não guardaste o feed Quick neste dispositivo. Liga-te à Internet e escolhe «Guardar Quick».'}
+            </p>
+            <div className="empty-actions">
+              <button
+                type="button"
+                className="btn btn-secondary"
+                onClick={() => setRefreshToken((value) => value + 1)}
+              >
+                <RotateCcw size={16} aria-hidden="true" /> Tentar novamente
+              </button>
+              <Link to="/exams" className="btn btn-primary">
+                Ver exames
+              </Link>
             </div>
-            <div>
-              <span>Respondidas</span>
-              <strong>{sessionAnswered}</strong>
+          </section>
+        </div>
+      ) : null}
+
+      {!loading && items && items.length > 0 && filteredItems && filteredItems.length === 0 ? (
+        <div className="quick-state-layer">
+          <section className="empty-state card">
+            <div className="empty-icon" aria-hidden="true">
+              <BookOpen size={30} />
             </div>
-          </div>
-          <div className="empty-actions">
-            <button type="button" className="btn btn-primary" onClick={startNewRound}>
-              <RotateCcw size={17} aria-hidden="true" /> Nova ronda
-            </button>
-            <Link to="/progress" className="btn btn-secondary">
-              Ver progresso
-            </Link>
-          </div>
-        </section>
+            <h2>Ainda sem perguntas neste tema</h2>
+            <p>
+              Não há perguntas Quick de {topicLabel(activeTopic)} no conteúdo disponível neste
+              dispositivo.
+            </p>
+            <div className="empty-actions">
+              <button type="button" className="btn btn-secondary" onClick={() => selectTopic('all')}>
+                <RotateCcw size={16} aria-hidden="true" /> Ver todos os temas
+              </button>
+            </div>
+          </section>
+        </div>
+      ) : null}
+
+      {!loading && queue.length > 0 ? (
+        <div className="quick-feed" ref={feedRef} onScroll={handleFeedScroll}>
+          {queue.map((entry, slideIndex) => {
+            const active = slideIndex === index;
+            const near = Math.abs(slideIndex - index) <= 1;
+            return (
+              <section
+                key={entry.id}
+                className={`quick-slide ${active ? 'is-active' : ''}`}
+                aria-label={`Pergunta ${slideIndex + 1} de ${queue.length}`}
+                aria-hidden={active ? undefined : true}
+              >
+                {near ? (
+                  active ? (
+                    <QuickCard
+                      item={entry}
+                      onGraded={(correct) => handleGraded(metaFromQuick(entry), correct)}
+                      onNext={() => goToSlide(slideIndex + 1)}
+                      isLast={slideIndex === queue.length - 1}
+                    />
+                  ) : (
+                    <QuickCardGhost item={entry} />
+                  )
+                ) : null}
+              </section>
+            );
+          })}
+          <section
+            className={`quick-slide quick-recap-slide ${index >= queue.length ? 'is-active' : ''}`}
+            aria-label="Resumo da ronda"
+            aria-hidden={index >= queue.length ? undefined : true}
+          >
+            <div className="quick-recap-wrap">
+              <section className="quick-recap card">
+                <div className="recap-badge" aria-hidden="true">
+                  <Trophy size={30} />
+                </div>
+                <p className="eyebrow">Ronda concluída</p>
+                <h2>Boa sessão.</h2>
+                <p className="recap-lead">
+                  Respondeste a {sessionAnswered} de {queue.length}{' '}
+                  {queue.length === 1 ? 'pergunta' : 'perguntas'} nesta ronda.
+                </p>
+                <div className="recap-stats">
+                  <div>
+                    <span>Certas</span>
+                    <strong>{sessionCorrect}</strong>
+                  </div>
+                  <div>
+                    <span>XP ganho</span>
+                    <strong>+{sessionXp}</strong>
+                  </div>
+                  <div>
+                    <span>Respondidas</span>
+                    <strong>{sessionAnswered}</strong>
+                  </div>
+                </div>
+                <div className="empty-actions">
+                  <button type="button" className="btn btn-primary" onClick={startNewRound}>
+                    <RotateCcw size={17} aria-hidden="true" /> Nova ronda
+                  </button>
+                  <Link to="/progress" className="btn btn-secondary">
+                    Ver progresso
+                  </Link>
+                </div>
+              </section>
+            </div>
+          </section>
+        </div>
       ) : null}
     </div>
   );

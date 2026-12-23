@@ -16,6 +16,7 @@ import type { ReactNode } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { useAuth } from '../lib/auth';
 import { useMockTest } from '../lib/mock-test';
+import { GitHubMark } from './GitHubMark';
 import { isDue } from '../lib/progress-model';
 import { useProgress } from '../lib/progress';
 import { usePwa } from '../lib/pwa';
@@ -167,6 +168,15 @@ export function AppShell() {
               </div>
             </div>
             <p>Matemática A · Prova 635</p>
+            <a
+              className="sidebar-github"
+              href="https://github.com/jose-carlos-sousa/vinte"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Código da Vinte no GitHub"
+            >
+              <GitHubMark size={15} /> Código no GitHub
+            </a>
           </div>
         </aside>
 

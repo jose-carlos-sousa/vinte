@@ -100,7 +100,7 @@
   -webkit-overflow-scrolling: touch;
 }
 
-.quick-card {
+.quick-slide-content {
   display: flex;
   flex-direction: column;
   gap: 15px;
@@ -127,11 +127,11 @@
   line-height: 1.4;
 }
 
-.quick-card .question-statement {
+.quick-slide-content .question-statement {
   font-size: 1.02rem;
 }
 
-.quick-card .options-list {
+.quick-slide-content .options-list {
   gap: 8px;
 }
 
@@ -303,14 +303,14 @@
     margin: -5px -5px -10px;
   }
 
-  .quick-card {
+  .quick-slide-content {
     gap: 13px;
     padding: 18px 16px 15px;
     border-radius: 21px;
     box-shadow: 4px 4px 0 var(--ink);
   }
 
-  .quick-card .question-statement {
+  .quick-slide-content .question-statement {
     font-size: 0.97rem;
   }
 
