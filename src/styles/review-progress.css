@@ -18,7 +18,7 @@
 }
 
 .review-callout.is-clear {
-  border-color: color-mix(in srgb, var(--blue) 45%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
   background-color: var(--surface-soft);
   background-image: none;
   box-shadow: 3px 3px 0 color-mix(in srgb, var(--shade) 100%, transparent);
@@ -35,13 +35,13 @@
   border: 1px solid color-mix(in srgb, var(--line-strong) 25%, transparent);
   border-radius: 15px;
   background: color-mix(in srgb, var(--surface-soft) 10%, transparent);
-  color: var(--lime);
+  color: var(--accent-text);
 }
 
 .review-callout.is-clear .review-callout-icon {
-  border-color: color-mix(in srgb, var(--blue) 45%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
   background: color-mix(in srgb, var(--surface-soft) 55%, transparent);
-  color: var(--blue-soft);
+  color: var(--accent-text);
 }
 
 .review-callout-copy {
@@ -72,8 +72,8 @@
 
 .review-callout.is-clear .btn-cream {
   border-color: var(--line-strong);
-  background: var(--green);
-  color: var(--ink);
+  background: var(--accent);
+  color: var(--on-accent);
   box-shadow: none;
 }
 
@@ -112,7 +112,7 @@
 
 .review-tab.is-active {
   background: var(--surface);
-  color: var(--blue-soft);
+  color: var(--accent-text);
   box-shadow: 0 2px 8px color-mix(in srgb, var(--shade) 20%, transparent);
 }
 
@@ -124,7 +124,7 @@
   height: 20px;
   padding: 0 5px;
   border-radius: 999px;
-  background: color-mix(in srgb, var(--blue) 18%, var(--surface));
+  background: color-mix(in srgb, var(--accent) 18%, var(--surface));
   color: var(--ink-soft);
   font-size: 0.63rem;
   font-weight: 800;
@@ -132,7 +132,7 @@
 }
 
 .review-tab.is-active .tab-count {
-  background: var(--coral);
+  background: var(--warn);
   color: var(--ink);
 }
 
@@ -157,7 +157,7 @@
 }
 
 .review-row:hover {
-  border-color: var(--green);
+  border-color: var(--accent);
   transform: translateX(2px);
   box-shadow: none;
 }
@@ -178,9 +178,9 @@
 }
 
 .review-row:hover .review-number {
-  border-color: var(--green);
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  border-color: var(--accent);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .review-copy {
@@ -230,17 +230,17 @@
 }
 
 .review-status.is-due {
-  background: var(--coral-pale);
-  color: var(--coral-strong);
+  background: var(--warn-pale);
+  color: var(--warn);
 }
 
 .review-status.is-saved {
-  background: var(--gold-pale);
+  background: var(--warn-pale);
   color: var(--warn);
 }
 
 .review-row:hover .round-arrow {
-  background: var(--coral);
+  background: var(--warn);
   color: var(--ink);
   transform: translateX(2px);
 }
@@ -259,7 +259,7 @@
 .review-tip > svg {
   flex: none;
   margin-top: 2px;
-  color: var(--coral-strong);
+  color: var(--warn);
 }
 
 .review-tip strong {
@@ -360,7 +360,7 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: var(--coral);
+  background: var(--warn);
   transition: width 0.3s ease;
 }
 
@@ -410,7 +410,7 @@
 .goal-option.is-active {
   border-color: var(--line);
   background: var(--surface);
-  color: var(--blue-soft);
+  color: var(--accent-text);
 }
 
 .stats-grid {
@@ -435,8 +435,8 @@
   height: 36px;
   margin-bottom: 7px;
   border-radius: 11px;
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .stat-card strong {
@@ -468,7 +468,7 @@
 }
 
 .progress-callout:hover {
-  border-color: var(--green);
+  border-color: var(--accent);
   transform: translateX(2px);
 }
 
@@ -531,7 +531,7 @@
 }
 
 .mastery-value {
-  color: var(--blue-soft);
+  color: var(--accent-text);
   font-size: 0.73rem;
   font-variant-numeric: tabular-nums;
   font-weight: 800;
@@ -548,7 +548,7 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, var(--green) 0%, var(--good) 100%);
+  background: linear-gradient(90deg, var(--accent) 0%, var(--good) 100%);
   transition: width 0.35s ease;
 }
 
@@ -601,8 +601,8 @@
 }
 
 .offline-item-icon.is-ready {
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .offline-item-copy {
@@ -636,8 +636,8 @@
   padding: 9px 11px;
   border: 1px solid color-mix(in srgb, var(--good) 45%, transparent);
   border-radius: 12px;
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
   font-size: 0.76rem;
   font-weight: 700;
   line-height: 1.4;

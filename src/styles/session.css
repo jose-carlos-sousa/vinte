@@ -127,7 +127,7 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: var(--green);
+  background: var(--accent);
   transition: width 0.25s ease;
 }
 
@@ -201,24 +201,24 @@
 }
 
 .map-btn:hover {
-  border-color: var(--green);
+  border-color: var(--accent);
 }
 
 .map-btn.is-done {
-  border-color: color-mix(in srgb, var(--blue) 45%, transparent);
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .map-btn.is-active {
   border-color: var(--line-strong);
-  background: var(--green);
-  color: var(--ink);
+  background: var(--accent);
+  color: var(--on-accent);
   box-shadow: 1.5px 1.5px 0 var(--ink);
 }
 
 .map-btn.is-active.is-done {
-  background: var(--coral);
+  background: var(--warn);
   color: var(--ink);
 }
 
@@ -317,7 +317,7 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: var(--coral);
+  background: var(--warn);
 }
 
 .results-disclaimer {
@@ -414,8 +414,8 @@
   flex: none;
   padding: 4px 9px;
   border-radius: 999px;
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
   font-family: var(--font-display);
   font-size: 1.06rem;
   line-height: 1.3;
@@ -467,7 +467,7 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: var(--green);
+  background: var(--accent);
 }
 
 .result-slot-points {
@@ -479,7 +479,7 @@
 .result-slot-tag {
   padding: 1px 5px;
   border-radius: 999px;
-  background: var(--gold-pale);
+  background: var(--warn-pale);
   color: var(--warn);
   font-size: 0.57rem;
   font-weight: 800;
@@ -521,7 +521,7 @@
 }
 
 .result-question-row:hover {
-  border-color: var(--green);
+  border-color: var(--accent);
   background: var(--surface-soft);
 }
 
@@ -565,8 +565,8 @@
 }
 
 .result-question-score.has-score {
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .result-question-row > svg {

@@ -1,40 +1,57 @@
-/* The only file with colour values. Every screen reads from here. */
+/* The only file with colour values. One action colour; pink for rewards; green and red for answers. */
 :root {
-  --paper: #07070b;
-  --surface: #191922;
-  --surface-soft: #252531;
-  --ink: #ffffff;
-  --ink-soft: #dcdce6;
-  --muted: #a6a6b8;
-  --line: rgba(255, 255, 255, 0.14);
-  --line-strong: rgba(255, 255, 255, 0.24);
-  --blue: #6c4dff;
-  --blue-soft: #b4a1ff;
-  --lime: #d8f36b;
-  --on-lime: #0e1733;
-  --good: #14d9a0;
-  --bad: #ff5468;
-  --warn: #ffab57;
-  /* rewards only: XP, streaks, confetti */
-  --hot: #ff3d94;
-  --shade: #000000;
-
-  /* names the older stylesheets use */
-  --green: var(--blue);
-  --green-strong: #5a3be0;
-  --green-deep: var(--surface);
-  --green-pale: #2a2350;
-  --navy: var(--surface);
-  --coral: var(--warn);
-  --coral-strong: var(--warn);
-  --coral-pale: #33222a;
-  --gold-pale: #302b24;
-  --lime-strong: #b9dd2f;
+  --paper: #f7f6fd;
+  --surface: #ffffff;
+  --surface-soft: #efedf9;
+  --ink: #17162e;
+  --ink-soft: #3b3a5a;
+  --muted: #64628a;
+  --line: rgba(23, 22, 46, 0.11);
+  --line-strong: rgba(23, 22, 46, 0.24);
+  --accent: #5338f0;
+  --accent-strong: #4228d1;
+  --accent-text: #4a30e0;
+  --accent-pale: #ece9ff;
+  --on-accent: #ffffff;
+  --hot: #e0187a;
+  --good: #087f5b;
+  --bad: #d0213f;
+  --warn: #a94f06;
+  --warn-pale: #fdf1e2;
+  --on-status: #ffffff;
+  --shade: #17162e;
+  --on-shade: #ffffff;
 
   --font-display: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-display);
-  --shadow-card: none;
-  --shadow-hover: 0 12px 30px color-mix(in srgb, var(--shade) 40%, transparent);
+  --shadow-card: 0 1px 2px color-mix(in srgb, var(--shade) 5%, transparent);
+  --shadow-hover: 0 12px 30px color-mix(in srgb, var(--shade) 14%, transparent);
   --radius-card: 20px;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --paper: #1b1d45;
+  --surface: #282b5c;
+  --surface-soft: #35386e;
+  --ink: #ffffff;
+  --ink-soft: #e4e5fb;
+  --muted: #b9bce6;
+  --line: rgba(255, 255, 255, 0.15);
+  --line-strong: rgba(255, 255, 255, 0.3);
+  --accent: #6a52ff;
+  --accent-strong: #5940ee;
+  --accent-text: #bcb0ff;
+  --accent-pale: #39337a;
+  --on-accent: #ffffff;
+  --hot: #ff5fa8;
+  --good: #2fdca4;
+  --bad: #ff7385;
+  --warn: #ffb45e;
+  --warn-pale: #463a52;
+  --on-status: #12143a;
+  --shade: #0d0e2b;
+  --on-shade: #ffffff;
+
   color-scheme: dark;
 }

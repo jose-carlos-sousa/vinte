@@ -29,8 +29,8 @@
 }
 
 .auth-tab.is-active {
-  background: var(--green);
-  color: var(--ink);
+  background: var(--accent);
+  color: var(--on-accent);
   box-shadow: none;
 }
 
@@ -48,7 +48,7 @@
   border: 1px solid var(--line-strong);
   border-radius: 50%;
   background: var(--surface);
-  color: var(--blue-soft);
+  color: var(--accent-text);
   font-size: 0.78rem;
   font-weight: 850;
 }
@@ -96,7 +96,7 @@
 }
 
 .auth-input-wrap:focus-within {
-  border-color: var(--green);
+  border-color: var(--accent);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--shade) 24%, transparent);
 }
 
@@ -125,7 +125,7 @@
   padding: 9px 12px;
   border: 1px solid color-mix(in srgb, var(--bad) 45%, transparent);
   border-radius: 12px;
-  background: var(--coral-pale);
+  background: var(--warn-pale);
   color: var(--bad);
   font-size: 0.8rem;
   line-height: 1.45;
@@ -158,8 +158,8 @@
   overflow: hidden;
   border: 2px solid var(--line-strong);
   border-radius: 50%;
-  background: var(--green);
-  color: var(--ink);
+  background: var(--accent);
+  color: var(--on-accent);
   font-family: var(--font-display);
   font-size: 1.5rem;
   font-weight: 700;
@@ -242,7 +242,7 @@
   height: 28px;
   overflow: hidden;
   border-radius: 50%;
-  background: var(--coral);
+  background: var(--warn);
   color: var(--ink);
   font-size: 0.68rem;
   font-weight: 850;

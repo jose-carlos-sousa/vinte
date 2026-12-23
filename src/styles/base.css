@@ -69,7 +69,7 @@ button {
 }
 
 a {
-  color: var(--blue-soft);
+  color: var(--accent-text);
 }
 
 img,
@@ -78,12 +78,12 @@ svg {
 }
 
 ::selection {
-  background: var(--lime);
-  color: var(--on-lime);
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 :focus-visible {
-  outline: 3px solid var(--green);
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
 
@@ -128,7 +128,7 @@ svg {
 
 .eyebrow {
   margin: 0 0 4px;
-  color: var(--coral-strong);
+  color: var(--warn);
   font-family: var(--font-sans);
   font-size: 0.7rem;
   font-weight: 800;
@@ -138,7 +138,7 @@ svg {
 }
 
 .eyebrow-light {
-  color: var(--lime);
+  color: var(--accent-text);
 }
 
 .page-lead {
@@ -196,7 +196,7 @@ svg {
 }
 
 .back-link:hover {
-  color: var(--blue-soft);
+  color: var(--accent-text);
 }
 
 .page-notice {
@@ -227,7 +227,7 @@ svg {
   padding: 9px 12px;
   border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent);
   border-radius: 13px;
-  background: var(--gold-pale);
+  background: var(--warn-pale);
   color: var(--warn);
   font-size: 0.81rem;
   line-height: 1.45;
@@ -240,7 +240,7 @@ svg {
   padding: 0;
   border: 0;
   background: none;
-  color: var(--blue-soft);
+  color: var(--accent-text);
   font-family: inherit;
   font-size: 0.8rem;
   font-weight: 700;
@@ -280,13 +280,13 @@ svg {
 
 .btn-primary {
   border-color: var(--line-strong);
-  background: var(--green);
-  color: var(--ink);
+  background: var(--accent);
+  color: var(--on-accent);
   box-shadow: none;
 }
 
 .btn-primary:hover:not(:disabled) {
-  background: var(--green-strong);
+  background: var(--accent-strong);
 }
 
 .btn-primary:active:not(:disabled) {
@@ -295,7 +295,7 @@ svg {
 
 .btn-accent {
   border-color: var(--line-strong);
-  background: var(--coral);
+  background: var(--warn);
   color: var(--ink);
   box-shadow: none;
 }
@@ -329,7 +329,7 @@ svg {
 .btn-cream {
   border-color: var(--line);
   background: var(--surface);
-  color: var(--blue-soft);
+  color: var(--accent-text);
   box-shadow: none;
 }
 
@@ -404,9 +404,9 @@ svg {
 }
 
 .save-btn.is-saved {
-  border-color: color-mix(in srgb, var(--blue) 45%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
   background: var(--surface);
-  color: var(--coral-strong);
+  color: var(--warn);
 }
 
 .tag {
@@ -426,34 +426,34 @@ svg {
 }
 
 .tag-points {
-  border-color: color-mix(in srgb, var(--blue) 45%, transparent);
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .tag-quick {
   border-color: color-mix(in srgb, var(--warn) 45%, transparent);
-  background: var(--coral-pale);
-  color: var(--coral-strong);
+  background: var(--warn-pale);
+  color: var(--warn);
 }
 
 .tag-optional {
   border-color: color-mix(in srgb, var(--warn) 45%, transparent);
-  background: var(--gold-pale);
+  background: var(--warn-pale);
   color: var(--warn);
 }
 
 .tag-curriculum {
-  border-color: color-mix(in srgb, var(--blue) 45%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
   background: var(--surface);
-  color: var(--blue-soft);
+  color: var(--accent-text);
   cursor: help;
 }
 
 .tag-mandatory {
   border-color: color-mix(in srgb, var(--good) 45%, transparent);
   background: var(--surface-soft);
-  color: var(--blue-soft);
+  color: var(--accent-text);
 }
 
 .question-tags {
@@ -538,7 +538,7 @@ svg {
   height: 34px;
   border-radius: 50%;
   background: var(--surface);
-  color: var(--blue-soft);
+  color: var(--accent-text);
   transition:
     background 0.15s ease,
     color 0.15s ease,
@@ -572,8 +572,8 @@ svg {
   height: 64px;
   margin-bottom: 4px;
   border-radius: 20px;
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .empty-actions {

@@ -93,16 +93,16 @@
 }
 
 .rich-list li::marker {
-  color: var(--blue-soft);
+  color: var(--accent-text);
   font-weight: 700;
 }
 
 .rich-quote {
   margin: 0;
   padding: 10px 14px;
-  border-left: 3px solid var(--coral);
+  border-left: 3px solid var(--warn);
   border-radius: 0 10px 10px 0;
-  background: var(--coral-pale);
+  background: var(--warn-pale);
   color: var(--ink-soft);
   font-family: var(--font-display);
   font-size: 1.02rem;

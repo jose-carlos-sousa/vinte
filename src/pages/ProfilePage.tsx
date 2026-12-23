@@ -1,15 +1,17 @@
-import { BarChart3, ChevronRight, RotateCcw, User, Volume2 } from 'lucide-react';
+import { BarChart3, ChevronRight, Moon, RotateCcw, User, Volume2 } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../lib/auth';
 import { localDateKey, isDue } from '../lib/progress-model';
 import { useProgress } from '../lib/progress';
 import { isSoundOn, playDing, setSoundOn } from '../lib/sound';
+import { getTheme, setTheme } from '../lib/theme';
 
 export function ProfilePage() {
   const { state } = useProgress();
   const { user } = useAuth();
   const [sound, setSound] = useState(isSoundOn);
+  const [dark, setDark] = useState(() => getTheme() === 'dark');
   const due = Object.keys(state.questions).filter((key) => isDue(state, key)).length;
   const todayXp = state.days[localDateKey()]?.xp ?? 0;
 
@@ -50,6 +52,21 @@ export function ProfilePage() {
             </Link>
           </li>
         ))}
+        <li>
+          <label className="profile-row">
+            <Moon size={20} aria-hidden="true" />
+            <strong>Modo escuro</strong>
+            <input
+              type="checkbox"
+              role="switch"
+              checked={dark}
+              onChange={(event) => {
+                setTheme(event.target.checked ? 'dark' : 'light');
+                setDark(event.target.checked);
+              }}
+            />
+          </label>
+        </li>
         <li>
           <label className="profile-row">
             <Volume2 size={20} aria-hidden="true" />

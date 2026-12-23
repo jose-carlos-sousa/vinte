@@ -50,14 +50,14 @@
 }
 
 .option-btn:hover:not(:disabled) {
-  border-color: var(--green);
+  border-color: var(--accent);
   background: var(--surface);
 }
 
 .option-btn.is-selected {
-  border-color: var(--green);
-  background: var(--green-pale);
-  box-shadow: inset 0 0 0 1px var(--green);
+  border-color: var(--accent);
+  background: var(--accent-pale);
+  box-shadow: inset 0 0 0 1px var(--accent);
 }
 
 .option-btn.is-correct {
@@ -99,15 +99,15 @@
 }
 
 .option-btn.is-selected .option-letter {
-  border-color: var(--green);
-  background: var(--green);
-  color: var(--ink);
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 .option-btn.is-correct .option-letter {
   border-color: color-mix(in srgb, var(--good) 45%, transparent);
   background: var(--good);
-  color: var(--on-lime);
+  color: var(--on-accent);
 }
 
 .option-btn.is-wrong .option-letter {
@@ -143,7 +143,7 @@
 
 .option-mark-correct {
   background: var(--good);
-  color: var(--on-lime);
+  color: var(--on-accent);
 }
 
 .option-mark-wrong {
@@ -152,7 +152,7 @@
 }
 
 .option-mark-selected {
-  border: 5px solid var(--green);
+  border: 5px solid var(--accent);
   background: var(--surface);
 }
 
@@ -204,12 +204,12 @@
 }
 
 .selection-chip:hover:not(:disabled) {
-  border-color: var(--green);
+  border-color: var(--accent);
 }
 
 .selection-chip.is-selected {
-  border-color: var(--green);
-  background: var(--green-pale);
+  border-color: var(--accent);
+  background: var(--accent-pale);
 }
 
 .selection-chip.is-correct {
@@ -245,9 +245,9 @@
 
 .selection-chip.is-selected .selection-id,
 .selection-chip.is-correct .selection-id {
-  border-color: var(--green);
-  background: var(--green);
-  color: var(--ink);
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 .selection-chip.is-wrong .selection-id {
@@ -334,14 +334,14 @@
 
 .text-input::placeholder,
 .textarea-input::placeholder {
-  color: var(--blue-soft);
+  color: var(--accent-text);
   opacity: 1;
 }
 
 .text-input:focus,
 .textarea-input:focus,
 .field-group select:focus {
-  border-color: var(--green);
+  border-color: var(--accent);
   outline: none;
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--shade) 28%, transparent);
 }
@@ -374,7 +374,7 @@
   padding: 9px 12px;
   border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent);
   border-radius: 12px;
-  background: var(--gold-pale);
+  background: var(--warn-pale);
   color: var(--warn);
   font-size: 0.8rem;
   line-height: 1.45;
@@ -427,13 +427,13 @@
 
 .feedback-partial {
   border-color: color-mix(in srgb, var(--warn) 45%, transparent);
-  background: var(--gold-pale);
+  background: var(--warn-pale);
   color: var(--warn);
 }
 
 .feedback-error {
   border-color: color-mix(in srgb, var(--bad) 45%, transparent);
-  background: var(--coral-pale);
+  background: var(--warn-pale);
   color: var(--bad);
 }
 
@@ -512,7 +512,7 @@
 }
 
 .section-kicker svg {
-  color: var(--blue-soft);
+  color: var(--accent-text);
 }
 
 .official-answer-list {
@@ -544,7 +544,7 @@
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--coral);
+  background: var(--warn);
   content: '';
 }
 
@@ -580,8 +580,8 @@
 .criteria-points {
   padding: 2px 7px;
   border-radius: 999px;
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
   font-size: 0.68rem;
   font-weight: 800;
 }
@@ -620,7 +620,7 @@
 }
 
 .criteria-list li > strong {
-  color: var(--blue-soft);
+  color: var(--accent-text);
   font-size: 0.78rem;
   white-space: nowrap;
 }
@@ -661,8 +661,8 @@
   padding: 7px 12px;
   border: 1.5px solid var(--line-strong);
   border-radius: 13px;
-  background: var(--green);
-  color: var(--ink);
+  background: var(--accent);
+  color: var(--on-accent);
   box-shadow: none;
   line-height: 1.15;
 }
@@ -704,7 +704,7 @@
 }
 
 .rubric-check:hover {
-  border-color: var(--green);
+  border-color: var(--accent);
 }
 
 .rubric-check.is-checked {
@@ -755,7 +755,7 @@
 
 .rubric-points {
   flex: none;
-  color: var(--blue-soft);
+  color: var(--accent-text);
   font-size: 0.72rem;
   font-weight: 800;
   white-space: nowrap;
@@ -785,8 +785,8 @@
 .rubric-max {
   padding: 1px 6px;
   border-radius: 999px;
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
   font-size: 0.65rem;
   font-weight: 800;
 }
@@ -820,7 +820,7 @@
 }
 
 .level-option:hover {
-  border-color: var(--green);
+  border-color: var(--accent);
 }
 
 .level-option.is-checked {
@@ -840,7 +840,7 @@
 }
 
 .level-option input:focus-visible + .level-radio {
-  outline: 3px solid var(--coral);
+  outline: 3px solid var(--warn);
   outline-offset: 2px;
 }
 
@@ -930,7 +930,7 @@
 }
 
 .question-score-live strong {
-  color: var(--blue-soft);
+  color: var(--accent-text);
   font-family: var(--font-display);
   font-size: 1.05rem;
 }

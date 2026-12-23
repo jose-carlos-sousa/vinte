@@ -51,7 +51,7 @@
 }
 
 .brand-dot {
-  color: var(--coral);
+  color: var(--warn);
 }
 
 .sidebar-top {
@@ -104,7 +104,7 @@
 
 .side-link.is-active {
   background: var(--surface);
-  color: var(--blue-soft);
+  color: var(--accent-text);
   box-shadow: none;
   font-weight: 800;
 }
@@ -128,7 +128,7 @@
   height: 22px;
   padding: 0 6px;
   border-radius: 999px;
-  background: var(--coral);
+  background: var(--warn);
   color: var(--ink);
   font-size: 0.68rem;
   font-weight: 800;
@@ -136,7 +136,7 @@
 }
 
 .side-link.is-active .nav-badge {
-  background: var(--coral);
+  background: var(--warn);
   color: var(--ink);
 }
 
@@ -319,7 +319,7 @@
     height: 30px;
     border: 1px solid color-mix(in srgb, var(--line-strong) 22%, transparent);
     border-radius: 50%;
-    color: var(--lime);
+    color: var(--accent-text);
   }
 
   .mobile-streak {
@@ -392,8 +392,8 @@
   }
 
   .bottom-link.is-active {
-    background: var(--green-pale);
-    color: var(--blue-soft);
+    background: var(--accent-pale);
+    color: var(--accent-text);
   }
 
   .bottom-link .nav-icon {

@@ -12,3 +12,24 @@ describe('design tokens', () => {
     expect(offenders).toEqual([]);
   });
 });
+
+describe('themes', () => {
+  const tokens = readFileSync(join(dir, 'tokens.css'), 'utf8');
+  const names = (selector: string) => {
+    const block = tokens.slice(tokens.indexOf(`${selector} {`));
+    return [...block.slice(0, block.indexOf('}')).matchAll(/^\s*(--[\w-]+):\s*(?:#|rgb)/gm)]
+      .map((match) => match[1])
+      .sort();
+  };
+
+  it('gives light and dark the same set of colours', () => {
+    expect(names(":root[data-theme='dark']")).toEqual(names(':root'));
+  });
+
+  it('has a single action colour, not several aliases', () => {
+    const aliases = readdirSync(dir).filter((file) =>
+      /var\(--(lime|blue|green|navy|coral|gold)\b/.test(readFileSync(join(dir, file), 'utf8')),
+    );
+    expect(aliases).toEqual([]);
+  });
+});

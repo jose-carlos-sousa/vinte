@@ -41,6 +41,7 @@ import { formatPoints, officialAnswerSummary, parseQuestionNumber } from '../lib
 import { InlineText, RichContent } from '../components/RichContent';
 import { RewardBurst, type Reward } from '../components/Celebration';
 import { Sheet } from '../components/Sheet';
+import { ThemeButton } from '../components/ThemeButton';
 import { celebrationFor, nextCombo } from '../lib/celebrate';
 import { playDing } from '../lib/sound';
 
@@ -564,6 +565,7 @@ export function QuickPage() {
               <Zap size={13} aria-hidden="true" /> {todayXp}/{state.dailyGoal} XP
             </span>
           </div>
+          <ThemeButton />
           <button type="button" className="quick-stat-pill" onClick={() => setTopicsOpen(true)}>
             Temas <ChevronDown size={15} aria-hidden="true" />
           </button>

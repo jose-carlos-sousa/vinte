@@ -1,6 +1,6 @@
 .battle-error {
   border-color: color-mix(in srgb, var(--bad) 45%, transparent);
-  background: var(--coral-pale);
+  background: var(--warn-pale);
   color: var(--bad);
 }
 
@@ -40,7 +40,7 @@
 }
 
 .battle-hero .eyebrow {
-  color: var(--lime);
+  color: var(--accent-text);
 }
 
 .battle-rating-block {
@@ -69,10 +69,10 @@
   align-items: center;
   min-height: 26px;
   padding: 3px 10px;
-  border: 1px solid color-mix(in srgb, var(--lime) 60%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 60%, transparent);
   border-radius: 999px;
-  background: color-mix(in srgb, var(--lime) 16%, transparent);
-  color: var(--lime);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent-text);
   font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.06em;
@@ -117,7 +117,7 @@
 }
 
 .battle-cta .btn-ghost {
-  color: var(--lime);
+  color: var(--accent-text);
 }
 
 .battle-cta .btn-ghost:hover:not(:disabled) {
@@ -196,19 +196,19 @@
 
 .battle-history-outcome.is-win,
 .battle-reveal-badge.is-win {
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .battle-history-outcome.is-loss,
 .battle-reveal-badge.is-loss {
-  background: var(--coral-pale);
+  background: var(--warn-pale);
   color: var(--bad);
 }
 
 .battle-history-outcome.is-draw,
 .battle-reveal-badge.is-draw {
-  background: var(--gold-pale);
+  background: var(--warn-pale);
   color: var(--warn);
 }
 
@@ -288,8 +288,8 @@
   width: 66px;
   height: 66px;
   border-radius: 50%;
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
   animation: battle-pulse 1.6s ease-in-out infinite;
 }
 
@@ -341,7 +341,7 @@
   margin: 2px 0 0;
   padding: 7px 10px;
   border-radius: 10px;
-  background: var(--coral-pale);
+  background: var(--warn-pale);
   color: var(--bad);
   font-size: 0.8rem;
   font-weight: 650;
@@ -368,12 +368,12 @@
 }
 
 .battle-side.is-own {
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .battle-side.is-opponent {
-  background: var(--coral-pale);
+  background: var(--warn-pale);
   color: var(--bad);
 }
 
@@ -408,7 +408,7 @@
 }
 
 .battle-score-mid span {
-  color: var(--coral-strong);
+  color: var(--warn);
   font-size: 0.64rem;
   font-weight: 800;
   letter-spacing: 0.1em;
@@ -437,7 +437,7 @@
 
 .battle-banner-warn {
   border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent);
-  background: var(--gold-pale);
+  background: var(--warn-pale);
   color: var(--warn);
 }
 
@@ -471,7 +471,7 @@
 
 .battle-timer.is-low {
   border-color: color-mix(in srgb, var(--bad) 45%, transparent);
-  background: var(--coral-pale);
+  background: var(--warn-pale);
   color: var(--bad);
 }
 
@@ -486,12 +486,12 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: var(--green);
+  background: var(--accent);
   transition: width 0.2s linear;
 }
 
 .battle-timer-track span.is-low {
-  background: var(--coral);
+  background: var(--warn);
 }
 
 .battle-question-actions {
@@ -852,7 +852,7 @@
 
 .battle-provisional-light {
   border-color: color-mix(in srgb, var(--warn) 45%, transparent);
-  background: var(--gold-pale);
+  background: var(--warn-pale);
   color: var(--warn);
 }
 
@@ -886,8 +886,8 @@
   width: 68px;
   height: 68px;
   border-radius: 50%;
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .battle-gate h2 {
@@ -918,13 +918,13 @@
 }
 
 .battle-banner-info {
-  border: 1px solid color-mix(in srgb, var(--blue) 45%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
   background: var(--surface);
-  color: var(--blue-soft);
+  color: var(--accent-text);
 }
 
 .battle-side.is-offline {
-  background: var(--gold-pale);
+  background: var(--warn-pale);
   color: var(--warn);
 }
 
@@ -953,10 +953,10 @@
 .battle-gate-invite {
   margin: 0;
   padding: 8px 12px;
-  border: 1px solid color-mix(in srgb, var(--blue) 45%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
   border-radius: 12px;
   background: var(--surface);
-  color: var(--blue-soft);
+  color: var(--accent-text);
   font-size: 0.8rem;
   font-weight: 650;
 }
@@ -989,7 +989,7 @@
   border: 1.5px dashed var(--line-strong);
   border-radius: 14px;
   background: var(--surface-soft);
-  color: var(--blue-soft);
+  color: var(--accent-text);
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: clamp(1.7rem, 7vw, 2.35rem);
   font-weight: 850;

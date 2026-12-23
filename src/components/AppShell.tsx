@@ -17,6 +17,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { useAuth } from '../lib/auth';
 import { useMockTest } from '../lib/mock-test';
 import { GitHubMark } from './GitHubMark';
+import { ThemeButton } from './ThemeButton';
 import { isDue } from '../lib/progress-model';
 import { useProgress } from '../lib/progress';
 import { usePwa } from '../lib/pwa';
@@ -26,18 +27,7 @@ function Brand() {
   return (
     <Link to="/" className="brand" aria-label="Vinte, página inicial">
       <span className="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 40 40" role="img">
-          <rect width="40" height="40" rx="12" fill="#3B55FF" />
-          <path
-            d="M10.2 13.2 19.9 29.4 29.8 13.2"
-            fill="none"
-            stroke="#ffffff"
-            strokeWidth="3.4"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-          <circle cx="30.8" cy="10.8" r="2.8" fill="#D8F36B" />
-        </svg>
+        <img src="/favicon.svg" alt="" />
       </span>
       <span className="brand-word">
         vinte<span className="brand-dot">.</span>
@@ -53,7 +43,6 @@ interface NavItem {
   end?: boolean;
   badge?: number;
   sidebarOnly?: boolean;
-  bottomOnly?: boolean;
 }
 
 function accountInitials(name: string): string {
@@ -101,13 +90,12 @@ export function AppShell() {
       label: 'Perfil',
       icon: <User size={20} aria-hidden="true" />,
       badge: dueCount,
-      bottomOnly: true,
     },
   ];
 
   const renderNav = (className: string) =>
     navItems
-      .filter((item) => !(className === 'bottom-link' ? item.sidebarOnly : item.bottomOnly))
+      .filter((item) => !(className === 'bottom-link' && item.sidebarOnly))
       .map((item) => (
       <NavLink
         key={item.to}
@@ -128,7 +116,7 @@ export function AppShell() {
       >
         <span className="nav-icon">{item.icon}</span>
         <span className="nav-label">{item.label}</span>
-        {item.badge && item.badge > 0 ? (
+        {item.badge && item.badge > 0 && !(item.to === '/profile' && className === 'side-link') ? (
           <span className="nav-badge" aria-label={`${item.badge} para rever`}>
             {item.badge}
           </span>
@@ -184,6 +172,7 @@ export function AppShell() {
                 <span>de sequência</span>
               </div>
             </div>
+            <ThemeButton />
             <p>Matemática A · Prova 635</p>
             <a
               className="sidebar-github"
@@ -206,6 +195,7 @@ export function AppShell() {
                   <WifiOff size={16} aria-hidden="true" />
                 </span>
               ) : null}
+              <ThemeButton />
               <span className="mobile-streak" aria-label={`${state.streak.count} dias de sequência`}>
                 <Flame size={16} aria-hidden="true" />
                 {state.streak.count}

@@ -37,13 +37,13 @@
 }
 
 .stat-chip svg {
-  color: var(--coral-strong);
+  color: var(--warn);
 }
 
 .is-saved-btn {
   border-color: color-mix(in srgb, var(--good) 45%, transparent);
-  background: var(--green-pale);
-  color: var(--blue-soft);
+  background: var(--accent-pale);
+  color: var(--accent-text);
 }
 
 .quick-progress-row {
@@ -74,19 +74,19 @@
   width: 7px;
   height: 7px;
   border-radius: 999px;
-  background: color-mix(in srgb, var(--blue) 18%, var(--surface));
+  background: color-mix(in srgb, var(--accent) 18%, var(--surface));
   transition:
     width 0.18s ease,
     background 0.18s ease;
 }
 
 .quick-dot.is-past {
-  background: var(--blue);
+  background: var(--accent);
 }
 
 .quick-dot.is-current {
   width: 20px;
-  background: var(--coral);
+  background: var(--warn);
 }
 
 .quick-viewport {
@@ -95,7 +95,7 @@
   margin: -7px -9px -10px;
   overflow-y: auto;
   overscroll-behavior: contain;
-  scrollbar-color: var(--blue-soft) transparent;
+  scrollbar-color: var(--accent-text) transparent;
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
 }
@@ -169,7 +169,7 @@
   padding: 15px 17px;
   border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent);
   border-radius: 17px;
-  background: var(--gold-pale);
+  background: var(--warn-pale);
 }
 
 .quick-explanation h3 {
@@ -236,7 +236,7 @@
   margin-bottom: 4px;
   border: 1.5px solid var(--line-strong);
   border-radius: 22px;
-  background: var(--coral);
+  background: var(--warn);
   color: var(--ink);
   box-shadow: none;
 }
@@ -387,9 +387,9 @@
 }
 
 .quick-topic-chip.is-active {
-  border-color: var(--green);
-  background: var(--green);
-  color: var(--ink);
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
   box-shadow: none;
 }
 
