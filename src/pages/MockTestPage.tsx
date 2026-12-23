@@ -226,7 +226,6 @@ export function MockTestPage() {
 
         <header className="session-heading">
           <div>
-            <p className="eyebrow">Teste em curso</p>
             <h1>O meu teste</h1>
             <p>
               {total} {total === 1 ? 'pergunta' : 'perguntas'} ·{' '}
@@ -428,11 +427,8 @@ export function MockTestPage() {
     <div className="page mock-test-page">
       <header className="page-header">
         <div>
-          <p className="eyebrow">Teste à medida</p>
           <h1>O meu teste</h1>
-          <p className="page-lead">
-            Escolhe perguntas de exames diferentes e responde num só teste, ao teu passo.
-          </p>
+          <p className="page-lead">Perguntas de vários exames num só teste.</p>
         </div>
         {items.length > 0 ? (
           <div className="header-count" aria-label={`${items.length} perguntas no teste`}>

@@ -92,12 +92,8 @@ export function ExamsPage() {
     <div className="page">
       <header className="page-header">
         <div>
-          <p className="eyebrow">Biblioteca oficial</p>
           <h1>Exames nacionais</h1>
-          <p className="page-lead">
-            Prova completa, critérios definitivos e figuras originais. Treina por itens ou faz o
-            exame de ponta a ponta.
-          </p>
+          <p className="page-lead">Provas completas com critérios oficiais.</p>
         </div>
         {summaries && summaries.length > 0 ? (
           <div className="header-count" aria-label={`${summaries.length} exames disponíveis`}>

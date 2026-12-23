@@ -120,12 +120,8 @@ export function ReviewPage() {
     <div className="page review-page">
       <header className="page-header">
         <div>
-          <p className="eyebrow">Memória de longo prazo</p>
           <h1>Revisão</h1>
-          <p className="page-lead">
-            Os erros voltam na altura certa e os itens guardados ficam à mão. Repetição espaçada
-            simples, sem complicações.
-          </p>
+          <p className="page-lead">Os teus erros voltam na altura certa.</p>
         </div>
       </header>
 

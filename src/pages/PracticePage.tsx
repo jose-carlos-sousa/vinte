@@ -126,7 +126,6 @@ export function PracticePage() {
       </div>
 
       <header className="practice-heading">
-        <p className="eyebrow">Prática por item</p>
         <h1>{pack.title}</h1>
         <p>
           {pack.year} · {pack.phaseLabel} · {pack.version} · {pack.durationMinutes} min

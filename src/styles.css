@@ -10,6 +10,7 @@
 @import './styles/battles.css';
 @import './styles/account.css';
 @import './styles/theme.css';
+@import './styles/feed.css';
 
 html {
   scroll-behavior: smooth;

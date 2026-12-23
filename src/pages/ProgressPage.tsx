@@ -149,12 +149,8 @@ export function ProgressPage() {
     <div className="page progress-page">
       <header className="page-header">
         <div>
-          <p className="eyebrow">O teu percurso</p>
           <h1>Progresso</h1>
-          <p className="page-lead">
-            O que treinas fica guardado neste dispositivo. Vê o teu progresso de hoje, a consistência e os
-            temas que pedem mais atenção.
-          </p>
+          <p className="page-lead">Guardado neste dispositivo.</p>
         </div>
       </header>
 

@@ -119,12 +119,8 @@ export function QuestionSearchPage() {
     <div className="page search-page">
       <header className="page-header">
         <div>
-          <p className="eyebrow">Biblioteca oficial</p>
           <h1>Perguntas</h1>
-          <p className="page-lead">
-            Pesquisa enunciados, tópicos e anos. Junta perguntas de exames diferentes num teste
-            teu.
-          </p>
+          <p className="page-lead">Junta perguntas num teste teu.</p>
         </div>
       </header>
 

@@ -880,12 +880,8 @@ export function BattlePage() {
     <div className="page battle-page">
       <header className="page-header">
         <div>
-          <p className="eyebrow">Duelo 1v1</p>
           <h1>Batalhas Quick</h1>
-          <p className="page-lead">
-            10 perguntas oficiais Quick ao teu ritmo. Cada pergunta tem 30 segundos; quem acertar
-            mais sobe na classificação Glicko-2.
-          </p>
+          <p className="page-lead">10 perguntas, 30 segundos cada. Quem acerta mais sobe.</p>
         </div>
       </header>
 

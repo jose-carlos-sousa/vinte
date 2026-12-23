@@ -27,6 +27,9 @@ const ReviewPage = lazy(() => import('./pages/ReviewPage').then((module) => ({ d
 const ProgressPage = lazy(() =>
   import('./pages/ProgressPage').then((module) => ({ default: module.ProgressPage })),
 );
+const ProfilePage = lazy(() =>
+  import('./pages/ProfilePage').then((module) => ({ default: module.ProfilePage })),
+);
 const BattlePage = lazy(() => import('./pages/BattlePage').then((module) => ({ default: module.BattlePage })));
 const AccountPage = lazy(() =>
   import('./pages/AccountPage').then((module) => ({ default: module.AccountPage })),
@@ -72,6 +75,7 @@ export function App() {
                   <Route path="questions" element={<QuestionSearchPage />} />
                   <Route path="teste" element={<MockTestPage />} />
                   <Route path="battles" element={<BattlePage />} />
+                  <Route path="profile" element={<ProfilePage />} />
                   <Route path="account" element={<AccountPage />} />
                   <Route path="review" element={<ReviewPage />} />
                   <Route path="progress" element={<ProgressPage />} />

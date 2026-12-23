@@ -96,12 +96,8 @@ export function AccountPage() {
     <div className="page auth-page">
       <header className="page-header">
         <div>
-          <p className="eyebrow">A tua conta</p>
           <h1>{user ? 'Conta Vinte' : 'Entrar'}</h1>
-          <p className="page-lead">
-            As contas servem para as batalhas 1v1 e para guardar a tua classificação Glicko-2. O
-            progresso de estudo no Quick e nos exames continua local neste dispositivo.
-          </p>
+          <p className="page-lead">A conta serve para as batalhas 1v1.</p>
         </div>
       </header>
 

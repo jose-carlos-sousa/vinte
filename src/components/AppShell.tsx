@@ -53,6 +53,7 @@ interface NavItem {
   end?: boolean;
   badge?: number;
   sidebarOnly?: boolean;
+  bottomOnly?: boolean;
 }
 
 function accountInitials(name: string): string {
@@ -87,13 +88,26 @@ export function AppShell() {
       label: 'Rever',
       icon: <RotateCcw size={20} aria-hidden="true" />,
       badge: dueCount,
+      sidebarOnly: true,
     },
-    { to: '/progress', label: 'Progresso', icon: <BarChart3 size={20} aria-hidden="true" /> },
+    {
+      to: '/progress',
+      label: 'Progresso',
+      icon: <BarChart3 size={20} aria-hidden="true" />,
+      sidebarOnly: true,
+    },
+    {
+      to: '/profile',
+      label: 'Perfil',
+      icon: <User size={20} aria-hidden="true" />,
+      badge: dueCount,
+      bottomOnly: true,
+    },
   ];
 
   const renderNav = (className: string) =>
     navItems
-      .filter((item) => !(item.sidebarOnly && className === 'bottom-link'))
+      .filter((item) => !(className === 'bottom-link' ? item.sidebarOnly : item.bottomOnly))
       .map((item) => (
       <NavLink
         key={item.to}
@@ -106,7 +120,10 @@ export function AppShell() {
           const libraryActive =
             item.to === '/exams' &&
             (inLibrary || bottomLibrary || location.pathname.startsWith('/exams'));
-          return `${className} ${isActive || libraryActive ? 'is-active' : ''}`;
+          const profileActive =
+            item.to === '/profile' &&
+            ['/review', '/progress', '/account'].includes(location.pathname);
+          return `${className} ${isActive || libraryActive || profileActive ? 'is-active' : ''}`;
         }}
       >
         <span className="nav-icon">{item.icon}</span>
@@ -184,21 +201,6 @@ export function AppShell() {
           <header className="mobile-header">
             <Brand />
             <div className="mobile-header-right">
-              <Link
-                to="/account"
-                className="mobile-account"
-                aria-label={user ? `Conta de ${user.displayName}` : 'Entrar na conta'}
-              >
-                {user?.avatarUrl ? (
-                  <img src={user.avatarUrl} alt="" referrerPolicy="no-referrer" />
-                ) : user ? (
-                  <span className="mobile-account-initials" aria-hidden="true">
-                    {accountInitials(user.displayName)}
-                  </span>
-                ) : (
-                  <User size={16} aria-hidden="true" />
-                )}
-              </Link>
               {!online ? (
                 <span className="mobile-offline" aria-label="Sem ligação">
                   <WifiOff size={16} aria-hidden="true" />

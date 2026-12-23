@@ -457,7 +457,6 @@ export function ExamSessionPage() {
 
       <header className="session-heading">
         <div>
-          <p className="eyebrow">Exame em curso</p>
           <h1>{pack.title}</h1>
           <p>
             {pack.year} · {pack.phaseLabel} · {pack.version} · <Clock size={14} aria-hidden="true" />{' '}

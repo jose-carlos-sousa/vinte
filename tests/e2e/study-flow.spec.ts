@@ -18,12 +18,12 @@ test('Quick answers an official question and persists XP', async ({ page }) => {
   await expect(page.locator('.quick-card')).toContainText('Matemática A');
 
   await page.locator('.quick-card .option-letter').filter({ hasText: /^D$/ }).click();
-  await page.locator('.quick-card').getByRole('button', { name: /Verificar resposta/ }).click();
 
   await expect(page.locator('.quick-result .feedback-panel')).toContainText('Certa!');
   await expect(page.locator('.quick-result .feedback-score strong')).toHaveText('12');
   await expect(page.locator('.quick-result .feedback-score span')).toHaveText('de 12 pts');
-  await expect(page.locator('.quick-result')).toContainText('Porquê?');
+  await page.getByRole('button', { name: 'Porquê?' }).click();
+  await expect(page.getByRole('dialog', { name: 'Porquê?' })).toBeVisible();
 
   await page.goto('/progress');
   await expect(page.locator('.stat-card').filter({ hasText: 'XP total' })).toContainText('10');
@@ -56,6 +56,7 @@ test('downloaded Quick and exam packs work offline', async ({ page, context, req
   const allExams = ((await examsResponse.json()) as { exams: unknown[] }).exams.length;
   await page.goto('/');
   await expect(page.locator('.quick-card')).toBeVisible();
+  await page.getByRole('button', { name: 'Temas' }).click();
   await page.getByRole('button', { name: /Guardar Quick/ }).click();
   await expect(page.getByRole('button', { name: /Quick offline/ })).toBeVisible({ timeout: 15_000 });
 
@@ -95,6 +96,7 @@ test('Quick filters questions by topic', async ({ page, request }) => {
   await expect(page.locator('.quick-card')).toBeVisible();
   await expect(page.locator('.quick-progress-row')).toContainText(`de ${total}`);
 
+  await page.getByRole('button', { name: 'Temas' }).click();
   await page.getByRole('button', { name: /Sucessões/ }).click();
   await expect(page).toHaveURL(/tema=sucessoes/);
   await expect(page.locator('.quick-topic-summary')).toContainText('Sucessões');
@@ -104,6 +106,7 @@ test('Quick filters questions by topic', async ({ page, request }) => {
   await expect(page.locator('.quick-progress-row')).toContainText(`de ${sucessoesCount}`);
   await expect(page.locator('.quick-card .topic-pill').first()).toContainText('Sucessões');
 
+  await page.getByRole('button', { name: 'Temas' }).click();
   await page.getByRole('button', { name: /^Todos/ }).click();
   await expect(page).not.toHaveURL(/tema=/);
   await expect(page.locator('.quick-progress-row')).toContainText(`de ${total}`);

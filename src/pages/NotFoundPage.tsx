@@ -5,7 +5,6 @@ export function NotFoundPage() {
   return (
     <div className="page">
       <section className="empty-state card not-found">
-        <p className="eyebrow">Erro 404</p>
         <h1>Página não encontrada</h1>
         <p>O endereço que seguiste não existe ou mudou de sítio.</p>
         <Link to="/" className="btn btn-primary">

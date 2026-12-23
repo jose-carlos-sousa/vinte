@@ -5,6 +5,7 @@ import {
   BookOpen,
   Check,
   CheckCircle2,
+  ChevronDown,
   Download,
   ExternalLink,
   Flame,
@@ -12,7 +13,6 @@ import {
   ListPlus,
   RotateCcw,
   Sparkles,
-  Swords,
   Trophy,
   WifiOff,
   X,
@@ -39,18 +39,32 @@ import { useMediaQuery } from '../lib/use-media-query';
 import { useOnline } from '../lib/use-online';
 import { formatPoints, officialAnswerSummary, parseQuestionNumber } from '../lib/question-state';
 import { InlineText, RichContent } from '../components/RichContent';
+import { RewardBurst, type Reward } from '../components/Celebration';
+import { Sheet } from '../components/Sheet';
+import { celebrationFor, nextCombo } from '../lib/celebrate';
+import { playDing } from '../lib/sound';
+
+interface QuickAnswer {
+  selectedOptionId?: string;
+  text?: string;
+}
 
 interface QuickCardProps {
   item: QuickItem;
-  onGraded: (correct: boolean) => void;
+  answered?: QuickAnswer;
+  onGraded: (correct: boolean, answer: QuickAnswer) => void;
   onNext: () => void;
   isLast: boolean;
 }
 
-function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
-  const [selectedOptionId, setSelectedOptionId] = useState<string | undefined>();
-  const [text, setText] = useState('');
-  const [result, setResult] = useState<ReturnType<typeof gradeObjectiveQuestion> | null>(null);
+function QuickCard({ item, answered, onGraded, onNext, isLast }: QuickCardProps) {
+  const [selectedOptionId, setSelectedOptionId] = useState(answered?.selectedOptionId);
+  const [text, setText] = useState(answered?.text ?? '');
+  const [result, setResult] = useState(() =>
+    answered ? gradeObjectiveQuestion(item, answered) : null,
+  );
+  const [whyOpen, setWhyOpen] = useState(false);
+  const gradedRef = useRef(Boolean(answered));
   const [notice, setNotice] = useState('');
   const isDesktop = useMediaQuery('(min-width: 961px)');
   const [contextOpen, setContextOpen] = useState(isDesktop);
@@ -73,26 +87,23 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
     setContextOpen(isDesktop);
   }, [isDesktop]);
 
-  const submit = (event?: FormEvent) => {
-    event?.preventDefault();
-    if (result) return;
-    const response =
-      item.kind === 'multiple-choice' ? { selectedOptionId } : { text };
-    const graded = gradeObjectiveQuestion(item, response);
+  const grade = (answer: QuickAnswer) => {
+    if (gradedRef.current) return;
+    const graded = gradeObjectiveQuestion(item, answer);
     if (!graded.answered) {
-      setNotice(
-        item.kind === 'short-answer'
-          ? 'Escreve a tua resposta antes de verificar.'
-          : 'Escolhe uma opção antes de verificar.',
-      );
+      setNotice('Escreve a tua resposta antes de verificar.');
       return;
     }
+    gradedRef.current = true;
     setNotice('');
     setResult(graded);
-    if (typeof navigator !== 'undefined' && 'vibrate' in navigator) {
-      navigator.vibrate(graded.correct ? [10, 30, 10] : 18);
-    }
-    onGraded(graded.correct);
+    if ('vibrate' in navigator) navigator.vibrate(graded.correct ? [10, 30, 10] : 40);
+    onGraded(graded.correct, answer);
+  };
+
+  const submit = (event: FormEvent) => {
+    event.preventDefault();
+    grade({ text });
   };
 
   const tone = result ? (result.correct ? 'success' : result.score > 0 ? 'partial' : 'error') : 'success';
@@ -166,7 +177,7 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
                 disabled={result !== null}
                 onClick={() => {
                   setSelectedOptionId(option.id);
-                  setNotice('');
+                  grade({ selectedOptionId: option.id });
                 }}
               >
                 <span className="option-letter" aria-hidden="true">
@@ -232,17 +243,7 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
 
       {result === null ? (
         <div className="quick-actions">
-          {item.kind !== 'short-answer' ? (
-            <button type="button" className="btn btn-primary btn-wide" onClick={() => submit()}>
-              <CheckCircle2 size={18} aria-hidden="true" />
-              Verificar resposta
-            </button>
-          ) : null}
-          <button
-            type="button"
-            className={`btn btn-ghost ${item.kind === 'short-answer' ? 'btn-wide' : ''}`}
-            onClick={onNext}
-          >
+          <button type="button" className="btn btn-ghost" onClick={onNext}>
             Saltar <ArrowRight size={16} aria-hidden="true" />
           </button>
         </div>
@@ -262,34 +263,36 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
               <strong>
                 {result.correct ? 'Certa!' : result.score > 0 ? 'Quase lá.' : 'Não foi desta.'}
               </strong>
-              <p>
-                {result.correct
-                  ? 'Boa leitura. Guarda o raciocínio e segue para a próxima.'
-                  : 'Fica marcada para revisão. Vê a explicação e tenta outra vez mais tarde.'}
-              </p>
             </div>
             <div className="feedback-score">
               <strong>{formatPoints(result.score)}</strong>
               <span>de {formatPoints(result.maxPoints)} pts</span>
             </div>
           </section>
-
-          <section className="quick-explanation">
-            <h3>
+          <div className="quick-result-actions">
+            <button type="button" className="btn btn-secondary" onClick={() => setWhyOpen(true)}>
               <Sparkles size={17} aria-hidden="true" /> Porquê?
-            </h3>
-            <p>
-              <InlineText text={item.explanation} />
-            </p>
-            <ul className="official-answer-list">
-              {officialAnswerSummary(item).map((line) => (
-                <li key={line}>
-                  <InlineText text={line} />
-                </li>
-              ))}
-            </ul>
-          </section>
+            </button>
+            <button type="button" className="btn btn-primary" onClick={onNext}>
+              {isLast ? 'Ver resumo' : 'Seguinte'}
+              <ArrowRight size={18} aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      )}
 
+      {result ? (
+        <Sheet open={whyOpen} title="Porquê?" onClose={() => setWhyOpen(false)}>
+          <p>
+            <InlineText text={item.explanation} />
+          </p>
+          <ul className="official-answer-list">
+            {officialAnswerSummary(item).map((line) => (
+              <li key={line}>
+                <InlineText text={line} />
+              </li>
+            ))}
+          </ul>
           <div className="quick-source-links">
             <Link
               to={`/exams/${item.examId}/q/${item.questionId}`}
@@ -320,17 +323,9 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
               </a>
             ) : null}
           </div>
+        </Sheet>
+      ) : null}
 
-          <div className="quick-actions">
-            <button type="button" className="btn btn-primary btn-wide" onClick={onNext}>
-              {isLast ? 'Ver resumo' : 'Próxima pergunta'}
-              <ArrowRight size={18} aria-hidden="true" />
-            </button>
-          </div>
-        </div>
-      )}
-
-      <p className="swipe-hint">Desliza para cima para avançar. Os botões fazem o mesmo.</p>
         </div>
       </div>
     </article>
@@ -394,6 +389,10 @@ export function QuickPage() {
   const [downloading, setDownloading] = useState(false);
   const [downloadMessage, setDownloadMessage] = useState('');
   const [refreshToken, setRefreshToken] = useState(0);
+  const [answers, setAnswers] = useState<Record<string, QuickAnswer>>({});
+  const [reward, setReward] = useState<Reward | null>(null);
+  const [topicsOpen, setTopicsOpen] = useState(false);
+  const comboRef = useRef(0);
   const feedRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -449,6 +448,8 @@ export function QuickPage() {
     setSessionXp(0);
     setSessionCorrect(0);
     setSessionAnswered(0);
+    setAnswers({});
+    setReward(null);
     // A new queue is intentionally built only when the source list or topic filter changes,
     // not after each answer.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -460,6 +461,11 @@ export function QuickPage() {
     !ready ||
     items === null ||
     (filteredItems !== null && filteredItems.length > 0 && queue.length === 0);
+
+  const pickTopic = (topic: string) => {
+    selectTopic(topic);
+    setTopicsOpen(false);
+  };
 
   const goToSlide = (nextIndex: number) => {
     const feed = feedRef.current;
@@ -476,6 +482,7 @@ export function QuickPage() {
     setIndex((currentIndex) => {
       if (currentIndex === nextIndex) return currentIndex;
       if (typeof navigator !== 'undefined' && 'vibrate' in navigator) navigator.vibrate(6);
+      setReward(null);
       return nextIndex;
     });
   };
@@ -485,6 +492,23 @@ export function QuickPage() {
 
   const handleGraded = (meta: QuestionMeta, correct: boolean) => {
     const earned = recordAttempt(meta, correct, true);
+    comboRef.current = nextCombo(comboRef.current, correct);
+    if (correct) {
+      playDing();
+      setReward({
+        id: Date.now(),
+        xp: earned,
+        combo: comboRef.current,
+        celebration: celebrationFor({
+          combo: comboRef.current,
+          xpBefore: todayXp,
+          xpAfter: todayXp + earned,
+          goal: state.dailyGoal,
+        }),
+      });
+    } else {
+      setReward(null);
+    }
     setSessionXp((value) => value + earned);
     setSessionCorrect((value) => value + (correct ? 1 : 0));
     setSessionAnswered((value) => value + 1);
@@ -497,6 +521,8 @@ export function QuickPage() {
     setSessionXp(0);
     setSessionCorrect(0);
     setSessionAnswered(0);
+    setAnswers({});
+    setReward(null);
   };
 
   const handleDownloadQuick = async () => {
@@ -525,84 +551,29 @@ export function QuickPage() {
     <div className="quick-page quick-feed-page">
       <header className="quick-topbar">
         <div className="quick-topbar-row">
-          <div className="quick-heading">
-            <span className="quick-top-title">Quick</span>
-            <span className="quick-top-sub">Perguntas oficiais</span>
-          </div>
-          <div className="quick-top-actions">
-            <span
-              className="quick-stat-pill"
-              aria-label={`${state.streak.count} ${state.streak.count === 1 ? 'dia' : 'dias'} de sequência`}
-            >
-              <Flame size={15} aria-hidden="true" />
-              <strong>{state.streak.count}</strong>
+          <span
+            className="quick-stat-pill"
+            aria-label={`${state.streak.count} ${state.streak.count === 1 ? 'dia' : 'dias'} de sequência`}
+          >
+            <Flame size={15} aria-hidden="true" />
+            <strong>{state.streak.count}</strong>
+          </span>
+          <div className="quick-xp">
+            <span className="quick-xp-fill" style={{ width: `${Math.min(100, (todayXp / state.dailyGoal) * 100)}%` }} />
+            <span className="quick-xp-label">
+              <Zap size={13} aria-hidden="true" /> {todayXp}/{state.dailyGoal} XP
             </span>
-            <span className="quick-stat-pill">
-              <Zap size={15} aria-hidden="true" />
-              {todayXp}/{state.dailyGoal} XP
-            </span>
-            <button
-              type="button"
-              className={`quick-top-icon ${quickSaved ? 'is-saved' : ''}`}
-              onClick={handleDownloadQuick}
-              disabled={downloading || !online}
-              aria-label={
-                downloading ? 'A guardar Quick…' : quickSaved ? 'Quick offline' : 'Guardar Quick'
-              }
-              title={!online ? 'Liga-te à Internet para descarregar' : undefined}
-            >
-              {quickSaved ? (
-                <CheckCircle2 size={18} aria-hidden="true" />
-              ) : (
-                <Download size={18} aria-hidden="true" />
-              )}
-            </button>
-            <Link to="/battles" className="quick-top-icon" aria-label="Jogar 1v1" title="Jogar 1v1">
-              <Swords size={18} aria-hidden="true" />
-            </Link>
           </div>
+          <button type="button" className="quick-stat-pill" onClick={() => setTopicsOpen(true)}>
+            Temas <ChevronDown size={15} aria-hidden="true" />
+          </button>
         </div>
-
-        <div
-          className="quick-topic-filter"
-          role="group"
-          aria-label="Filtrar perguntas Quick por tema"
-        >
-          {activeTopic !== 'all' ? (
-            <div className="quick-topic-filter-head">
-              <span className="quick-topic-summary">
-                {topicLabel(activeTopic)} · {filteredItems?.length ?? 0}{' '}
-                {(filteredItems?.length ?? 0) === 1 ? 'pergunta' : 'perguntas'}
-              </span>
-            </div>
-          ) : null}
-          <div className="quick-topic-chips">
-            <button
-              type="button"
-              className={`quick-topic-chip ${activeTopic === 'all' ? 'is-active' : ''}`}
-              aria-pressed={activeTopic === 'all'}
-              onClick={() => selectTopic('all')}
-            >
-              Todos <span className="quick-topic-count">{items?.length ?? 0}</span>
-            </button>
-            {TOPICS.filter((topic) => (topicCounts.get(topic.id) ?? 0) > 0).map((topic) => {
-              const count = topicCounts.get(topic.id) ?? 0;
-              const active = activeTopic === topic.id;
-              return (
-                <button
-                  key={topic.id}
-                  type="button"
-                  className={`quick-topic-chip ${active ? 'is-active' : ''}`}
-                  aria-pressed={active}
-                  onClick={() => selectTopic(topic.id)}
-                >
-                  {topic.label} <span className="quick-topic-count">{count}</span>
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
+        {activeTopic !== 'all' ? (
+          <p className="quick-topic-summary">
+            {topicLabel(activeTopic)} · {filteredItems?.length ?? 0}{' '}
+            {(filteredItems?.length ?? 0) === 1 ? 'pergunta' : 'perguntas'}
+          </p>
+        ) : null}
         {queue.length > 0 ? (
           <div className="quick-progress-row">
             <span>
@@ -626,13 +597,50 @@ export function QuickPage() {
         ) : null}
       </header>
 
-      {downloadMessage || !online ? (
+      <Sheet open={topicsOpen} title="Temas" onClose={() => setTopicsOpen(false)}>
+        <div className="quick-topic-filter" role="group" aria-label="Filtrar perguntas Quick por tema">
+          <div className="quick-topic-chips">
+            <button
+              type="button"
+              className={`quick-topic-chip ${activeTopic === 'all' ? 'is-active' : ''}`}
+              aria-pressed={activeTopic === 'all'}
+              onClick={() => pickTopic('all')}
+            >
+              Todos <span className="quick-topic-count">{items?.length ?? 0}</span>
+            </button>
+            {TOPICS.filter((topic) => (topicCounts.get(topic.id) ?? 0) > 0).map((topic) => {
+              const count = topicCounts.get(topic.id) ?? 0;
+              const active = activeTopic === topic.id;
+              return (
+                <button
+                  key={topic.id}
+                  type="button"
+                  className={`quick-topic-chip ${active ? 'is-active' : ''}`}
+                  aria-pressed={active}
+                  onClick={() => pickTopic(topic.id)}
+                >
+                  {topic.label} <span className="quick-topic-count">{count}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+        <button
+          type="button"
+          className="btn btn-secondary btn-wide"
+          onClick={handleDownloadQuick}
+          disabled={downloading || !online}
+        >
+          {quickSaved ? <CheckCircle2 size={18} aria-hidden="true" /> : <Download size={18} aria-hidden="true" />}
+          {downloading ? 'A guardar Quick…' : quickSaved ? 'Quick offline' : 'Guardar Quick'}
+        </button>
+        {downloadMessage ? <p role="status">{downloadMessage}</p> : null}
+      </Sheet>
+
+      {reward ? <RewardBurst reward={reward} /> : null}
+
+      {!online ? (
         <div className="quick-toasts">
-          {downloadMessage ? (
-            <p className="page-notice quick-toast" role="status">
-              <Info size={15} aria-hidden="true" /> {downloadMessage}
-            </p>
-          ) : null}
           {!online ? (
             <p className="offline-inline quick-toast" role="status">
               <WifiOff size={15} aria-hidden="true" /> Sem ligação: a mostrar apenas conteúdo
@@ -762,7 +770,11 @@ export function QuickPage() {
                   active ? (
                     <QuickCard
                       item={entry}
-                      onGraded={(correct) => handleGraded(metaFromQuick(entry), correct)}
+                      answered={answers[entry.id]}
+                      onGraded={(correct, answer) => {
+                        setAnswers((all) => ({ ...all, [entry.id]: answer }));
+                        handleGraded(metaFromQuick(entry), correct);
+                      }}
                       onNext={() => goToSlide(slideIndex + 1)}
                       isLast={slideIndex === queue.length - 1}
                     />
