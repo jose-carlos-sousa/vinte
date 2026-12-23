@@ -35,6 +35,7 @@ import {
 } from '../lib/progress-model';
 import { useProgress } from '../lib/progress';
 import { useMockTest } from '../lib/mock-test';
+import { useMediaQuery } from '../lib/use-media-query';
 import { useOnline } from '../lib/use-online';
 import { formatPoints, officialAnswerSummary, parseQuestionNumber } from '../lib/question-state';
 import { InlineText, RichContent } from '../components/RichContent';
@@ -51,11 +52,14 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
   const [text, setText] = useState('');
   const [result, setResult] = useState<ReturnType<typeof gradeObjectiveQuestion> | null>(null);
   const [notice, setNotice] = useState('');
+  const isDesktop = useMediaQuery('(min-width: 961px)');
+  const [contextOpen, setContextOpen] = useState(isDesktop);
   const [fitLevel, setFitLevel] = useState(0);
   const scrollRef = useRef<HTMLDivElement>(null);
   const hasImageOptions = Boolean(
     item.options?.some((option) => option.content.some((block) => block.type === 'image')),
   );
+  const contextHasImage = item.context.some((block) => block.type === 'image');
 
   useLayoutEffect(() => {
     if (fitLevel >= 2) return;
@@ -64,6 +68,10 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
       setFitLevel((level) => level + 1);
     }
   }, [fitLevel, result, selectedOptionId]);
+
+  useEffect(() => {
+    setContextOpen(isDesktop);
+  }, [isDesktop]);
 
   const submit = (event?: FormEvent) => {
     event?.preventDefault();
@@ -111,12 +119,20 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
       </div>
 
       {item.context.length > 0 ? (
-        <details className="context-panel quick-context">
+        <details
+          className="context-panel quick-context"
+          open={contextOpen}
+          onToggle={(event) => setContextOpen(event.currentTarget.open)}
+        >
           <summary>
             <span>
-              {item.context.some((block) => block.type === 'image')
-                ? 'Ver figura e contexto'
-                : 'Ver contexto'}
+              {contextOpen
+                ? contextHasImage
+                  ? 'Ocultar figura e contexto'
+                  : 'Ocultar contexto'
+                : contextHasImage
+                  ? 'Ver figura e contexto'
+                  : 'Ver contexto'}
             </span>
             <Info size={16} aria-hidden="true" />
           </summary>
@@ -124,7 +140,11 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
         </details>
       ) : null}
 
-      <RichContent blocks={item.statement} className="question-statement" compactFigures />
+      <RichContent
+        blocks={item.statement}
+        className="question-statement"
+        compactFigures={!isDesktop}
+      />
 
       {item.kind === 'multiple-choice' ? (
         <div
