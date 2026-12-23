@@ -79,7 +79,17 @@ function clampScale(value: number): number {
   return Math.min(5, Math.max(1, value));
 }
 
-function FigureViewer({ assetId, alt, caption }: { assetId: string; alt: string; caption?: string }) {
+function FigureViewer({
+  assetId,
+  alt,
+  caption,
+  compact = false,
+}: {
+  assetId: string;
+  alt: string;
+  caption?: string;
+  compact?: boolean;
+}) {
   const [open, setOpen] = useState(false);
   const [scale, setScale] = useState(1);
   const [offset, setOffset] = useState<Point>({ x: 0, y: 0 });
@@ -185,21 +195,30 @@ function FigureViewer({ assetId, alt, caption }: { assetId: string; alt: string;
 
   return (
     <>
-      <figure className="figure">
+      <figure className={`figure ${compact ? 'figure-compact' : ''}`.trim()}>
         <button
           type="button"
-          className="figure-open"
+          className={`figure-open ${compact ? 'figure-open-compact' : ''}`.trim()}
           onClick={() => {
             reset();
             setOpen(true);
           }}
           aria-label={`Ampliar figura: ${alt}`}
         >
-          <img src={assetUrl(assetId)} alt={alt} loading="lazy" draggable={false} />
-          <span className="figure-zoom-hint" aria-hidden="true">
-            <Maximize2 size={16} />
-            Ampliar
-          </span>
+          {compact ? (
+            <>
+              <Maximize2 size={16} aria-hidden="true" />
+              <span>Ver figura</span>
+            </>
+          ) : (
+            <>
+              <img src={assetUrl(assetId)} alt={alt} loading="lazy" draggable={false} />
+              <span className="figure-zoom-hint" aria-hidden="true">
+                <Maximize2 size={16} />
+                Ampliar
+              </span>
+            </>
+          )}
         </button>
         {caption ? <figcaption>{caption}</figcaption> : null}
       </figure>
@@ -281,7 +300,15 @@ function FigureViewer({ assetId, alt, caption }: { assetId: string; alt: string;
   );
 }
 
-function BlockView({ block, zoomable }: { block: RichBlock; zoomable: boolean }): ReactNode {
+function BlockView({
+  block,
+  zoomable,
+  compactFigures,
+}: {
+  block: RichBlock;
+  zoomable: boolean;
+  compactFigures: boolean;
+}): ReactNode {
   switch (block.type) {
     case 'paragraph':
       return (
@@ -306,7 +333,14 @@ function BlockView({ block, zoomable }: { block: RichBlock; zoomable: boolean })
           </figure>
         );
       }
-      return <FigureViewer assetId={block.assetId} alt={block.alt} caption={block.caption} />;
+      return (
+        <FigureViewer
+          assetId={block.assetId}
+          alt={block.alt}
+          caption={block.caption}
+          compact={compactFigures}
+        />
+      );
     case 'list':
       return block.ordered ? (
         <ol className="rich-list rich-list-ordered">
@@ -367,16 +401,18 @@ export function RichContent({
   blocks,
   className = '',
   zoomable = true,
+  compactFigures = false,
 }: {
   blocks: RichBlock[];
   className?: string;
   zoomable?: boolean;
+  compactFigures?: boolean;
 }) {
   if (blocks.length === 0) return null;
   return (
     <div className={`rich-content ${className}`.trim()}>
       {blocks.map((block, index) => (
-        <BlockView key={index} block={block} zoomable={zoomable} />
+        <BlockView key={index} block={block} zoomable={zoomable} compactFigures={compactFigures} />
       ))}
     </div>
   );

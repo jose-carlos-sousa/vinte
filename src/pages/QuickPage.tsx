@@ -5,7 +5,6 @@ import {
   BookOpen,
   Check,
   CheckCircle2,
-  Clock,
   Download,
   ExternalLink,
   Flame,
@@ -19,7 +18,7 @@ import {
   X,
   Zap,
 } from 'lucide-react';
-import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { gradeObjectiveQuestion } from '../../shared/scoring';
 import { TOPICS, topicLabel, type QuickItem } from '../../shared/types';
@@ -37,7 +36,7 @@ import {
 import { useProgress } from '../lib/progress';
 import { useMockTest } from '../lib/mock-test';
 import { useOnline } from '../lib/use-online';
-import { formatPoints, officialAnswerSummary } from '../lib/question-state';
+import { formatPoints, officialAnswerSummary, parseQuestionNumber } from '../lib/question-state';
 import { InlineText, RichContent } from '../components/RichContent';
 
 interface QuickCardProps {
@@ -52,6 +51,19 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
   const [text, setText] = useState('');
   const [result, setResult] = useState<ReturnType<typeof gradeObjectiveQuestion> | null>(null);
   const [notice, setNotice] = useState('');
+  const [fitLevel, setFitLevel] = useState(0);
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const hasImageOptions = Boolean(
+    item.options?.some((option) => option.content.some((block) => block.type === 'image')),
+  );
+
+  useLayoutEffect(() => {
+    if (fitLevel >= 2) return;
+    const scroll = scrollRef.current;
+    if (scroll && scroll.scrollHeight > scroll.clientHeight + 2) {
+      setFitLevel((level) => level + 1);
+    }
+  }, [fitLevel, result, selectedOptionId]);
 
   const submit = (event?: FormEvent) => {
     event?.preventDefault();
@@ -69,50 +81,57 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
     }
     setNotice('');
     setResult(graded);
+    if (typeof navigator !== 'undefined' && 'vibrate' in navigator) {
+      navigator.vibrate(graded.correct ? [10, 30, 10] : 18);
+    }
     onGraded(graded.correct);
   };
 
   const tone = result ? (result.correct ? 'success' : result.score > 0 ? 'partial' : 'error') : 'success';
 
   return (
-    <article className="quick-slide-content quick-card">
-      <div className="quick-card-scroll">
+    <article
+      className={`quick-slide-content quick-card ${fitLevel >= 1 ? 'is-tight' : ''} ${fitLevel >= 2 ? 'is-ultra' : ''}`.trim()}
+    >
+      <div className="quick-card-scroll" ref={scrollRef}>
         <div className="quick-card-inner">
       <div className="quick-card-top">
         <div>
-          <p className="quick-exam-name">{item.examTitle}</p>
+          <p className="quick-exam-name">
+            {item.subjectName} · {item.year} · {item.phaseLabel}
+          </p>
           <div className="question-tags">
-            <span className="question-number">Item {item.number}</span>
+            <span className="question-number">Item {parseQuestionNumber(item.number).main}</span>
             <span className="tag tag-points">{formatPoints(item.points)} pts</span>
-            <span className="tag">
-              <Clock size={13} aria-hidden="true" /> ~{item.estimatedSeconds}s
-            </span>
+            {item.topics[0] ? (
+              <span className="topic-pill quick-inline-topic">{topicLabel(item.topics[0])}</span>
+            ) : null}
           </div>
         </div>
       </div>
 
-      <div className="topic-row">
-        {item.topics.map((topic) => (
-          <span key={topic} className="topic-pill">
-            {topicLabel(topic)}
-          </span>
-        ))}
-      </div>
-
       {item.context.length > 0 ? (
-        <details className="context-panel quick-context" open>
+        <details className="context-panel quick-context">
           <summary>
-            <span>Contexto necessário</span>
+            <span>
+              {item.context.some((block) => block.type === 'image')
+                ? 'Ver figura e contexto'
+                : 'Ver contexto'}
+            </span>
             <Info size={16} aria-hidden="true" />
           </summary>
           <RichContent blocks={item.context} className="context-content" />
         </details>
       ) : null}
 
-      <RichContent blocks={item.statement} className="question-statement" />
+      <RichContent blocks={item.statement} className="question-statement" compactFigures />
 
       {item.kind === 'multiple-choice' ? (
-        <div className="options-list" role="radiogroup" aria-label="Opções de resposta">
+        <div
+          className={`options-list ${hasImageOptions ? 'options-grid' : ''}`}
+          role="radiogroup"
+          aria-label="Opções de resposta"
+        >
           {(item.options ?? []).map((option) => {
             const selected = selectedOptionId === option.id;
             const correct = result !== null && option.id === item.correctOptionId;
@@ -193,11 +212,17 @@ function QuickCard({ item, onGraded, onNext, isLast }: QuickCardProps) {
 
       {result === null ? (
         <div className="quick-actions">
-          <button type="button" className="btn btn-primary btn-wide" onClick={() => submit()}>
-            <CheckCircle2 size={18} aria-hidden="true" />
-            Verificar resposta
-          </button>
-          <button type="button" className="btn btn-ghost" onClick={onNext}>
+          {item.kind !== 'short-answer' ? (
+            <button type="button" className="btn btn-primary btn-wide" onClick={() => submit()}>
+              <CheckCircle2 size={18} aria-hidden="true" />
+              Verificar resposta
+            </button>
+          ) : null}
+          <button
+            type="button"
+            className={`btn btn-ghost ${item.kind === 'short-answer' ? 'btn-wide' : ''}`}
+            onClick={onNext}
+          >
             Saltar <ArrowRight size={16} aria-hidden="true" />
           </button>
         </div>
@@ -299,21 +324,21 @@ function QuickCardGhost({ item }: { item: QuickItem }) {
         <div className="quick-card-inner">
           <div className="quick-card-top">
             <div>
-              <p className="quick-exam-name">{item.examTitle}</p>
+              <p className="quick-exam-name">
+                {item.subjectName} · {item.year} · {item.phaseLabel}
+              </p>
               <div className="question-tags">
-                <span className="question-number">Item {item.number}</span>
+                <span className="question-number">Item {parseQuestionNumber(item.number).main}</span>
                 <span className="tag tag-points">{formatPoints(item.points)} pts</span>
+                {item.topics[0] ? (
+                  <span className="topic-pill quick-inline-topic">
+                    {topicLabel(item.topics[0])}
+                  </span>
+                ) : null}
               </div>
             </div>
           </div>
-          <div className="topic-row">
-            {item.topics.map((topic) => (
-              <span key={topic} className="topic-pill">
-                {topicLabel(topic)}
-              </span>
-            ))}
-          </div>
-          <RichContent blocks={item.statement} className="question-statement" />
+          <RichContent blocks={item.statement} className="question-statement" compactFigures />
           {item.kind === 'multiple-choice' ? (
             <div className="options-list">
               {(item.options ?? []).map((option) => (
@@ -428,7 +453,11 @@ export function QuickPage() {
     if (!feed || queue.length === 0) return;
     const height = feed.clientHeight || 1;
     const nextIndex = Math.max(0, Math.min(queue.length, Math.round(feed.scrollTop / height)));
-    setIndex((currentIndex) => (currentIndex === nextIndex ? currentIndex : nextIndex));
+    setIndex((currentIndex) => {
+      if (currentIndex === nextIndex) return currentIndex;
+      if (typeof navigator !== 'undefined' && 'vibrate' in navigator) navigator.vibrate(6);
+      return nextIndex;
+    });
   };
 
   const currentSaved = current ? Boolean(state.questions[metaFromQuick(current).key]?.saved) : false;
